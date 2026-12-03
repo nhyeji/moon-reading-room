@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-03 18:06",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-03 18:03~18:04 조회)",
+ "updatedAt": "2026-12-04 06:40",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-04 06:34~06:37 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,10 +10,66 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-03 18:03",
-   "notice": "대출가능회원 · 상호대차 입수 4건(수령 기한 2026-12-05)",
-   "noticeLevel": "warn",
+   "verifiedAt": "2026-12-04 06:34",
+   "notice": "대출가능회원 · 대출 5권(반납 12-14·12-17)",
+   "noticeLevel": "ok",
    "loans": [
+    {
+     "title": "요괴 객주 호원각",
+     "author": "신은경 글 ; 신소현 그림",
+     "publisher": "비룡소",
+     "year": "2026",
+     "isbn": "9788949124872",
+     "kdc": "813.8",
+     "cover": "https://search1.kakaocdn.net/thumb/R300x400.q85/?fname=http%3A%2F%2Ft1.daumcdn.net%2Flbook%2Fimage%2F7152201%3Ftimestamp%3D20260318124437",
+     "library": "구의제3동도서관",
+     "loanedAt": "2026-12-03",
+     "dueAt": "2026-12-17",
+     "status": "상호대차 대출중",
+     "pickup": "구의역 스마트도서관"
+    },
+    {
+     "title": "K탐정의 척척척 대한민국. 6, 오렌지와 양배추가 가족이 되었다고?",
+     "author": "양화당 글 ; 권송이 그림",
+     "publisher": "웅진주니어: 웅진씽크빅",
+     "year": "2024",
+     "isbn": "9788901275840",
+     "kdc": "369.11",
+     "cover": "https://search1.kakaocdn.net/thumb/R300x400.q85/?fname=http%3A%2F%2Ft1.daumcdn.net%2Flbook%2Fimage%2F7095102%3Ftimestamp%3D20251221133901",
+     "library": "구의제3동도서관",
+     "loanedAt": "2026-12-03",
+     "dueAt": "2026-12-17",
+     "status": "상호대차 대출중",
+     "pickup": "구의역 스마트도서관"
+    },
+    {
+     "title": "K탐정의 척척척 대한민국 . 7 , 세종 대왕이 우리말 랩을 한다고?",
+     "author": "양화당 글 ; 권송이 그림",
+     "publisher": "웅진주니어 : 웅진씽크빅",
+     "year": "2024",
+     "isbn": "9788901275857",
+     "kdc": "369.11",
+     "cover": "https://search1.kakaocdn.net/thumb/R300x400.q85/?fname=http%3A%2F%2Ft1.daumcdn.net%2Flbook%2Fimage%2F6711217%3Ftimestamp%3D20251111153448",
+     "library": "구의제3동도서관",
+     "loanedAt": "2026-12-03",
+     "dueAt": "2026-12-17",
+     "status": "상호대차 대출중",
+     "pickup": "구의역 스마트도서관"
+    },
+    {
+     "title": "K탐정의 척척척 대한민국 . 8 , 예비 탐정 덜겅, 서울을 누비다!",
+     "author": "양화당 글 ; 권송이 그림",
+     "publisher": "웅진주니어 : 웅진씽크빅",
+     "year": "2024",
+     "isbn": "9788901275864",
+     "kdc": "369.11",
+     "cover": "https://search1.kakaocdn.net/thumb/R300x400.q85/?fname=http%3A%2F%2Ft1.daumcdn.net%2Flbook%2Fimage%2F6866328%3Ftimestamp%3D20251111153539",
+     "library": "중곡도서관",
+     "loanedAt": "2026-12-03",
+     "dueAt": "2026-12-17",
+     "status": "상호대차 대출중",
+     "pickup": "구의역 스마트도서관"
+    },
     {
      "title": "인비인",
      "author": "성해나",
@@ -32,34 +88,34 @@
    "reservations": [],
    "interloans": [
     {
-     "title": "인비인",
-     "provider": "광진정보도서관",
-     "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.13) · 대출중"
-    },
-    {
      "title": "요괴 객주 호원각",
      "provider": "구의제3동도서관",
      "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.05) · 대출대기"
+     "state": "입수(~2026.12.16) · 대출중"
     },
     {
      "title": "K탐정의 척척척 대한민국 . 8 , 예비 탐정 덜겅, 서울을 누비다!",
      "provider": "중곡도서관",
      "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.05) · 대출대기"
+     "state": "입수(~2026.12.16) · 대출중"
     },
     {
      "title": "K탐정의 척척척 대한민국 . 7 , 세종 대왕이 우리말 랩을 한다고?",
      "provider": "구의제3동도서관",
      "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.05) · 대출대기"
+     "state": "입수(~2026.12.16) · 대출중"
     },
     {
      "title": "K탐정의 척척척 대한민국. 6, 오렌지와 양배추가 가족이 되었다고?",
      "provider": "구의제3동도서관",
      "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.05) · 대출대기"
+     "state": "입수(~2026.12.16) · 대출중"
+    },
+    {
+     "title": "인비인",
+     "provider": "광진정보도서관",
+     "pickup": "구의역 스마트도서관",
+     "state": "입수(~2026.12.13) · 대출중"
     }
    ],
    "stats": {
@@ -76,7 +132,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-03 18:04",
+   "verifiedAt": "2026-12-04 06:37",
    "notice": "대출가능회원 · 상호대차 대출불가(2026-12-05까지)",
    "noticeLevel": "warn",
    "loans": [],
@@ -107,7 +163,7 @@
  ],
  "historyRange": {
   "from": "2026-01-01",
-  "to": "2026-12-03"
+  "to": "2026-12-04"
  },
  "historyCounts": {
   "gwangjin_1": 36,
@@ -1444,5 +1500,5 @@
    "acctLabel": "회원 2"
   }
  ],
- "historyNote": "2026-01-01~2026-12-03 대출일 기준 반납완료 이력. 대출일 최신순. (12-03 18:03 조회 시 11-25 이후 신규 반납 없음)"
+ "historyNote": "2026-01-01~2026-12-04 대출일 기준 반납완료 이력. 대출일 최신순. (12-04 06:37 조회 시 11-25 이후 신규 반납 없음)"
 }
