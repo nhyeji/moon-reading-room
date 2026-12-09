@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-09 06:39",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-09 06:36~06:37 조회)",
+ "updatedAt": "2026-12-09 18:06",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-09 18:03~18:04 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,7 +10,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-09 06:36",
+   "verifiedAt": "2026-12-09 18:03",
    "notice": "대출가능회원 · 대출 5권(반납 12-14·12-17)",
    "noticeLevel": "ok",
    "loans": [
@@ -132,7 +132,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-09 06:37",
+   "verifiedAt": "2026-12-09 18:04",
    "notice": "대출가능회원",
    "noticeLevel": "ok",
    "loans": [],
@@ -1500,5 +1500,5 @@
    "acctLabel": "회원 2"
   }
  ],
- "historyNote": "2026-01-01~2026-12-09 대출일 기준 반납완료 이력. 대출일 최신순. (12-09 06:37 조회 시 11-25 이후 신규 반납 없음)"
+ "historyNote": "2026-01-01~2026-12-09 대출일 기준 반납완료 이력. 대출일 최신순. (12-09 18:04 조회 시 11-25 이후 신규 반납 없음)"
 }
