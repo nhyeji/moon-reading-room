@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>1~2월 데일리 체크리스트 & 알림</title>
+<style>
+  :root {
+    --bg: #F8FAFC;
+    --card-bg: #FFFFFF;
+    --navy: #152238;
+    --navy-sub: #BAC6DA;
+    --text-main: #0F172A;
+    --text-sub: #64748B;
+    --border: #E2E8F0;
+    --border-soft: #F1F5F9;
+    --accent: #2563EB;
+    --success: #10B981;
+    --school: #4F46E5;
+    --warn: #F59E0B;
+
+    /* Category styles */
+    --korean-bg: #EDE9FE;
+    --korean-border: #C4B5FD;
+    --korean-text: #4C1D95;
+
+    --math-calc-bg: #E0F2FE;
+    --math-calc-border: #7DD3FC;
+    --math-calc-text: #075985;
+
+    --math-tut-bg: #FCE4D6;
+    --math-tut-border: #F0BCA0;
+    --math-tut-text: #7C2D12;
+
+    --math-hw-bg: #F8CBAD;
+    --math-hw-border: #E8A278;
+    --math-hw-text: #7C2D12;
+
+    --eng-acad-bg: #FFF2CC;
+    --eng-acad-border: #F2D688;
+    --eng-acad-text: #713F12;
+
+    --eng-online-bg: #FFE699;
+    --eng-online-border: #EBC35F;
+    --eng-online-text: #713F12;
+
+    --piano-bg: #E2F0DE;
+    --piano-border: #B8D8B0;
+    --piano-text: #166534;
+
+    --school-bg: #E0E7FF;
+    --school-border: #A5B4FC;
+    --school-text: #3730A3;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text-main);
+    line-height: 1.5;
+    padding-bottom: 48px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+  /* Header & Live Clock */
+  .header {
+    background: var(--navy);
+    border-radius: 18px;
+    padding: 20px 22px;
+    color: #FFFFFF;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(21, 34, 56, 0.16);
+  }
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .header-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    color: #E2E8F0;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+
+  .header-title {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .live-clock {
+    text-align: right;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 14px;
+    border-radius: 12px;
+    min-width: 145px;
+  }
+
+  .clock-time {
+    font-size: 24px;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+  }
+
+  .clock-date {
+    font-size: 12px;
+    color: var(--navy-sub);
+    margin-top: 3px;
+  }
+
+  .progress-wrap {
+    margin-top: 16px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 99px;
+    height: 9px;
+    overflow: hidden;
+  }
+
+  .progress-bar {
+    height: 100%;
+    background: #38BDF8;
+    width: 0%;
+    transition: width 0.3s ease;
+    border-radius: 99px;
+  }
+
+  .progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--navy-sub);
+    margin-top: 6px;
+    font-weight: 600;
+  }
+
+  /* Alarm & Tablet Controls */
+  .alarm-bar {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .alarm-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #94A3B8;
+  }
+
+  .status-dot.on {
+    background: var(--success);
+    box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+  }
+
+  .alarm-btns {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .ctrl-btn {
+    border: 1px solid var(--border);
+    background: var(--border-soft);
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .ctrl-btn.primary {
+    background: var(--accent);
+    color: #FFFFFF;
+    border-color: var(--accent);
+  }
+
+  .ctrl-btn.active {
+    background: var(--success);
+    color: #FFFFFF;
+    border-color: var(--success);
+  }
+
+  .ctrl-btn.warn {
+    background: #FEF3C7;
+    color: #92400E;
+    border-color: #FDE68A;
+  }
+
+  /* Month Tabs */
+  .month-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .month-tab {
+    flex: 1;
+    padding: 11px;
+    text-align: center;
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-sub);
+    cursor: pointer;
+  }
+
+  .month-tab.active {
+    background: var(--navy);
+    color: #FFFFFF;
+    border-color: var(--navy);
+  }
+
+  /* Period Banner */
+  .period-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .period-tag {
+    font-weight: 800;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 8px;
+  }
+
+  .period-tag.vacation { background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; }
+  .period-tag.school { background: #EEF2FF; color: #4338CA; border: 1px solid #C7D2FE; }
+  .period-tag.spring { background: #FDF2F8; color: #BE185D; border: 1px solid #FBCFE8; }
+
+  .period-desc {
+    color: var(--text-sub);
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* Date Navigator */
+  .date-bar {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+
+  .date-btn {
+    background: var(--border-soft);
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--text-main);
+  }
+
+  .date-current {
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .date-main {
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  .date-sub {
+    font-size: 12px;
+    color: var(--text-sub);
+    margin-top: 2px;
+  }
+
+  /* Day Strip */
+  .week-strip {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+    scrollbar-width: none;
+  }
+
+  .week-strip::-webkit-scrollbar { display: none; }
+
+  .day-chip {
+    flex: 0 0 50px;
+    height: 64px;
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .day-chip.active {
+    background: var(--navy);
+    color: #FFFFFF;
+    border-color: var(--navy);
+  }
+
+  .day-chip.active .chip-yoil { color: #94A3B8; }
+  .day-chip.is-school { border-bottom: 3px solid var(--school); }
+
+  .day-chip.has-all-checked::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--success);
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+  }
+
+  .chip-yoil { font-size: 11px; font-weight: 700; color: var(--text-sub); }
+  .chip-date { font-size: 17px; font-weight: 800; }
+
+  /* Sections & Tasks */
+  .section-label {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--text-sub);
+    margin: 18px 4px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .section-badge {
+    font-size: 12px;
+    font-weight: 700;
+    background: var(--border-soft);
+    padding: 3px 9px;
+    border-radius: 8px;
+  }
+
+  .task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .task-card {
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    border-radius: 16px;
+    padding: 15px 18px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: transform 0.12s, background 0.15s;
+  }
+
+  .task-card:active { transform: scale(0.99); }
+
+  .task-card.checked {
+    background: var(--border-soft);
+    opacity: 0.72;
+  }
+
+  .task-card.checked .task-title {
+    text-decoration: line-through;
+    color: var(--text-sub);
+  }
+
+  .task-card.is-now {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+
+  .check-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2.5px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #FFFFFF;
+  }
+
+  .task-card.checked .check-circle {
+    background: var(--success);
+    border-color: var(--success);
+    color: #FFFFFF;
+  }
+
+  .check-circle svg { display: none; width: 16px; height: 16px; }
+  .task-card.checked .check-circle svg { display: block; }
+
+  .task-info { flex: 1; min-width: 0; }
+
+  .task-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+
+  .task-tag {
+    font-size: 12px;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+
+  .task-time {
+    font-size: 13px;
+    color: var(--text-sub);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .task-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--text-main);
+  }
+
+  .task-detail {
+    font-size: 13px;
+    color: var(--text-sub);
+    margin-top: 2px;
+  }
+
+  .action-bar {
+    margin-top: 22px;
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn-all {
+    flex: 1;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1.5px solid var(--border);
+    background: var(--card-bg);
+    color: var(--text-main);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 26px;
+    background: var(--card-bg);
+    border: 1.5px dashed var(--border);
+    border-radius: 14px;
+    color: var(--text-sub);
+    font-size: 14px;
+  }
+
+  /* Fullscreen Alarm Modal */
+  .alarm-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(6px);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+
+  .alarm-modal.open {
+    display: flex;
+    animation: fadeIn 0.2s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .alarm-box {
+    background: #FFFFFF;
+    border-radius: 24px;
+    padding: 32px 26px;
+    max-width: 440px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  }
+
+  .alarm-emoji {
+    font-size: 54px;
+    margin-bottom: 12px;
+    animation: ring 1s ease infinite;
+  }
+
+  @keyframes ring {
+    0%, 100% { transform: rotate(0deg); }
+    20% { transform: rotate(-14deg); }
+    40% { transform: rotate(14deg); }
+    60% { transform: rotate(-10deg); }
+    80% { transform: rotate(10deg); }
+  }
+
+  .alarm-time-badge {
+    display: inline-block;
+    background: #EFF6FF;
+    color: #1D4ED8;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 6px 14px;
+    border-radius: 99px;
+    margin-bottom: 10px;
+  }
+
+  .alarm-title {
+    font-size: 26px;
+    font-weight: 900;
+    color: #0F172A;
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .alarm-detail {
+    font-size: 16px;
+    color: #475569;
+    margin-bottom: 24px;
+  }
+
+  .alarm-ok-btn {
+    width: 100%;
+    background: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 14px;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Header & Live Clock -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="header-badge">1월 ~ 2월 데일리 루틴 (방학 + 등교)</div>
+        <div class="header-title">오늘의 할 일 체크리스트 📝</div>
+      </div>
+      <div class="live-clock">
+        <div class="clock-time" id="liveTime">00:00:00</div>
+        <div class="clock-date" id="liveDate">현재 시각</div>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <div class="progress-info">
+      <span id="progressText">0 / 0 완료</span>
+      <span id="progressPercent">0%</span>
+    </div>
+  </div>
+
+  <!-- Tablet Alarm Controls -->
+  <div class="alarm-bar">
+    <div class="alarm-status">
+      <span class="status-dot" id="alarmDot"></span>
+      <span id="alarmStatusText">알림음 꺼짐 (시작하려면 켜기 탭)</span>
+    </div>
+    <div class="alarm-btns">
+      <button class="ctrl-btn primary" id="btnToggleAlarm" onclick="toggleAlarm()">🔊 알림음 켜기</button>
+      <button class="ctrl-btn" id="btnWakeLock" onclick="toggleWakeLock()">☀️ 화면 계속 켜기</button>
+      <button class="ctrl-btn warn" onclick="testAlarm()">🔔 테스트</button>
+    </div>
+  </div>
+
+  <!-- Month Tabs -->
+  <div class="month-tabs">
+    <button class="month-tab active" id="tabJan" onclick="selectMonth(1)">1월 (31일)</button>
+    <button class="month-tab" id="tabFeb" onclick="selectMonth(2)">2월 (28일)</button>
+  </div>
+
+  <!-- Period Banner -->
+  <div class="period-banner">
+    <div id="periodTag" class="period-tag vacation">겨울방학</div>
+    <div id="periodDesc" class="period-desc">오전 문제집 + 오후 방학 일정</div>
+  </div>
+
+  <!-- Date Navigator -->
+  <div class="date-bar">
+    <button class="date-btn" onclick="shiftDay(-1)">‹</button>
+    <div class="date-current" onclick="goToday()">
+      <div class="date-main" id="dateMainDisplay">2027년 1월 1일 (금)</div>
+      <div class="date-sub" id="dateSubDisplay">오늘 날짜로 이동하려면 탭</div>
+    </div>
+    <button class="date-btn" onclick="shiftDay(1)">›</button>
+  </div>
+
+  <!-- Day Strip -->
+  <div class="week-strip" id="weekStrip"></div>
+
+  <!-- Part 1 -->
+  <div class="section-label">
+    <span id="sec1Title">☀️ 오전 루틴</span>
+    <span class="section-badge" id="sec1Badge">문제집</span>
+  </div>
+  <div class="task-list" id="sec1TaskList"></div>
+
+  <!-- Part 2 -->
+  <div class="section-label" style="margin-top:22px;">
+    <span id="sec2Title">🎒 오후 학원 & 숙제 루틴</span>
+    <span class="section-badge" id="sec2Badge">오후·저녁</span>
+  </div>
+  <div class="task-list" id="sec2TaskList"></div>
+
+  <div class="action-bar">
+    <button class="btn-all" onclick="toggleAllToday(true)">오늘 전체 완료</button>
+    <button class="btn-all" onclick="toggleAllToday(false)">전체 해제</button>
+  </div>
+
+</div>
+
+<!-- Fullscreen Alarm Modal -->
+<div class="alarm-modal" id="alarmModal">
+  <div class="alarm-box">
+    <div class="alarm-emoji">⏰</div>
+    <div class="alarm-time-badge" id="modalTime">10:00 시작</div>
+    <div class="alarm-title" id="modalTitle">빠작 비문학</div>
+    <div class="alarm-detail" id="modalDetail">지금 시작할 시간이에요!</div>
+    <button class="alarm-ok-btn" onclick="dismissAlarm()">확인했어요! ✓</button>
+  </div>
+</div>
+
+<script>
+  // ==========================================
+  // SCHEDULE DEFINITIONS (Public-safe labels)
+  // ==========================================
+  const VACATION_SCHEDULE = {
+    0: {
+      morning: [],
+      afternoon: [
+        { id: 'calc_sun', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:35', title: '기적의 계산법', detail: '하루 2~3쪽 집중' },
+        { id: 'rest_sun', start: '19:35', tag: '휴식', tagClass: 'default', time: '19:35–19:50', title: '15분 휴식', detail: '잠깐 쉬고 숙제 점검' },
+        { id: 'math_check_sun', start: '19:50', tag: '수학', tagClass: 'math-hw', time: '19:50–21:00', title: '수학 숙제 점검', detail: '주간 숙제 검토 및 오답' }
+      ]
+    },
+    1: {
+      morning: [
+        { id: 'kor_vac_mon', start: '10:00', tag: '국어', tagClass: 'korean', time: '10:00–10:30', title: '빠작 비문학', detail: '1회차 지문 읽기 및 문제 풀이' },
+        { id: 'calc_vac_mon', start: '10:40', tag: '연산', tagClass: 'math-calc', time: '10:40–11:05', title: '기적의 계산법', detail: '하루 2쪽 집중 풀기' }
+      ],
+      afternoon: [
+        { id: 'piano_vac_mon', start: '14:30', tag: '피아노', tagClass: 'piano', time: '14:30–15:30', title: '피아노 학원', detail: '오후 2:30–3:30 레슨' },
+        { id: 'mathtut_vac_mon', start: '16:00', tag: '수학과외', tagClass: 'math-tut', time: '16:00–17:10', title: '수학과외 수업', detail: '오후 4:00–5:10' },
+        { id: 'dinner_vac_mon', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사 & 휴식', detail: '오후 6:00–7:00' },
+        { id: 'mathhw_vac_mon', start: '20:00', tag: '수학숙제', tagClass: 'math-hw', time: '20:00–21:00', title: '수학과외 숙제', detail: '당일 배운 내용 복습 및 숙제' }
+      ]
+    },
+    2: {
+      morning: [
+        { id: 'kor_vac_tue', start: '10:00', tag: '국어', tagClass: 'korean', time: '10:00–10:30', title: '빠작 사회', detail: '1회차 지문 읽기 및 문제 풀이' },
+        { id: 'calc_vac_tue', start: '10:40', tag: '연산', tagClass: 'math-calc', time: '10:40–11:05', title: '기적의 계산법', detail: '하루 2쪽 집중 풀기' }
+      ],
+      afternoon: [
+        { id: 'piano_vac_tue', start: '13:40', tag: '피아노', tagClass: 'piano', time: '13:40–14:30', title: '피아노 학원', detail: '오후 1:40–2:30 (셔틀 전)' },
+        { id: 'shuttle_go_vac_tue', start: '14:33', tag: '셔틀', tagClass: 'default', time: '14:33–14:52', title: '학원 셔틀 탑승', detail: '2:33 셔틀 탑승 준비' },
+        { id: 'eng_acad_vac_tue', start: '15:10', tag: '영어학원', tagClass: 'eng-acad', time: '15:10–18:00', title: '영어학원 수업', detail: '오후 3:10–6:00 정규 수업' },
+        { id: 'shuttle_back_vac_tue', start: '18:10', tag: '셔틀', tagClass: 'default', time: '18:10–18:30', title: '하원 셔틀 하차', detail: '오후 6:10–6:30 귀가' },
+        { id: 'dinner_vac_tue', start: '19:00', tag: '저녁', tagClass: 'default', time: '19:00–19:30', title: '저녁식사', detail: '오후 7:00–7:30' },
+        { id: 'enghw_vac_tue', start: '20:00', tag: '영어숙제', tagClass: 'eng-acad', time: '20:00–21:00', title: '영어학원 숙제', detail: '단어 암기 및 복습' }
+      ]
+    },
+    3: {
+      morning: [
+        { id: 'kor_vac_wed', start: '10:00', tag: '국어', tagClass: 'korean', time: '10:00–10:30', title: '빠작 과학', detail: '1회차 지문 읽기 및 문제 풀이' },
+        { id: 'calc_vac_wed', start: '10:40', tag: '연산', tagClass: 'math-calc', time: '10:40–11:05', title: '기적의 계산법', detail: '하루 2쪽 집중 풀기' }
+      ],
+      afternoon: [
+        { id: 'piano_vac_wed', start: '14:30', tag: '피아노', tagClass: 'piano', time: '14:30–15:30', title: '피아노 학원', detail: '오후 2:30–3:30 레슨' },
+        { id: 'mathhw1_vac_wed', start: '16:00', tag: '수학숙제', tagClass: 'math-hw', time: '16:00–17:10', title: '수학과외 숙제 1차', detail: '오후 4:00–5:10' },
+        { id: 'eng_online_vac_wed', start: '17:40', tag: '화상영어', tagClass: 'eng-online', time: '17:40–18:00', title: '원어민 화상영어', detail: '17:40–18:00 (라이팅 보강)' },
+        { id: 'dinner_vac_wed', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사', detail: '오후 6:00–7:00' },
+        { id: 'math_check_vac_wed', start: '20:00', tag: '수학점검', tagClass: 'math-hw', time: '20:00–21:00', title: '수학 숙제 점검', detail: '숙제 마무리 및 오답 점검' }
+      ]
+    },
+    4: {
+      morning: [
+        { id: 'kor_vac_thu', start: '10:00', tag: '국어', tagClass: 'korean', time: '10:00–10:30', title: '빠작 비문학', detail: '1회차 지문 읽기 및 문제 풀이' },
+        { id: 'calc_vac_thu', start: '10:40', tag: '연산', tagClass: 'math-calc', time: '10:40–11:05', title: '기적의 계산법', detail: '하루 2쪽 집중 풀기' }
+      ],
+      afternoon: [
+        { id: 'piano_vac_thu', start: '13:40', tag: '피아노', tagClass: 'piano', time: '13:40–14:30', title: '피아노 학원', detail: '오후 1:40–2:30' },
+        { id: 'shuttle_go_vac_thu', start: '14:33', tag: '셔틀', tagClass: 'default', time: '14:33–14:52', title: '학원 셔틀 탑승', detail: '2:33 셔틀 탑승 준비' },
+        { id: 'eng_acad_vac_thu', start: '15:10', tag: '영어학원', tagClass: 'eng-acad', time: '15:10–18:00', title: '영어학원 수업', detail: '오후 3:10–6:00 정규 수업' },
+        { id: 'shuttle_back_vac_thu', start: '18:10', tag: '셔틀', tagClass: 'default', time: '18:10–18:30', title: '하원 셔틀 하차', detail: '오후 6:10–6:30 귀가' },
+        { id: 'dinner_vac_thu', start: '19:00', tag: '저녁', tagClass: 'default', time: '19:00–19:30', title: '저녁식사', detail: '오후 7:00–7:30' },
+        { id: 'enghw_vac_thu', start: '20:00', tag: '영어숙제', tagClass: 'eng-acad', time: '20:00–21:00', title: '영어학원 숙제', detail: '단어 암기 및 복습' }
+      ]
+    },
+    5: {
+      morning: [
+        { id: 'kor_vac_fri', start: '10:00', tag: '국어', tagClass: 'korean', time: '10:00–10:30', title: '빠작 사회', detail: '1회차 지문 읽기 및 문제 풀이' },
+        { id: 'calc_vac_fri', start: '10:40', tag: '연산', tagClass: 'math-calc', time: '10:40–11:05', title: '기적의 계산법', detail: '하루 2쪽 집중 풀기' }
+      ],
+      afternoon: [
+        { id: 'piano_vac_fri', start: '14:30', tag: '피아노', tagClass: 'piano', time: '14:30–15:30', title: '피아노 학원', detail: '오후 2:30–3:30 레슨' },
+        { id: 'mathtut_vac_fri', start: '16:00', tag: '수학과외', tagClass: 'math-tut', time: '16:00–17:10', title: '수학과외 수업', detail: '오후 4:00–5:10' },
+        { id: 'eng_online_vac_fri', start: '17:40', tag: '화상영어', tagClass: 'eng-online', time: '17:40–18:00', title: '원어민 화상영어', detail: '17:40–18:00 (라이팅 보강)' },
+        { id: 'dinner_vac_fri', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사', detail: '오후 6:00–7:00' },
+        { id: 'mathhw_vac_fri', start: '20:00', tag: '수학숙제', tagClass: 'math-hw', time: '20:00–21:00', title: '수학과외 숙제', detail: '금주 과외 숙제 진행' }
+      ]
+    },
+    6: {
+      morning: [],
+      afternoon: [
+        { id: 'calc_sat', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:35', title: '기적의 계산법', detail: '하루 2~3쪽 집중' },
+        { id: 'rest_sat', start: '19:35', tag: '휴식', tagClass: 'default', time: '19:35–19:50', title: '15분 휴식', detail: '잠깐 쉬고 오답 정리' },
+        { id: 'math_review_sat', start: '19:50', tag: '수학복습', tagClass: 'math-hw', time: '19:50–21:00', title: '주간 수학 오답 정리', detail: '한 주간 부족한 숙제 보충' }
+      ]
+    }
+  };
+
+  // 학기 중 등교 일정 (1/26 개학 ~ 2/12 종업식)
+  const SEMESTER_SCHEDULE = {
+    0: {
+      morning: [],
+      afternoon: [
+        { id: 'calc_sem_sun', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:25', title: '기적의 계산법', detail: '하루 2~3쪽 집중' },
+        { id: 'kor_sem_sun', start: '19:30', tag: '국어', tagClass: 'korean', time: '19:30–20:05', title: '빠작 과학 · 사회', detail: '주말 국어 지문 독해' },
+        { id: 'school_sem_sun', start: '20:10', tag: '학교', tagClass: 'school', time: '20:10–21:00', title: '주간 학교 복습 · 숙제 점검', detail: '등교 주간 준비 및 숙제 점검' }
+      ]
+    },
+    1: {
+      morning: [
+        { id: 'school_mon', start: '08:40', tag: '등교', tagClass: 'school', time: '08:40–14:30', title: '학교 수업 (오후 2:30 종료)', detail: '8:40까지 등교 · 2:30 하교' }
+      ],
+      afternoon: [
+        { id: 'piano_sem_mon', start: '14:40', tag: '피아노', tagClass: 'piano', time: '14:40–15:30', title: '피아노 학원', detail: '오후 2:40–3:30 레슨' },
+        { id: 'mathtut_sem_mon', start: '16:00', tag: '수학과외', tagClass: 'math-tut', time: '16:00–17:10', title: '수학과외 수업', detail: '오후 4:00–5:10' },
+        { id: 'dinner_sem_mon', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사 & 휴식', detail: '오후 6:00–7:00' },
+        { id: 'calc_sem_mon', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:25', title: '기적의 계산법', detail: '7:00–7:25 (하루 2쪽)' },
+        { id: 'mathhw_sem_mon', start: '19:35', tag: '수학숙제', tagClass: 'math-hw', time: '19:35–21:00', title: '수학과외 숙제', detail: '7:35–9:00 집중 과외 숙제' }
+      ]
+    },
+    2: {
+      morning: [
+        { id: 'school_tue', start: '08:40', tag: '등교', tagClass: 'school', time: '08:40–14:30', title: '학교 수업 (오후 2:30 종료)', detail: '8:40까지 등교 · 2:30 하교' }
+      ],
+      afternoon: [
+        { id: 'shuttle_go_sem_tue', start: '14:33', tag: '셔틀', tagClass: 'default', time: '14:33–14:52', title: '학원 셔틀 탑승', detail: '2:33 셔틀 탑승 준비' },
+        { id: 'eng_acad_sem_tue', start: '15:10', tag: '영어학원', tagClass: 'eng-acad', time: '15:10–18:00', title: '영어학원 수업', detail: '오후 3:10–6:00 정규 수업' },
+        { id: 'shuttle_back_sem_tue', start: '18:10', tag: '셔틀', tagClass: 'default', time: '18:10–18:30', title: '하원 셔틀 하차', detail: '오후 6:10–6:30 귀가' },
+        { id: 'dinner_sem_tue', start: '19:00', tag: '저녁', tagClass: 'default', time: '19:00–19:30', title: '저녁식사', detail: '오후 7:00–7:30' },
+        { id: 'calc_sem_tue', start: '19:35', tag: '연산', tagClass: 'math-calc', time: '19:35–20:00', title: '기적의 계산법', detail: '7:35–8:00 (하루 2쪽)' },
+        { id: 'enghw_sem_tue', start: '20:05', tag: '영어숙제', tagClass: 'eng-acad', time: '20:05–21:00', title: '영어학원 숙제', detail: '8:05–9:00 단어 및 복습' }
+      ]
+    },
+    3: {
+      morning: [
+        { id: 'school_wed', start: '08:40', tag: '등교', tagClass: 'school', time: '08:40–14:30', title: '학교 수업 (오후 2:30 종료)', detail: '8:40까지 등교 · 2:30 하교' }
+      ],
+      afternoon: [
+        { id: 'piano_sem_wed', start: '14:40', tag: '피아노', tagClass: 'piano', time: '14:40–15:30', title: '피아노 학원', detail: '오후 2:40–3:30 레슨' },
+        { id: 'mathtut_hw_sem_wed', start: '16:00', tag: '수학숙제', tagClass: 'math-hw', time: '16:00–17:10', title: '수학과외 숙제', detail: '오후 4:00–5:10' },
+        { id: 'eng_online_sem_wed', start: '17:40', tag: '화상영어', tagClass: 'eng-online', time: '17:40–18:00', title: '원어민 화상영어', detail: '17:40–18:00 (라이팅)' },
+        { id: 'dinner_sem_wed', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사', detail: '오후 6:00–7:00' },
+        { id: 'calc_sem_wed', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:25', title: '기적의 계산법', detail: '7:00–7:25 (하루 2쪽)' },
+        { id: 'school_hw_sem_wed', start: '19:35', tag: '학교', tagClass: 'school', time: '19:35–21:00', title: '학교 숙제 · 복습', detail: '7:35–9:00 학교 진도 복습' }
+      ]
+    },
+    4: {
+      morning: [
+        { id: 'school_thu', start: '08:40', tag: '등교', tagClass: 'school', time: '08:40–14:30', title: '학교 수업 (오후 2:30 종료)', detail: '8:40까지 등교 · 2:30 하교' }
+      ],
+      afternoon: [
+        { id: 'shuttle_go_sem_thu', start: '14:33', tag: '셔틀', tagClass: 'default', time: '14:33–14:52', title: '학원 셔틀 탑승', detail: '2:33 셔틀 탑승 준비' },
+        { id: 'eng_acad_sem_thu', start: '15:10', tag: '영어학원', tagClass: 'eng-acad', time: '15:10–18:00', title: '영어학원 수업', detail: '오후 3:10–6:00 정규 수업' },
+        { id: 'shuttle_back_sem_thu', start: '18:10', tag: '셔틀', tagClass: 'default', time: '18:10–18:30', title: '하원 셔틀 하차', detail: '오후 6:10–6:30 귀가' },
+        { id: 'dinner_sem_thu', start: '19:00', tag: '저녁', tagClass: 'default', time: '19:00–19:30', title: '저녁식사', detail: '오후 7:00–7:30' },
+        { id: 'calc_sem_thu', start: '19:35', tag: '연산', tagClass: 'math-calc', time: '19:35–20:00', title: '기적의 계산법', detail: '7:35–8:00 (하루 2쪽)' },
+        { id: 'enghw_sem_thu', start: '20:05', tag: '영어숙제', tagClass: 'eng-acad', time: '20:05–21:00', title: '영어학원 숙제', detail: '8:05–9:00 단어 및 복습' }
+      ]
+    },
+    5: {
+      morning: [
+        { id: 'school_fri', start: '08:40', tag: '등교', tagClass: 'school', time: '08:40–14:30', title: '학교 수업 (오후 2:30 종료)', detail: '8:40까지 등교 · 2:30 하교' }
+      ],
+      afternoon: [
+        { id: 'piano_sem_fri', start: '14:40', tag: '피아노', tagClass: 'piano', time: '14:40–15:30', title: '피아노 학원', detail: '오후 2:40–3:30 레슨' },
+        { id: 'mathtut_sem_fri', start: '16:00', tag: '수학과외', tagClass: 'math-tut', time: '16:00–17:10', title: '수학과외 수업', detail: '오후 4:00–5:10' },
+        { id: 'eng_online_sem_fri', start: '17:40', tag: '화상영어', tagClass: 'eng-online', time: '17:40–18:00', title: '원어민 화상영어', detail: '17:40–18:00 (라이팅)' },
+        { id: 'dinner_sem_fri', start: '18:00', tag: '저녁', tagClass: 'default', time: '18:00–19:00', title: '저녁식사', detail: '오후 6:00–7:00' },
+        { id: 'calc_sem_fri', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:25', title: '기적의 계산법', detail: '7:00–7:25 (하루 2쪽)' },
+        { id: 'mathhw_sem_fri', start: '19:35', tag: '수학숙제', tagClass: 'math-hw', time: '19:35–21:00', title: '수학과외 숙제', detail: '7:35–9:00 과외 숙제' }
+      ]
+    },
+    6: {
+      morning: [],
+      afternoon: [
+        { id: 'calc_sem_sat', start: '19:00', tag: '연산', tagClass: 'math-calc', time: '19:00–19:25', title: '기적의 계산법', detail: '하루 2~3쪽 집중' },
+        { id: 'kor_sem_sat', start: '19:30', tag: '국어', tagClass: 'korean', time: '19:30–20:00', title: '빠작 비문학', detail: '주말 국어 지문 독해' },
+        { id: 'math_review_sem_sat', start: '20:05', tag: '수학복습', tagClass: 'math-hw', time: '20:05–21:00', title: '주간 수학 오답 정리', detail: '부족한 과외 숙제 보충' }
+      ]
+    }
+  };
+
+  const YOIL_NAMES = ['일', '월', '화', '수', '목', '금', '토'];
+  let currentYear = 2027;
+  let currentMonth = 1;
+  let currentDay = 1;
+
+  // Alarm & WakeLock State
+  let alarmEnabled = false;
+  let audioCtx = null;
+  let wakeLock = null;
+  let lastTriggeredKey = '';
+
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function getDateKey(y, m, d) { return `${y}-${pad(m)}-${pad(d)}`; }
+  function getDaysInMonth(y, m) { return new Date(y, m, 0).getDate(); }
+
+  function getPeriodInfo(y, m, d) {
+    if (m === 1) {
+      if (d < 26) {
+        return { type: 'vacation', label: '❄️ 겨울방학', desc: '오전 문제집 루틴 (10:00–11:05) + 오후 방학 일정' };
+      } else {
+        const special = (d === 26) ? ' [개학일!]' : '';
+        return { type: 'school', label: '🏫 등교 · 학기 중' + special, desc: '오후 2:30 하교 기준 학기 중 루틴 (화목 영어학원)' };
+      }
+    } else if (m === 2) {
+      if (d <= 12) {
+        const special = (d === 12) ? ' [종업식!]' : '';
+        return { type: 'school', label: '🏫 등교 · 학기 중' + special, desc: '오후 2:30 하교 기준 학기 중 루틴 (화목 영어학원)' };
+      } else {
+        return { type: 'spring', label: '🌸 봄방학', desc: '오전 문제집 루틴 (10:00–11:05) + 오후 방학 일정' };
+      }
+    }
+    return { type: 'vacation', label: '방학', desc: '' };
+  }
+
+  function getScheduleForDate(y, m, d) {
+    const period = getPeriodInfo(y, m, d);
+    const dt = new Date(y, m - 1, d);
+    const dow = dt.getDay();
+    if (period.type === 'school') {
+      return { period, isSchool: true, data: SEMESTER_SCHEDULE[dow] };
+    }
+    return { period, isSchool: false, data: VACATION_SCHEDULE[dow] };
+  }
+
+  function init() {
+    const now = new Date();
+    if (now.getFullYear() === 2027 && (now.getMonth() === 0 || now.getMonth() === 1)) {
+      currentYear = 2027;
+      currentMonth = now.getMonth() + 1;
+      currentDay = now.getDate();
+    } else {
+      const savedDate = sessionStorage.getItem('selected_date');
+      if (savedDate) {
+        const parts = savedDate.split('-');
+        currentYear = parseInt(parts[0], 10);
+        currentMonth = parseInt(parts[1], 10);
+        currentDay = parseInt(parts[2], 10);
+      }
+    }
+    renderMonthTabs();
+    renderDayStrip();
+    renderDateDisplays();
+    renderTasks();
+    updateClock();
+    setInterval(updateClock, 1000);
+  }
+
+  // ==========================================
+  // ALARM & CLOCK ENGINE
+  // ==========================================
+  function updateClock() {
+    const now = new Date();
+    const hh = pad(now.getHours());
+    const mm = pad(now.getMinutes());
+    const ss = pad(now.getSeconds());
+    document.getElementById('liveTime').textContent = `${hh}:${mm}:${ss}`;
+    const m = now.getMonth() + 1;
+    const d = now.getDate();
+    const y = YOIL_NAMES[now.getDay()];
+    document.getElementById('liveDate').textContent = `${m}월 ${d}일 (${y})`;
+
+    // Check if an alarm should fire at this minute
+    if (alarmEnabled && ss === '00') {
+      checkScheduleAlarm(now, `${hh}:${mm}`);
+    } else if (alarmEnabled && parseInt(ss, 10) < 5) {
+      checkScheduleAlarm(now, `${hh}:${mm}`);
+    }
+  }
+
+  function checkScheduleAlarm(now, hmStr) {
+    const y = now.getFullYear();
+    const m = now.getMonth() + 1;
+    const d = now.getDate();
+    // Use today's real date if in Jan/Feb 2027, otherwise check currently viewed day's schedule
+    const targetY = (y === 2027 && (m === 1 || m === 2)) ? y : currentYear;
+    const targetM = (y === 2027 && (m === 1 || m === 2)) ? m : currentMonth;
+    const targetD = (y === 2027 && (m === 1 || m === 2)) ? d : currentDay;
+
+    const schedObj = getScheduleForDate(targetY, targetM, targetD);
+    const allTasks = [...schedObj.data.morning, ...schedObj.data.afternoon];
+
+    const keyPrefix = `${targetY}-${pad(targetM)}-${pad(targetD)}_${hmStr}`;
+    if (lastTriggeredKey === keyPrefix) return;
+
+    const match = allTasks.find(t => t.start === hmStr);
+    if (match) {
+      lastTriggeredKey = keyPrefix;
+      triggerAlarm(match);
+    }
+  }
+
+  function toggleAlarm() {
+    if (!alarmEnabled) {
+      // Unlock AudioContext on user gesture
+      try {
+        const AudioContext = window.AudioContext || window.webkitAudioContext;
+        if (AudioContext) {
+          audioCtx = new AudioContext();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+        }
+      } catch (e) {}
+      alarmEnabled = true;
+      document.getElementById('alarmDot').classList.add('on');
+      document.getElementById('alarmStatusText').textContent = '알림음 켜짐 · 일정 시작 시 자동 알림';
+      const btn = document.getElementById('btnToggleAlarm');
+      btn.textContent = '🔊 알림 켜짐';
+      btn.classList.remove('primary');
+      btn.classList.add('active');
+      playChime();
+    } else {
+      alarmEnabled = false;
+      document.getElementById('alarmDot').classList.remove('on');
+      document.getElementById('alarmStatusText').textContent = '알림음 꺼짐 (시작하려면 켜기 탭)';
+      const btn = document.getElementById('btnToggleAlarm');
+      btn.textContent = '🔊 알림음 켜기';
+      btn.classList.remove('active');
+      btn.classList.add('primary');
+    }
+  }
+
+  async function toggleWakeLock() {
+    const btn = document.getElementById('btnWakeLock');
+    if (wakeLock) {
+      try { await wakeLock.release(); } catch (e) {}
+      wakeLock = null;
+      btn.textContent = '☀️ 화면 계속 켜기';
+      btn.classList.remove('active');
+      return;
+    }
+    if ('wakeLock' in navigator) {
+      try {
+        wakeLock = await navigator.wakeLock.request('screen');
+        btn.textContent = '☀️ 화면 켜짐 유지중';
+        btn.classList.add('active');
+        wakeLock.addEventListener('release', () => {
+          wakeLock = null;
+          btn.textContent = '☀️ 화면 계속 켜기';
+          btn.classList.remove('active');
+        });
+      } catch (e) {
+        btn.textContent = '☀️ 화면 설정 확인';
+      }
+    } else {
+      btn.textContent = '☀️ 기기 설정에서 유지';
+    }
+  }
+
+  function playChime() {
+    try {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return;
+      if (!audioCtx) audioCtx = new AudioContext();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+
+      // Play cheerful 3-note chime twice (C5 - E5 - G5 - C6)
+      const notes = [523.25, 659.25, 783.99, 1046.50, 523.25, 659.25, 783.99, 1046.50];
+      notes.forEach((freq, idx) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        const startTime = audioCtx.currentTime + idx * 0.16;
+        gain.gain.setValueAtTime(0.001, startTime);
+        gain.gain.exponentialRampToValueAtTime(0.35, startTime + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001, startTime + 0.35);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(startTime);
+        osc.stop(startTime + 0.38);
+      });
+    } catch (e) {}
+  }
+
+  function speakNotice(text) {
+    try {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'ko-KR';
+        utter.rate = 0.95;
+        window.speechSynthesis.speak(utter);
+      }
+    } catch (e) {}
+  }
+
+  function triggerAlarm(task) {
+    playChime();
+    speakNotice(`${task.start}입니다. ${task.title} 시작할 시간이에요!`);
+    document.getElementById('modalTime').textContent = `${task.time}`;
+    document.getElementById('modalTitle').textContent = task.title;
+    document.getElementById('modalDetail').textContent = task.detail + ' — 지금 시작해 볼까요?';
+    document.getElementById('alarmModal').classList.add('open');
+  }
+
+  function testAlarm() {
+    if (!alarmEnabled) toggleAlarm();
+    triggerAlarm({
+      start: '10:00',
+      time: '10:00–10:30 (알림 테스트)',
+      title: '빠작 비문학',
+      detail: '1회차 지문 읽기 및 문제 풀이'
+    });
+  }
+
+  function dismissAlarm() {
+    document.getElementById('alarmModal').classList.remove('open');
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  // ==========================================
+  // CHECKLIST UI & STORAGE
+  // ==========================================
+  function selectMonth(m) {
+    currentMonth = m;
+    currentDay = 1;
+    saveSelectedDate();
+    renderMonthTabs();
+    renderDayStrip();
+    renderDateDisplays();
+    renderTasks();
+  }
+
+  function selectDay(d) {
+    currentDay = d;
+    saveSelectedDate();
+    renderDayStrip();
+    renderDateDisplays();
+    renderTasks();
+  }
+
+  function shiftDay(delta) {
+    const maxDays = getDaysInMonth(currentYear, currentMonth);
+    let nextDay = currentDay + delta;
+    if (nextDay < 1) {
+      if (currentMonth === 2) { currentMonth = 1; currentDay = 31; } else return;
+    } else if (nextDay > maxDays) {
+      if (currentMonth === 1) { currentMonth = 2; currentDay = 1; } else return;
+    } else {
+      currentDay = nextDay;
+    }
+    saveSelectedDate();
+    renderMonthTabs();
+    renderDayStrip();
+    renderDateDisplays();
+    renderTasks();
+  }
+
+  function goToday() {
+    const today = new Date();
+    if (today.getFullYear() === 2027 && (today.getMonth() === 0 || today.getMonth() === 1)) {
+      currentYear = 2027;
+      currentMonth = today.getMonth() + 1;
+      currentDay = today.getDate();
+    } else {
+      currentYear = 2027;
+      currentMonth = 1;
+      currentDay = 1;
+    }
+    saveSelectedDate();
+    renderMonthTabs();
+    renderDayStrip();
+    renderDateDisplays();
+    renderTasks();
+  }
+
+  function saveSelectedDate() {
+    sessionStorage.setItem('selected_date', getDateKey(currentYear, currentMonth, currentDay));
+  }
+
+  function renderMonthTabs() {
+    document.getElementById('tabJan').className = 'month-tab' + (currentMonth === 1 ? ' active' : '');
+    document.getElementById('tabFeb').className = 'month-tab' + (currentMonth === 2 ? ' active' : '');
+  }
+
+  function renderDateDisplays() {
+    const dt = new Date(currentYear, currentMonth - 1, currentDay);
+    const yoil = YOIL_NAMES[dt.getDay()];
+    const period = getPeriodInfo(currentYear, currentMonth, currentDay);
+
+    document.getElementById('dateMainDisplay').textContent = `${currentYear}년 ${currentMonth}월 ${currentDay}일 (${yoil})`;
+    document.getElementById('dateSubDisplay').textContent = period.desc;
+
+    const tagEl = document.getElementById('periodTag');
+    tagEl.className = 'period-tag ' + period.type;
+    tagEl.textContent = period.label;
+    document.getElementById('periodDesc').textContent = period.desc;
+  }
+
+  function renderDayStrip() {
+    const strip = document.getElementById('weekStrip');
+    strip.innerHTML = '';
+    const maxDays = getDaysInMonth(currentYear, currentMonth);
+
+    for (let d = 1; d <= maxDays; d++) {
+      const dt = new Date(currentYear, currentMonth - 1, d);
+      const dow = dt.getDay();
+      const period = getPeriodInfo(currentYear, currentMonth, d);
+
+      const chip = document.createElement('div');
+      chip.className = 'day-chip' + (d === currentDay ? ' active' : '');
+      if (period.type === 'school') chip.classList.add('is-school');
+      chip.onclick = () => selectDay(d);
+
+      const yoilSpan = document.createElement('span');
+      yoilSpan.className = 'chip-yoil';
+      yoilSpan.textContent = YOIL_NAMES[dow];
+      if (dow === 0) yoilSpan.style.color = '#EF4444';
+      if (dow === 6) yoilSpan.style.color = '#3B82F6';
+
+      const dateSpan = document.createElement('span');
+      dateSpan.className = 'chip-date';
+      dateSpan.textContent = d;
+
+      chip.appendChild(yoilSpan);
+      chip.appendChild(dateSpan);
+
+      if (isAllDoneForDate(currentYear, currentMonth, d)) {
+        chip.classList.add('has-all-checked');
+      }
+
+      strip.appendChild(chip);
+    }
+
+    setTimeout(() => {
+      const activeChip = strip.querySelector('.day-chip.active');
+      if (activeChip) activeChip.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }, 50);
+  }
+
+  function isAllDoneForDate(y, m, d) {
+    const schedObj = getScheduleForDate(y, m, d);
+    const allTasks = [...schedObj.data.morning, ...schedObj.data.afternoon];
+    if (allTasks.length === 0) return false;
+    const dateKey = getDateKey(y, m, d);
+    return allTasks.every(t => localStorage.getItem(`chk_${dateKey}_${t.id}`) === '1');
+  }
+
+  function getTagStyle(tagClass) {
+    switch (tagClass) {
+      case 'korean': return 'background: var(--korean-bg); border: 1px solid var(--korean-border); color: var(--korean-text);';
+      case 'math-calc': return 'background: var(--math-calc-bg); border: 1px solid var(--math-calc-border); color: var(--math-calc-text);';
+      case 'math-tut': return 'background: var(--math-tut-bg); border: 1px solid var(--math-tut-border); color: var(--math-tut-text);';
+      case 'math-hw': return 'background: var(--math-hw-bg); border: 1px solid var(--math-hw-border); color: var(--math-hw-text);';
+      case 'eng-acad': return 'background: var(--eng-acad-bg); border: 1px solid var(--eng-acad-border); color: var(--eng-acad-text);';
+      case 'eng-online': return 'background: var(--eng-online-bg); border: 1px solid var(--eng-online-border); color: var(--eng-online-text);';
+      case 'piano': return 'background: var(--piano-bg); border: 1px solid var(--piano-border); color: var(--piano-text);';
+      case 'school': return 'background: var(--school-bg); border: 1px solid var(--school-border); color: var(--school-text);';
+      default: return 'background: var(--border-soft); border: 1px solid var(--border); color: var(--text-sub);';
+    }
+  }
+
+  function renderTasks() {
+    const schedObj = getScheduleForDate(currentYear, currentMonth, currentDay);
+    const dateKey = getDateKey(currentYear, currentMonth, currentDay);
+    const dt = new Date(currentYear, currentMonth - 1, currentDay);
+    const dow = dt.getDay();
+
+    const sec1List = document.getElementById('sec1TaskList');
+    const sec2List = document.getElementById('sec2TaskList');
+    sec1List.innerHTML = '';
+    sec2List.innerHTML = '';
+
+    const isSchool = schedObj.isSchool;
+    const isWeekend = (dow === 0 || dow === 6);
+
+    if (isSchool) {
+      if (isWeekend) {
+        document.getElementById('sec1Title').textContent = '☀️ 주말 루틴';
+        document.getElementById('sec1Badge').textContent = '자유시간';
+        document.getElementById('sec2Title').textContent = '📖 주말 유지 학습 (19:00–21:00)';
+        document.getElementById('sec2Badge').textContent = '총 2시간';
+      } else {
+        document.getElementById('sec1Title').textContent = '🏫 등교 및 학교 일과';
+        document.getElementById('sec1Badge').textContent = '오후 2:30 하교';
+        document.getElementById('sec2Title').textContent = '🎒 방과후 학원 & 과외 루틴';
+        document.getElementById('sec2Badge').textContent = '하교 후';
+      }
+    } else {
+      if (isWeekend) {
+        document.getElementById('sec1Title').textContent = '☀️ 주말 오전';
+        document.getElementById('sec1Badge').textContent = '자유시간';
+        document.getElementById('sec2Title').textContent = '📖 주말 유지 학습 (19:00–21:00)';
+        document.getElementById('sec2Badge').textContent = '총 2시간';
+      } else {
+        document.getElementById('sec1Title').textContent = '☀️ 오전 문제집 루틴 (10:00–11:05)';
+        document.getElementById('sec1Badge').textContent = '매일 국어+연산';
+        document.getElementById('sec2Title').textContent = '🎒 오후 학원 & 과외 루틴';
+        document.getElementById('sec2Badge').textContent = '오후·저녁';
+      }
+    }
+
+    let totalTasks = schedObj.data.morning.length + schedObj.data.afternoon.length;
+    let checkedCount = 0;
+
+    if (schedObj.data.morning.length === 0) {
+      sec1List.innerHTML = '<div class="empty-state">지정된 오전 필수 학습이 없습니다. (충분한 휴식 및 독서)</div>';
+    } else {
+      schedObj.data.morning.forEach(item => {
+        const key = `chk_${dateKey}_${item.id}`;
+        const isChecked = localStorage.getItem(key) === '1';
+        if (isChecked) checkedCount++;
+        sec1List.appendChild(createTaskElement(item, key, isChecked));
+      });
+    }
+
+    if (schedObj.data.afternoon.length === 0) {
+      sec2List.innerHTML = '<div class="empty-state">오후 일정이 없습니다.</div>';
+    } else {
+      schedObj.data.afternoon.forEach(item => {
+        const key = `chk_${dateKey}_${item.id}`;
+        const isChecked = localStorage.getItem(key) === '1';
+        if (isChecked) checkedCount++;
+        sec2List.appendChild(createTaskElement(item, key, isChecked));
+      });
+    }
+
+    const pct = totalTasks > 0 ? Math.round((checkedCount / totalTasks) * 100) : 0;
+    document.getElementById('progressBar').style.width = pct + '%';
+    document.getElementById('progressText').textContent = `${checkedCount} / ${totalTasks} 완료`;
+    document.getElementById('progressPercent').textContent = pct + '%';
+  }
+
+  function createTaskElement(item, storageKey, isChecked) {
+    const card = document.createElement('div');
+    card.className = 'task-card' + (isChecked ? ' checked' : '');
+    card.onclick = () => {
+      const newVal = localStorage.getItem(storageKey) === '1' ? '0' : '1';
+      localStorage.setItem(storageKey, newVal);
+      renderTasks();
+      renderDayStrip();
+    };
+
+    const circle = document.createElement('div');
+    circle.className = 'check-circle';
+    circle.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+
+    const info = document.createElement('div');
+    info.className = 'task-info';
+
+    const top = document.createElement('div');
+    top.className = 'task-top';
+
+    const tag = document.createElement('span');
+    tag.className = 'task-tag';
+    tag.style = getTagStyle(item.tagClass);
+    tag.textContent = item.tag;
+
+    const time = document.createElement('span');
+    time.className = 'task-time';
+    time.textContent = item.time;
+
+    top.appendChild(tag);
+    top.appendChild(time);
+
+    const title = document.createElement('div');
+    title.className = 'task-title';
+    title.textContent = item.title;
+
+    const detail = document.createElement('div');
+    detail.className = 'task-detail';
+    detail.textContent = item.detail;
+
+    info.appendChild(top);
+    info.appendChild(title);
+    info.appendChild(detail);
+
+    card.appendChild(circle);
+    card.appendChild(info);
+    return card;
+  }
+
+  function toggleAllToday(targetState) {
+    const schedObj = getScheduleForDate(currentYear, currentMonth, currentDay);
+    const allTasks = [...schedObj.data.morning, ...schedObj.data.afternoon];
+    const dateKey = getDateKey(currentYear, currentMonth, currentDay);
+    allTasks.forEach(item => {
+      localStorage.setItem(`chk_${dateKey}_${item.id}`, targetState ? '1' : '0');
+    });
+    renderTasks();
+    renderDayStrip();
+  }
+
+  window.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
