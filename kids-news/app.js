@@ -63,8 +63,42 @@
 
   /* ---------- data ---------- */
   function loadData() {
+    var isWeb = location.protocol === 'http:' || location.protocol === 'https:';
+    if (isWeb) {
+      return fetch('data/issues.json?t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .catch(function () {
+          if (window.KIDS_NEWS_DATA) return window.KIDS_NEWS_DATA;
+          throw new Error('no data');
+        });
+    }
     if (window.KIDS_NEWS_DATA) return Promise.resolve(window.KIDS_NEWS_DATA);
     return fetch('data/issues.json', { cache: 'no-store' }).then(function (r) { return r.json(); });
+  }
+
+  function latestIssueNo(data) {
+    var list = (data && data.issues) || [];
+    return list.length ? list[list.length - 1].no : '';
+  }
+
+  function refreshIfNeeded() {
+    if (location.protocol !== 'http:' && location.protocol !== 'https:') return;
+    fetch('data/issues.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (next) {
+        if (!next || !next.issues || !next.issues.length) return;
+        var prevLatest = latestIssueNo(DATA);
+        var nextLatest = latestIssueNo(next);
+        if (String(prevLatest) !== String(nextLatest) || next.issues.length !== (DATA.issues || []).length) {
+          DATA = next;
+          sSave('kd.v1.issue', '');
+          render();
+        }
+      })
+      .catch(function () { /* ignore offline */ });
   }
 
   function pickIssue(no) {
@@ -671,7 +705,8 @@
 
   /* ---------- render ---------- */
   function render() {
-    ISSUE = pickIssue(load(LS.issue, (DATA.issues[DATA.issues.length - 1] || {}).no));
+    var chosen = sLoad('kd.v1.issue', '');
+    ISSUE = pickIssue(chosen || latestIssueNo(DATA));
     document.documentElement.lang = LANG === 'ko' ? 'ko' : 'en';
     renderChrome();
     sudCache = {}; cwCache = {}; wsCache = {}; quizCache = {};
@@ -878,9 +913,14 @@
   });
 
   $('#issueSelect').addEventListener('change', function (ev) {
-    save(LS.issue, ev.target.value);
+    sSave('kd.v1.issue', ev.target.value);
     render();
   });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') refreshIfNeeded();
+  });
+  window.addEventListener('focus', refreshIfNeeded);
 
   $('#printBtn').addEventListener('click', function () { window.print(); });
 

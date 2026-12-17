@@ -1,0 +1,18 @@
+{
+  "name": "하루 한 장 키즈 신문",
+  "short_name": "키즈 신문",
+  "description": "월·수·금 아침마다 새 호수로 자동 갱신되는 예비 초4 어린이 신문",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3eb",
+  "theme_color": "#16233c",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
