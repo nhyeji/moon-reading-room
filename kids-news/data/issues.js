@@ -54,6 +54,10 @@ window.KIDS_NEWS_DATA = {
     "ko": "KEY WORDS",
     "en": "KEY WORDS"
    },
+   "summary": {
+    "ko": "한 줄 요약",
+    "en": "In one line"
+   },
    "shortNews": {
     "ko": "짧은 뉴스",
     "en": "Short News"
@@ -606,6 +610,10 @@ window.KIDS_NEWS_DATA = {
        "ko": "나란히 선 별 세 개를 찾은 뒤, 그 아래 왼쪽을 보세요.",
        "en": "Find the three stars in a row, then look below and to the left."
       }
+     },
+     "summary": {
+      "ko": "겨울 저녁 남쪽 하늘에서 별 세 개가 나란히 선 오리온을 찾아보세요.",
+      "en": "On a winter evening, look south for three stars in a row: that is Orion."
      },
      "keywords": [
       {

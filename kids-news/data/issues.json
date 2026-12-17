@@ -17,6 +17,7 @@
       "page1Label": { "ko": "1면", "en": "PAGE 1" },
       "page2Label": { "ko": "2면", "en": "PAGE 2" },
       "keywords": { "ko": "KEY WORDS", "en": "KEY WORDS" },
+      "summary": { "ko": "한 줄 요약", "en": "In one line" },
       "shortNews": { "ko": "짧은 뉴스", "en": "Short News" },
       "shortNewsSub": { "ko": "다른 분야에서 온 두 가지 소식", "en": "Two more stories from other fields" },
       "sources": { "ko": "출처", "en": "Sources" },
@@ -164,6 +165,7 @@
           ],
           "q1": { "label": { "ko": "무슨 일이 일어나나요?", "en": "What is happening?" }, "text": { "ko": "겨울 저녁 남쪽 하늘에서 아주 밝은 별자리를 쉽게 볼 수 있어요.", "en": "A very bright group of stars is easy to see in the southern sky on winter evenings." } },
           "q2": { "label": { "ko": "어떻게 찾나요?", "en": "How can you find it?" }, "text": { "ko": "나란히 선 별 세 개를 찾은 뒤, 그 아래 왼쪽을 보세요.", "en": "Find the three stars in a row, then look below and to the left." } },
+          "summary": { "ko": "겨울 저녁 남쪽 하늘에서 별 세 개가 나란히 선 오리온을 찾아보세요.", "en": "On a winter evening, look south for three stars in a row: that is Orion." },
           "keywords": [
             { "en": "constellation", "ko": "별자리" },
             { "en": "belt", "ko": "허리띠" },

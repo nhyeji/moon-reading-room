@@ -137,7 +137,7 @@ a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2p
 .sheet{padding:18px 0 8px;outline:none}
 .sheet[hidden]{display:none}
 .sheet-head{
-  display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;
   border-bottom:1px solid var(--line);padding-bottom:5px;margin-bottom:14px;
   font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);
 }
@@ -172,6 +172,9 @@ a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2p
 .qa-item{border-left:3px solid var(--teal);background:var(--tint);padding:7px 11px;border-radius:0 2px 2px 0}
 .qa-item b{display:block;font-size:.68rem;letter-spacing:.08em;color:var(--teal);text-transform:uppercase;margin-bottom:1px}
 .qa-item p{font-size:.9rem}
+
+.summary{margin:10px 0 0;padding:8px 11px;background:var(--ink);color:var(--paper);border-radius:3px;font-size:.9rem;line-height:1.55}
+.summary b{display:block;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mustard);margin-bottom:2px}
 
 .numbers{
   display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);
@@ -547,6 +550,8 @@ html[lang="en"] .latin{display:none}
   .curiosity .lead-text p{font-size:7pt;line-height:1.36;margin-bottom:1.6pt}
   .curiosity .qa{margin-top:2.5pt}
   .curiosity .qa-item p{font-size:6.4pt}
+  .curiosity .summary{margin-top:2.5pt;padding:2pt 4pt;font-size:6.4pt;background:#111;color:#fff}
+  .curiosity .summary b{font-size:4.4pt;color:#e8c37a;margin-bottom:.5pt}
   .curiosity .sources{font-size:4.8pt}
   .coloring img{aspect-ratio:4/3;max-height:34mm;border:.5pt dashed #999}
   .coloring .story{font-size:6.4pt;margin-top:2pt;line-height:1.35}

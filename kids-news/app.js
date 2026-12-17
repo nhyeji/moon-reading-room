@@ -646,6 +646,7 @@
         (c.caption ? '<figcaption>' + esc(T(c.caption)) + '</figcaption>' : '') + '</figure>' +
         '<div class="lead-text">' + c.body.map(function (t) { return '<p>' + esc(T(t)) + '</p>'; }).join('') + '</div></div>' +
       '<div class="qa">' + qaHTML(c.q1) + qaHTML(c.q2) + '</div>' +
+      (c.summary ? '<p class="summary"><b>' + esc(T(UI.summary)) + '</b>' + esc(T(c.summary)) + '</p>' : '') +
       keywordsHTML(c) +
       '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(c.sources)) + '</p>' +
     '</article>';
