@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17 06:40",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-17 06:37~06:39 조회)",
+ "updatedAt": "2026-12-18 06:44",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-18 06:40~06:43 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,9 +10,9 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-17 06:37",
-   "notice": "대출가능회원 · 대출 4권(반납 12-17)",
-   "noticeLevel": "ok",
+   "verifiedAt": "2026-12-18 06:43",
+   "notice": "대출정지회원(연체중) · 대출 4권(반납기한 12-17 경과)",
+   "noticeLevel": "warn",
    "loans": [
     {
      "title": "요괴 객주 호원각",
@@ -25,7 +25,7 @@
      "library": "구의제3동도서관",
      "loanedAt": "2026-12-03",
      "dueAt": "2026-12-17",
-     "status": "상호대차 대출중",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -39,7 +39,7 @@
      "library": "구의제3동도서관",
      "loanedAt": "2026-12-03",
      "dueAt": "2026-12-17",
-     "status": "상호대차 대출중",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -53,7 +53,7 @@
      "library": "구의제3동도서관",
      "loanedAt": "2026-12-03",
      "dueAt": "2026-12-17",
-     "status": "상호대차 대출중",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -67,7 +67,7 @@
      "library": "중곡도서관",
      "loanedAt": "2026-12-03",
      "dueAt": "2026-12-17",
-     "status": "상호대차 대출중",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     }
    ],
@@ -112,7 +112,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-17 06:39",
+   "verifiedAt": "2026-12-18 06:41",
    "notice": "대출가능회원 · 대출 5권(반납 2027-01-01)",
    "noticeLevel": "ok",
    "loans": [
