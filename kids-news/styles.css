@@ -44,7 +44,7 @@
 
 *,*::before,*::after{box-sizing:border-box}
 
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;font-size:18px}
 
 body{
   margin:0;
@@ -164,7 +164,7 @@ a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2p
   background:var(--tint);
 }
 .lead-fig figcaption,.figcap{font-size:.7rem;color:var(--ink-soft);margin-top:4px;line-height:1.45}
-.lead-text p{margin-bottom:.6em;font-size:1rem}
+.lead-text p{margin-bottom:.7em;font-size:1.05rem;line-height:1.7}
 .lead-text p:last-child{margin-bottom:0}
 .lead-text strong{background:linear-gradient(transparent 62%, var(--tint) 62%);padding:0 1px}
 
@@ -209,8 +209,8 @@ html[lang="en"] .latin{display:none}
 .short-fig{margin:9px 0 0}
 .short-fig img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;border:1px solid var(--line-soft)}
 .short-card .body{margin-top:8px}
-.short-card .body p{font-size:.9rem;margin-bottom:.5em}
-.short-card .qa-item p{font-size:.84rem}
+.short-card .body p{font-size:.98rem;line-height:1.65;margin-bottom:.55em}
+.short-card .qa-item p{font-size:.92rem}
 .short-card .sources{margin-top:8px}
 
 /* ---------- strip: idiom / one line / words ---------- */
@@ -429,6 +429,7 @@ html[lang="en"] .latin{display:none}
   .sq-board{width:min(100%,260px)}
 }
 @media (min-width:1040px){
+  html{font-size:19px}
   .p2-grid{
     grid-template-columns:1.05fr 1fr;
     grid-template-areas:
@@ -436,7 +437,7 @@ html[lang="en"] .latin{display:none}
       "col ox"
       "thk trace";
   }
-  .lead-text p{font-size:1.03rem}
+  .lead-text p{font-size:1.06rem}
 }
 
 /* ==========================================================================
