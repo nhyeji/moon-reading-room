@@ -641,9 +641,9 @@
   function tracingHTML(d) {
     var koWord = T(d.word);
     var enWord = d.english || koWord;
-    var rows = '<div class="trace-row">' + [0, 1, 2].map(function () {
-      return '<div class="trace-cell">' + esc(enWord) + '</div>';
-    }).join('') + '</div>';
+    var rows = [0, 1, 2].map(function () {
+      return '<div class="trace-row"><div class="trace-cell">' + esc(enWord) + '</div></div>';
+    }).join('');
     return '<section class="puzzle tracing">' +
       '<h3>' + esc(T(d.title)) + '</h3>' +
       '<div class="trace-word"><span class="hw">' + esc(enWord) + '</span><span class="en">' + esc(koWord) + '</span>' + (d.hanja ? '<span class="hj">' + esc(d.hanja) + '</span>' : '') + '</div>' +
