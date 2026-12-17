@@ -184,8 +184,8 @@ a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2p
 .sources{
   font-size:.68rem;color:var(--ink-soft);margin-top:10px;padding-top:6px;border-top:1px solid var(--line-soft);
 }
-.sources::before{content:"출처 ";font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-html[lang="en"] .sources::before{content:"Sources ";}
+.src-label{font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-right:.4em}
+html[lang="en"] .latin{display:none}
 
 /* key words (English edition) */
 .kw{margin:10px 0 0;border:1px dashed var(--mustard);background:var(--tint-2);padding:7px 10px;border-radius:2px}

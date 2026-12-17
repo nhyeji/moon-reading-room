@@ -140,7 +140,7 @@
         return '<li><b>' + esc(T(n.value)) + '</b><span>' + esc(T(n.label)) + '</span></li>';
       }).join('') + '</ul>' : '') +
       keywordsHTML(a) +
-      '<p class="sources">' + esc(T(a.sources)) + '</p>' +
+      '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(a.sources)) + '</p>' +
     '</article>';
   }
 
@@ -155,7 +155,7 @@
       '<div class="body">' + a.body.map(function (p) { return '<p>' + esc(T(p)) + '</p>'; }).join('') + '</div>' +
       '<div class="qa">' + qaHTML(a.q1) + qaHTML(a.q2) + '</div>' +
       keywordsHTML(a) +
-      '<p class="sources">' + esc(T(a.sources)) + '</p>' +
+      '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(a.sources)) + '</p>' +
     '</article>';
   }
 
@@ -647,7 +647,7 @@
         '<div class="lead-text">' + c.body.map(function (t) { return '<p>' + esc(T(t)) + '</p>'; }).join('') + '</div></div>' +
       '<div class="qa">' + qaHTML(c.q1) + qaHTML(c.q2) + '</div>' +
       keywordsHTML(c) +
-      '<p class="sources">' + esc(T(c.sources)) + '</p>' +
+      '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(c.sources)) + '</p>' +
     '</article>';
     html += coloringHTML(p.coloring);
     html += '<div class="puzzles">' + (p.puzzles || []).map(puzzleHTML).join('') + '</div>';
