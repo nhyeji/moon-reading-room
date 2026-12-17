@@ -670,13 +670,13 @@
     var c = p.curiosity;
     var html = '';
     html += '<div class="sheet-head"><b>' + esc(T(UI.page2Label)) + '</b><span>' + esc(tabName(1)) + '</span><span>' + esc(T(ISSUE.dateLabel)) + '</span></div>';
-    html += '<div class="p2-grid">';
+    html += '<div class="p2-grid"><div class="p2-col p2-left">';
     html += '<article class="curiosity">' +
       '<div class="kicker-row"><span class="chip">' + esc(T(c.kicker)) + '</span>' +
         (c.place ? '<span class="place">' + esc(T(c.place)) + '</span>' : '') + '</div>' +
       '<h2 class="headline">' + emphas(T(c.headline), T(c.emphasis)) + '</h2>' +
       '<p class="deck">' + esc(T(c.deck)) + '</p>' +
-      '<div class="lead-body"><figure class="lead-fig"><img src="' + esc(ISSUE.assets + c.image) + '" alt="' + esc(T(c.alt)) + '" loading="lazy" decoding="async">' +
+      '<div class="lead-body"><figure class="lead-fig"><img src="' + esc(ISSUE.assets + c.image) + '" alt="' + esc(T(c.alt)) + '" loading="eager" decoding="async">' +
         (c.caption ? '<figcaption>' + esc(T(c.caption)) + '</figcaption>' : '') + '</figure>' +
         '<div class="lead-text">' + c.body.map(function (t) { return '<p>' + esc(T(t)) + '</p>'; }).join('') + '</div></div>' +
       '<div class="qa">' + qaHTML(c.q1) + qaHTML(c.q2) + '</div>' +
@@ -686,10 +686,15 @@
     '</article>';
     html += coloringHTML(p.coloring);
     html += tracingHTML(p.tracing);
-    html += '<div class="puzzles">' + (p.puzzles || []).map(puzzleHTML).join('') + '</div>';
+    var pzs = p.puzzles || [];
+    if (pzs.length > 0) html += puzzleHTML(pzs[0], 0);
+    html += '</div><div class="p2-col p2-right">';
+    if (pzs.length > 1) {
+      html += pzs.slice(1).map(function (pz, idx) { return puzzleHTML(pz, idx + 1); }).join('');
+    }
     html += oxHTML(p.ox);
     html += thinkingHTML(p.thinking);
-    html += '</div>';
+    html += '</div></div>';
     $('#page2').innerHTML = html;
 
     (p.puzzles || []).forEach(function (pz, i) {
