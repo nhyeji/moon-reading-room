@@ -452,7 +452,7 @@ html[lang="en"] .latin{display:none}
     --tint:#f2eee4;--tint-2:#fbf7ee;--shadow:none;
   }
   html,body{background:#fff !important;color:#111 !important}
-  body{font-size:9.6pt;line-height:1.46;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:9.2pt;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .wrap{max-width:none;padding:0;margin:0}
   .skip,.controls-wrap,.tabs-wrap,.print-hint,.site-foot,.modal,.big-btn,.pad,.puzzle-actions,.tabs{display:none !important}
   p,li{orphans:1;widows:1}
@@ -477,12 +477,12 @@ html[lang="en"] .latin{display:none}
   .kicker-row{gap:5pt;margin-bottom:2.5pt}
   .chip{font-size:6.4pt;padding:1.2pt 4.5pt;letter-spacing:.1em}
   .place{font-size:6.6pt}
-  .headline{font-size:17.5pt;line-height:1.15}
-  .deck{font-size:8.8pt;margin-top:2.5pt}
-  .lead-body{display:grid;grid-template-columns:62mm 1fr;gap:4mm;margin-top:4pt;align-items:start}
-  .lead-fig img{aspect-ratio:4/3;max-height:43mm;object-fit:cover;border:.5pt solid #999}
-  .lead-fig figcaption{font-size:6.2pt;margin-top:2pt;line-height:1.35}
-  .lead-text p{font-size:9.6pt;line-height:1.46;margin-bottom:3pt}
+  .headline{font-size:16.8pt;line-height:1.14}
+  .deck{font-size:8.4pt;margin-top:2pt}
+  .lead-body{display:grid;grid-template-columns:60mm 1fr;gap:4mm;margin-top:3.5pt;align-items:start}
+  .lead-fig img{aspect-ratio:4/3;max-height:42mm;object-fit:cover;border:.5pt solid #999}
+  .lead-fig figcaption{font-size:6pt;margin-top:1.5pt;line-height:1.3}
+  .lead-text p{font-size:9.2pt;line-height:1.42;margin-bottom:2.5pt}
   .qa{gap:3pt;margin-top:3.5pt}
   .qa-item{padding:2.5pt 5pt;border-left-width:2pt;break-inside:avoid}
   .qa-item b{font-size:6.4pt}
@@ -508,10 +508,10 @@ html[lang="en"] .latin{display:none}
   .short-card .head-area{grid-area:head}
   .short-card .short-fig{grid-area:fig;margin:0}
   .short-card .short-fig img{aspect-ratio:1/1;height:23mm;width:23mm;object-fit:cover}
-  .short-card .headline{font-size:9.8pt;line-height:1.2}
-  .short-card .deck{font-size:7.4pt;margin-top:1.5pt;line-height:1.36}
-  .short-card .body{grid-area:body;margin-top:2.5pt}
-  .short-card .body p{font-size:8.1pt;line-height:1.38;margin-bottom:1.5pt}
+  .short-card .headline{font-size:9.4pt;line-height:1.18}
+  .short-card .deck{font-size:7.1pt;margin-top:1pt;line-height:1.34}
+  .short-card .body{grid-area:body;margin-top:2pt}
+  .short-card .body p{font-size:7.9pt;line-height:1.36;margin-bottom:1.5pt}
   .short-card .qa{grid-area:qa;margin-top:2.5pt;gap:2pt}
   .short-card .qa-item{padding:2pt 4pt}
   .short-card .qa-item b{font-size:5.8pt}
@@ -520,23 +520,23 @@ html[lang="en"] .latin{display:none}
   .short-card .kw{display:none}
 
   /* ---- strip ---- */
-  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:4.5pt;padding-top:3.5pt;border-top-width:1pt}
-  .box{padding:4.5pt 5.5pt;border:.5pt solid #999;break-inside:avoid}
-  .box-title{font-size:8.8pt;padding-bottom:2pt;margin-bottom:3pt}
-  .box-sub{font-size:6.2pt}
-  .idiom-word{font-size:14.5pt}
-  .idiom-read{font-size:7pt}
-  .idiom-mean{font-size:8pt;margin-top:2.5pt}
-  .idiom-ex{font-size:7.4pt;margin-top:3pt}
-  .oneline li{font-size:7.8pt;padding:2pt 0;grid-template-columns:10pt 1fr;gap:3pt;line-height:1.4}
-  .oneline .ic{font-size:7.8pt}
-  .attr{font-size:5.4pt;margin-top:2.5pt;line-height:1.35}
-  .words li{padding:2pt 0}
-  .words .w{gap:5pt}
-  .words .w b{font-size:8.4pt}
-  .words .w .han{font-size:6.4pt}
-  .words .w .en{font-size:6.2pt}
-  .words p{font-size:7.2pt;line-height:1.32}
+  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:4pt;padding-top:3pt;border-top-width:1pt}
+  .box{padding:3.5pt 4.5pt;border:.5pt solid #999;break-inside:avoid}
+  .box-title{font-size:8.4pt;padding-bottom:1.5pt;margin-bottom:2.5pt}
+  .box-sub{font-size:6pt}
+  .idiom-word{font-size:13.8pt}
+  .idiom-read{font-size:6.8pt}
+  .idiom-mean{font-size:7.7pt;margin-top:2pt}
+  .idiom-ex{font-size:7pt;margin-top:2.5pt}
+  .oneline li{font-size:7.4pt;padding:1.6pt 0;grid-template-columns:9.5pt 1fr;gap:2.5pt;line-height:1.36}
+  .oneline .ic{font-size:7.4pt}
+  .attr{font-size:5.2pt;margin-top:2pt;line-height:1.3}
+  .words li{padding:1.5pt 0}
+  .words .w{gap:4.5pt}
+  .words .w b{font-size:8pt}
+  .words .w .han{font-size:6.2pt}
+  .words .w .en{font-size:6pt}
+  .words p{font-size:6.9pt;line-height:1.3}
 
   /* ---- page 2: two flowing columns ---- */
   .p2-grid{display:block !important;column-count:2;column-gap:4.5mm;column-fill:balance}
