@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>하루 한 장 키즈 신문 · The Kids Daily</title>
+<meta name="description" content="매일 아침 5분, 세상이 보이는 어린이 신문. 한국어와 쉬운 영자신문을 함께 읽고 A4 두 장으로 인쇄할 수 있어요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316233c'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="masthead-wrap">
+  <div class="wrap">
+    <div class="meta-row">
+      <span class="meta-no" id="metaNo">제1호</span>
+      <span class="meta-date" id="metaDate">2026년 12월 17일 목요일</span>
+      <span class="meta-edition" id="metaEdition">수요일형 · 말랑 과학·자연</span>
+    </div>
+    <div class="masthead">
+      <p class="latin">The Kids Daily</p>
+      <h1 class="masthead-title" id="mastheadTitle">하루 한 장 키즈 신문</h1>
+      <p class="tagline" id="tagline">매일 아침 5분, 세상이 보이는 어린이 신문</p>
+    </div>
+  </div>
+</header>
+
+<div class="controls-wrap">
+  <div class="wrap controls">
+    <div class="lang-switch" role="group" aria-label="신문 언어">
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">🇰🇷 한국어</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">🇺🇸 English 영자신문</button>
+    </div>
+    <label class="issue-select">
+      <span class="issue-select-label" id="issueLabel">호수 선택</span>
+      <select id="issueSelect" aria-label="신문 호수 선택"></select>
+    </label>
+    <button type="button" class="print-btn" id="printBtn">🖨️ A4 2쪽 인쇄 / PDF 저장</button>
+  </div>
+  <p class="print-hint wrap" id="printHint">PC 브라우저에서 누르면 1면·2면이 A4 두 장으로 나와요.</p>
+</div>
+
+<nav class="tabs-wrap" aria-label="신문 면 보기">
+  <div class="wrap tabs" role="tablist">
+    <button type="button" class="tab" role="tab" id="tab1" aria-controls="page1" aria-selected="true" data-page="1">
+      <span class="tab-num">1</span><span class="tab-text">1면 · 오늘의 뉴스</span>
+    </button>
+    <button type="button" class="tab" role="tab" id="tab2" aria-controls="page2" aria-selected="false" tabindex="-1" data-page="2">
+      <span class="tab-num">2</span><span class="tab-text">2면 · 호기심 &amp; 퀴즈</span>
+    </button>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+    <section class="sheet" id="page1" role="tabpanel" aria-labelledby="tab1" tabindex="0"></section>
+    <section class="sheet" id="page2" role="tabpanel" aria-labelledby="tab2" tabindex="0" hidden></section>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p id="footLine">하루 한 장 키즈 신문 · MOON's Reading Room</p>
+    <p class="foot-note" id="footNote"></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="그림 크게 보기" hidden>
+  <button type="button" class="modal-close" id="modalClose" aria-label="닫기">✕</button>
+  <img id="modalImg" alt="">
+</div>
+
+<script src="data/issues.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
