@@ -475,10 +475,10 @@ html[lang="en"] .sources::before{content:"Sources ";}
   .place{font-size:5.6pt}
   .headline{font-size:15pt;line-height:1.12}
   .deck{font-size:7.4pt;margin-top:1.5pt}
-  .lead-body{display:grid;grid-template-columns:56mm 1fr;gap:4mm;margin-top:3pt;align-items:start}
-  .lead-fig img{aspect-ratio:4/3;max-height:42mm;object-fit:cover;border:.5pt solid #999}
+  .lead-body{display:grid;grid-template-columns:58mm 1fr;gap:4mm;margin-top:3pt;align-items:start}
+  .lead-fig img{aspect-ratio:4/3;max-height:46mm;object-fit:cover;border:.5pt solid #999}
   .lead-fig figcaption{font-size:5.2pt;margin-top:1pt;line-height:1.3}
-  .lead-text p{font-size:7.7pt;line-height:1.4;margin-bottom:2pt}
+  .lead-text p{font-size:8.1pt;line-height:1.42;margin-bottom:2.2pt}
   .qa{gap:2pt;margin-top:3pt}
   .qa-item{padding:2pt 4pt;border-left-width:2pt;break-inside:avoid}
   .qa-item b{font-size:5.2pt}
@@ -498,20 +498,20 @@ html[lang="en"] .sources::before{content:"Sources ";}
   .short-head span{font-size:5.6pt}
   .shorts{grid-template-columns:1fr 1fr;gap:3.5mm}
   .short-card{
-    padding:3pt 4pt;border:.5pt solid #999;break-inside:avoid;
-    display:grid;grid-template-columns:19mm 1fr;grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:2.4mm;
+    padding:3.5pt 4.5pt;border:.5pt solid #999;break-inside:avoid;
+    display:grid;grid-template-columns:21mm 1fr;grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:2.6mm;
   }
   .short-card .head-area{grid-area:head}
   .short-card .short-fig{grid-area:fig;margin:0}
-  .short-card .short-fig img{aspect-ratio:1/1;height:19mm;width:19mm;object-fit:cover}
-  .short-card .headline{font-size:8pt;line-height:1.15}
-  .short-card .deck{font-size:6pt;margin-top:1pt;line-height:1.35}
+  .short-card .short-fig img{aspect-ratio:1/1;height:21mm;width:21mm;object-fit:cover}
+  .short-card .headline{font-size:8.4pt;line-height:1.15}
+  .short-card .deck{font-size:6.3pt;margin-top:1pt;line-height:1.35}
   .short-card .body{grid-area:body;margin-top:1.5pt}
-  .short-card .body p{font-size:6.8pt;line-height:1.34;margin-bottom:1.2pt}
+  .short-card .body p{font-size:7.1pt;line-height:1.36;margin-bottom:1.4pt}
   .short-card .qa{grid-area:qa;margin-top:1.5pt;gap:1.2pt}
   .short-card .qa-item{padding:1.4pt 3pt}
-  .short-card .qa-item b{font-size:4.6pt}
-  .short-card .qa-item p{font-size:6pt;line-height:1.3}
+  .short-card .qa-item b{font-size:4.8pt}
+  .short-card .qa-item p{font-size:6.3pt;line-height:1.32}
   .short-card .sources{grid-area:src;font-size:4.8pt;margin-top:1.5pt;padding-top:1pt}
   .short-card .kw{display:none}
 
@@ -540,7 +540,6 @@ html[lang="en"] .sources::before{content:"Sources ";}
     margin:0 0 3.5mm;break-inside:avoid;
     border:.5pt solid #999;padding:3.5pt 4.5pt;
   }
-  .curiosity{margin-top:0}
   .curiosity .headline{font-size:12.5pt}
   .curiosity .deck{font-size:6.8pt}
   .curiosity .lead-body{display:grid;grid-template-columns:32mm 1fr;gap:3mm}
@@ -552,9 +551,9 @@ html[lang="en"] .sources::before{content:"Sources ";}
   .coloring img{aspect-ratio:4/3;max-height:34mm;border:.5pt dashed #999}
   .coloring .story{font-size:6.4pt;margin-top:2pt;line-height:1.35}
   .coloring .storyline{font-size:6pt;margin-top:2pt;padding-top:2pt}
-  .puzzles{display:block}
-  .puzzle{border:0;padding:0;margin:0}
-  .puzzle + .puzzle{margin-top:3.5mm;padding-top:3pt;border-top:.5pt dotted #999}
+  .puzzles{display:contents}
+  .puzzle{border:.5pt solid #999;padding:3.5pt 4.5pt;margin:0 0 3.5mm;break-inside:avoid}
+  .puzzle + .puzzle{margin-top:0;padding-top:3.5pt;border-top:.5pt solid #999}
   .puzzle h3{font-size:8pt}
   .puzzle .rules{font-size:5.8pt;margin:1pt 0 3pt;line-height:1.3}
   .sudoku{display:grid;grid-template-columns:26mm 1fr;gap:3mm}
