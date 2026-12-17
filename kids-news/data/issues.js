@@ -910,7 +910,7 @@ window.KIDS_NEWS_DATA = {
     },
     "tracing": {
      "title": {
-      "ko": "✏️ 오늘의 단어 따라쓰기",
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
       "en": "✏️ Word of the Day"
      },
      "word": {

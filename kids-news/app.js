@@ -639,14 +639,14 @@
 
   /* --- tracing --- */
   function tracingHTML(d) {
-    var word = T(d.word);
-    var rows = '';
-    for (var r = 0; r < 3; r++) {
-      rows += '<div class="trace-row">' + [0, 1, 2, 3].map(function () { return '<div class="trace-cell">' + esc(word) + '</div>'; }).join('') + '</div>';
-    }
+    var koWord = T(d.word);
+    var enWord = d.english || koWord;
+    var rows = '<div class="trace-row">' + [0, 1, 2].map(function () {
+      return '<div class="trace-cell">' + esc(enWord) + '</div>';
+    }).join('') + '</div>';
     return '<section class="puzzle tracing">' +
       '<h3>' + esc(T(d.title)) + '</h3>' +
-      '<div class="trace-word"><span class="hw">' + esc(word) + '</span><span class="hj">' + esc(d.hanja) + '</span><span class="en">' + esc(d.english) + '</span></div>' +
+      '<div class="trace-word"><span class="hw">' + esc(enWord) + '</span><span class="en">' + esc(koWord) + '</span>' + (d.hanja ? '<span class="hj">' + esc(d.hanja) + '</span>' : '') + '</div>' +
       '<p class="trace-hint">' + esc(T(d.meaning)) + ' · ' + esc(T(UI.trace)) + '</p>' +
       '<div class="trace-rows">' + rows + '</div>' +
     '</section>';

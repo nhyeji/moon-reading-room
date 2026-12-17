@@ -246,7 +246,7 @@
           "message": { "ko": "오늘의 한 마디: 끝까지 해 내는 하루가 내일의 나를 만듭니다.", "en": "Word for today: a day finished to the end builds tomorrow's you." }
         },
         "tracing": {
-          "title": { "ko": "✏️ 오늘의 단어 따라쓰기", "en": "✏️ Word of the Day" },
+          "title": { "ko": "✏️ 오늘의 영단어 따라쓰기", "en": "✏️ Word of the Day" },
           "word": { "ko": "탐사", "en": "탐사" },
           "hanja": "探査",
           "english": "exploration",
