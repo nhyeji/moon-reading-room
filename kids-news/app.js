@@ -185,7 +185,7 @@
         '<h3 class="headline">' + emphas(T(a.headline), T(a.emphasis)) + '</h3>' +
         '<p class="deck">' + esc(T(a.deck)) + '</p>' +
       '</div>' +
-      '<figure class="short-fig"><img src="' + esc(ISSUE.assets + a.image) + '" alt="' + esc(T(a.alt)) + '" loading="lazy" decoding="async"></figure>' +
+      '<figure class="short-fig"><img src="' + esc(ISSUE.assets + a.image) + '" alt="' + esc(T(a.alt)) + '" loading="eager" decoding="async"></figure>' +
       '<div class="body">' + a.body.map(function (p) { return '<p>' + esc(T(p)) + '</p>'; }).join('') + '</div>' +
       '<div class="qa">' + qaHTML(a.q1) + qaHTML(a.q2) + '</div>' +
       keywordsHTML(a) +
@@ -246,7 +246,7 @@
   function coloringHTML(d) {
     return '<aside class="coloring">' +
       '<h3 class="box-title">' + esc(T(d.title)) + '</h3>' +
-      '<img src="' + esc(ISSUE.assets + d.image) + '" alt="' + esc(T(d.alt)) + '" loading="lazy" decoding="async">' +
+      '<img src="' + esc(ISSUE.assets + d.image) + '" alt="' + esc(T(d.alt)) + '" loading="eager" decoding="async">' +
       '<button type="button" class="big-btn" data-act="big" data-src="' + esc(ISSUE.assets + d.image) + '" data-alt="' + esc(T(d.alt)) + '">' + esc(T(UI.bigView)) + '</button>' +
       '<p class="story">' + esc(T(d.story)) + '</p>' +
       '<p class="storyline"><b>' + esc(T(d.storyLine)) + '</b>' + (LANG === 'ko' ? '____________________' : '____________________') + '</p>' +
