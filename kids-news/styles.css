@@ -480,7 +480,7 @@ html[lang="en"] .latin{display:none}
   .headline{font-size:17.5pt;line-height:1.15}
   .deck{font-size:8.8pt;margin-top:2.5pt}
   .lead-body{display:grid;grid-template-columns:62mm 1fr;gap:4mm;margin-top:4pt;align-items:start}
-  .lead-fig img{aspect-ratio:4/3;max-height:48mm;object-fit:cover;border:.5pt solid #999}
+  .lead-fig img{aspect-ratio:4/3;max-height:43mm;object-fit:cover;border:.5pt solid #999}
   .lead-fig figcaption{font-size:6.2pt;margin-top:2pt;line-height:1.35}
   .lead-text p{font-size:9.6pt;line-height:1.46;margin-bottom:3pt}
   .qa{gap:3pt;margin-top:3.5pt}
@@ -497,7 +497,7 @@ html[lang="en"] .latin{display:none}
   .kw li{font-size:7.2pt}
 
   /* ---- short news ---- */
-  .short-head{margin:6.5pt 0 3.5pt;padding-top:3pt;border-top-width:1pt}
+  .short-head{margin:4.5pt 0 3pt;padding-top:2.5pt;border-top-width:1pt}
   .short-head h3{font-size:10.4pt}
   .short-head span{font-size:6.6pt}
   .shorts{grid-template-columns:1fr 1fr;gap:3.5mm}
@@ -511,7 +511,7 @@ html[lang="en"] .latin{display:none}
   .short-card .headline{font-size:9.8pt;line-height:1.2}
   .short-card .deck{font-size:7.4pt;margin-top:1.5pt;line-height:1.36}
   .short-card .body{grid-area:body;margin-top:2.5pt}
-  .short-card .body p{font-size:8.4pt;line-height:1.4;margin-bottom:2pt}
+  .short-card .body p{font-size:8.1pt;line-height:1.38;margin-bottom:1.5pt}
   .short-card .qa{grid-area:qa;margin-top:2.5pt;gap:2pt}
   .short-card .qa-item{padding:2pt 4pt}
   .short-card .qa-item b{font-size:5.8pt}
@@ -520,7 +520,7 @@ html[lang="en"] .latin{display:none}
   .short-card .kw{display:none}
 
   /* ---- strip ---- */
-  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:6.5pt;padding-top:5pt;border-top-width:1pt}
+  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:4.5pt;padding-top:3.5pt;border-top-width:1pt}
   .box{padding:4.5pt 5.5pt;border:.5pt solid #999;break-inside:avoid}
   .box-title{font-size:8.8pt;padding-bottom:2pt;margin-bottom:3pt}
   .box-sub{font-size:6.2pt}

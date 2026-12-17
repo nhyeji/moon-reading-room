@@ -685,10 +685,10 @@
       '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(c.sources)) + '</p>' +
     '</article>';
     html += coloringHTML(p.coloring);
+    html += tracingHTML(p.tracing);
     html += '<div class="puzzles">' + (p.puzzles || []).map(puzzleHTML).join('') + '</div>';
     html += oxHTML(p.ox);
     html += thinkingHTML(p.thinking);
-    html += tracingHTML(p.tracing);
     html += '</div>';
     $('#page2').innerHTML = html;
 
