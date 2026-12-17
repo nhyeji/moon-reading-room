@@ -243,13 +243,29 @@
   }
 
   /* ---------- page 2 ---------- */
-  function coloringHTML(d) {
-    return '<aside class="coloring">' +
-      '<h3 class="box-title">' + esc(T(d.title)) + '</h3>' +
-      '<img src="' + esc(ISSUE.assets + d.image) + '" alt="' + esc(T(d.alt)) + '" loading="eager" decoding="async">' +
-      '<button type="button" class="big-btn" data-act="big" data-src="' + esc(ISSUE.assets + d.image) + '" data-alt="' + esc(T(d.alt)) + '">' + esc(T(UI.bigView)) + '</button>' +
-      '<p class="story">' + esc(T(d.story)) + '</p>' +
-      '<p class="storyline"><b>' + esc(T(d.storyLine)) + '</b>' + (LANG === 'ko' ? '____________________' : '____________________') + '</p>' +
+  function reflectKey() { return 'i' + ISSUE.no + '.reflect'; }
+  function reflectionHTML(d) {
+    d = d || {};
+    var title = (d.title && (!d.title.ko || d.title.ko.indexOf('색칠') === -1))
+      ? T(d.title)
+      : (LANG === 'ko' ? '✍️ 오늘의 생각 기록' : '✍️ Thought Note');
+    var guide = d.prompt
+      ? T(d.prompt)
+      : (LANG === 'ko'
+        ? '오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.'
+        : 'Pick the article that stayed with you most today and write your thoughts and feelings.');
+    var saved = load(reflectKey(), '');
+    var placeholder = LANG === 'ko' ? '여기에 내 생각과 느낀 점을 자유롭게 써 보세요...' : 'Write your thoughts here...';
+    var articleLabel = LANG === 'ko' ? '기억에 남는 기사: ' : 'Favorite article: ';
+    var lines = '<div class="reflect-lines" aria-hidden="true">' +
+      '<div class="reflect-line"><span>' + esc(articleLabel) + '</span></div>' +
+      '<div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div>' +
+    '</div>';
+    return '<aside class="reflect">' +
+      '<h3 class="box-title">' + esc(title) + '</h3>' +
+      '<p class="reflect-guide">' + esc(guide) + '</p>' +
+      '<textarea class="reflect-input" data-act="reflect" rows="5" placeholder="' + esc(placeholder) + '">' + esc(saved) + '</textarea>' +
+      lines +
     '</aside>';
   }
 
@@ -684,7 +700,7 @@
       keywordsHTML(c) +
       '<p class="sources"><span class="src-label">' + esc(T(UI.sources)) + '</span>' + esc(T(c.sources)) + '</p>' +
     '</article>';
-    html += coloringHTML(p.coloring);
+    html += reflectionHTML(p.reflection || p.coloring);
     html += tracingHTML(p.tracing);
     var pzs = p.puzzles || [];
     if (pzs.length > 0) html += puzzleHTML(pzs[0], 0);
@@ -869,6 +885,8 @@
   });
 
   document.addEventListener('input', function (ev) {
+    var ref = ev.target.closest('textarea[data-act="reflect"]');
+    if (ref) { save(reflectKey(), ref.value); return; }
     var inp = ev.target.closest('input[data-act="cw-input"]');
     if (!inp) return;
     var sec = inp.closest('[data-i]');

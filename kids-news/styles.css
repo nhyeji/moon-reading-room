@@ -249,11 +249,14 @@ html[lang="en"] .latin{display:none}
 .curiosity .lead-body{grid-template-columns:1fr;gap:10px}
 .curiosity .lead-text p{font-size:.95rem}
 
-.coloring{border:1px solid var(--line);background:var(--paper-2);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column}
-.coloring img{width:100%;aspect-ratio:4/3;object-fit:contain;border:1px dashed var(--line);background:#fff;border-radius:2px}
-.coloring .story{font-size:.84rem;margin-top:8px;color:var(--ink-soft)}
-.coloring .storyline{font-size:.8rem;margin-top:6px;padding-top:6px;border-top:1px dotted var(--line);color:var(--ink)}
-.coloring .storyline b{color:var(--accent-ink);margin-right:4px}
+.reflect{border:1px solid var(--line);background:var(--paper-2);border-radius:var(--radius);padding:12px;display:flex;flex-direction:column;gap:8px}
+.reflect-guide{font-size:.84rem;color:var(--ink-soft);line-height:1.5}
+.reflect-input{
+  width:100%;min-height:120px;border:1px solid var(--line);border-radius:6px;padding:10px;
+  background:var(--paper);color:var(--ink);font-family:inherit;font-size:.88rem;line-height:1.6;resize:vertical;
+}
+.reflect-input:focus{outline:2px solid var(--teal);outline-offset:-1px}
+.reflect-lines{display:none}
 .big-btn{
   align-self:flex-start;margin-top:8px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);
   border-radius:999px;padding:5px 12px;font-size:.76rem;font-weight:700;cursor:pointer;
@@ -544,9 +547,12 @@ html[lang="en"] .latin{display:none}
   .curiosity .summary{margin-top:2.8pt;padding:2.8pt 4.2pt;font-size:7.7pt;background:#111;color:#fff}
   .curiosity .summary b{font-size:5.3pt;color:#e8c37a;margin-bottom:1pt}
   .curiosity .sources{font-size:5.7pt}
-  .coloring img{aspect-ratio:4/3;max-height:39mm;border:.5pt dashed #999}
-  .coloring .story{font-size:7.8pt;margin-top:2.5pt;line-height:1.38}
-  .coloring .storyline{font-size:7.4pt;margin-top:2.5pt;padding-top:2.5pt}
+  .reflect{gap:2pt}
+  .reflect-guide{font-size:7.6pt;line-height:1.36;margin-bottom:2pt}
+  .reflect-input{display:none !important}
+  .reflect-lines{display:flex;flex-direction:column;gap:0}
+  .reflect-line{height:16.5pt;border-bottom:.6pt dashed #888;display:flex;align-items:flex-end;padding-bottom:2pt;font-size:7.2pt;color:#444}
+  .reflect-line span{font-weight:700;color:#111}
   .puzzles{display:contents}
   .puzzle{border:.5pt solid #999;padding:4.5pt 5.5pt;margin:0 0 2.8mm;break-inside:avoid}
   .puzzle + .puzzle{margin-top:0;padding-top:4.5pt;border-top:.5pt solid #999}
