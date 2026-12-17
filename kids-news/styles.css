@@ -541,59 +541,59 @@ html[lang="en"] .latin{display:none}
   /* ---- page 2: two flowing columns ---- */
   .p2-grid{display:block !important;column-count:2;column-gap:4.5mm;column-fill:balance}
   .p2-grid > *{
-    margin:0 0 3.8mm;break-inside:avoid;
-    border:.5pt solid #999;padding:5pt 6pt;
+    margin:0 0 2.6mm;break-inside:avoid;
+    border:.5pt solid #999;padding:4pt 5pt;
   }
-  .curiosity .headline{font-size:13.8pt}
-  .curiosity .deck{font-size:8pt}
-  .curiosity .lead-body{display:grid;grid-template-columns:34mm 1fr;gap:3mm}
-  .curiosity .lead-fig img{max-height:27mm}
-  .curiosity .lead-text p{font-size:8.6pt;line-height:1.42;margin-bottom:2.2pt}
-  .curiosity .qa{margin-top:3pt}
-  .curiosity .qa-item p{font-size:7.8pt}
-  .curiosity .summary{margin-top:3pt;padding:3pt 4.5pt;font-size:7.8pt;background:#111;color:#fff}
-  .curiosity .summary b{font-size:5.4pt;color:#e8c37a;margin-bottom:1pt}
-  .curiosity .sources{font-size:5.8pt}
-  .coloring img{aspect-ratio:4/3;max-height:44mm;border:.5pt dashed #999}
-  .coloring .story{font-size:8pt;margin-top:3pt;line-height:1.4}
-  .coloring .storyline{font-size:7.5pt;margin-top:3pt;padding-top:3pt}
+  .curiosity .headline{font-size:13.2pt}
+  .curiosity .deck{font-size:7.8pt}
+  .curiosity .lead-body{display:grid;grid-template-columns:32mm 1fr;gap:3mm}
+  .curiosity .lead-fig img{max-height:25mm}
+  .curiosity .lead-text p{font-size:8.2pt;line-height:1.38;margin-bottom:2pt}
+  .curiosity .qa{margin-top:2.5pt}
+  .curiosity .qa-item p{font-size:7.5pt}
+  .curiosity .summary{margin-top:2.5pt;padding:2.5pt 4pt;font-size:7.5pt;background:#111;color:#fff}
+  .curiosity .summary b{font-size:5.2pt;color:#e8c37a;margin-bottom:1pt}
+  .curiosity .sources{font-size:5.6pt}
+  .coloring img{aspect-ratio:4/3;max-height:38mm;border:.5pt dashed #999}
+  .coloring .story{font-size:7.6pt;margin-top:2.5pt;line-height:1.36}
+  .coloring .storyline{font-size:7.2pt;margin-top:2.5pt;padding-top:2.5pt}
   .puzzles{display:contents}
-  .puzzle{border:.5pt solid #999;padding:5pt 6pt;margin:0 0 3.8mm;break-inside:avoid}
-  .puzzle + .puzzle{margin-top:0;padding-top:5pt;border-top:.5pt solid #999}
-  .puzzle h3{font-size:9.5pt}
-  .puzzle .rules{font-size:7pt;margin:1.5pt 0 3.5pt;line-height:1.36}
-  .sudoku{display:grid;grid-template-columns:36mm 1fr;gap:3.5mm}
-  .sgrid{width:36mm;height:36mm;border-width:1.4pt}
-  .scell{font-size:14pt;border-width:.5pt;min-height:0}
+  .puzzle{border:.5pt solid #999;padding:4pt 5pt;margin:0 0 2.6mm;break-inside:avoid}
+  .puzzle + .puzzle{margin-top:0;padding-top:4pt;border-top:.5pt solid #999}
+  .puzzle h3{font-size:9pt}
+  .puzzle .rules{font-size:6.8pt;margin:1pt 0 3pt;line-height:1.32}
+  .sudoku{display:grid;grid-template-columns:32mm 1fr;gap:3mm}
+  .sgrid{width:32mm;height:32mm;border-width:1.4pt}
+  .scell{font-size:12.5pt;border-width:.5pt;min-height:0}
   .scell[data-c="1"]{border-right:1.4pt solid #111}
   .scell[data-r="1"]{border-bottom:1.4pt solid #111}
-  .quiz-item{padding-top:3.5pt;margin-top:3.5pt;break-inside:avoid}
-  .quiz-q{font-size:8.2pt;line-height:1.4}
-  .quiz-choices{gap:2pt;margin-top:2.5pt}
-  .quiz-choice{padding:2pt 4pt;font-size:7.6pt;line-height:1.36;border-width:.5pt}
-  .quiz-tag{font-size:5.6pt}
-  .quiz-explain{font-size:7pt;padding:2pt 4pt;margin-top:2pt}
-  .ox-list{gap:2.5pt;margin-top:3.5pt}
-  .ox-item{padding:2.5pt 4.5pt;border-width:.5pt;break-inside:avoid}
-  .ox-q{font-size:7.8pt;line-height:1.36;grid-template-columns:8.5pt 1fr;gap:3pt}
-  .ox-opts{margin-top:2pt;gap:4pt}
-  .ox-opt{width:13pt;height:13pt;border-width:.8pt;font-size:7pt;background:#fff}
-  .ox-mark{font-size:6.8pt}
-  .ox-why{font-size:6.5pt;margin-top:1pt;line-height:1.32}
-  .think-q{gap:3pt;margin-top:3pt}
-  .think-q li{font-size:8pt;line-height:1.4;grid-template-columns:9pt 1fr;gap:3pt;padding-bottom:3pt}
-  .think-box{padding:3pt 4.5pt;margin-top:3pt}
-  .think-box b{font-size:6.4pt}
-  .think-box p{font-size:7.2pt;line-height:1.36}
-  .think-msg{font-size:7.5pt;padding:3pt 4.5pt;margin-top:3pt}
-  .trace-word{gap:6pt;margin-bottom:3.5pt}
-  .trace-word .hw{font-size:9.8pt}
-  .trace-word .hj{font-size:7pt}
-  .trace-word .en{font-size:6.5pt}
-  .trace-hint{font-size:6.5pt;margin-bottom:3pt}
-  .trace-rows{gap:2.5pt}
+  .quiz-item{padding-top:3pt;margin-top:3pt;break-inside:avoid}
+  .quiz-q{font-size:7.9pt;line-height:1.36}
+  .quiz-choices{gap:1.5pt;margin-top:2pt}
+  .quiz-choice{padding:1.8pt 3.5pt;font-size:7.3pt;line-height:1.34;border-width:.5pt}
+  .quiz-tag{font-size:5.4pt}
+  .quiz-explain{font-size:6.8pt;padding:1.8pt 3.5pt;margin-top:1.5pt}
+  .ox-list{gap:2pt;margin-top:3pt}
+  .ox-item{padding:2pt 4pt;border-width:.5pt;break-inside:avoid}
+  .ox-q{font-size:7.5pt;line-height:1.34;grid-template-columns:8pt 1fr;gap:2.5pt}
+  .ox-opts{margin-top:1.5pt;gap:3.5pt}
+  .ox-opt{width:12pt;height:12pt;border-width:.8pt;font-size:6.6pt;background:#fff}
+  .ox-mark{font-size:6.5pt}
+  .ox-why{font-size:6.2pt;margin-top:.8pt;line-height:1.28}
+  .think-q{gap:2.5pt;margin-top:2.5pt}
+  .think-q li{font-size:7.7pt;line-height:1.36;grid-template-columns:8.5pt 1fr;gap:2.5pt;padding-bottom:2.5pt}
+  .think-box{padding:2.5pt 4pt;margin-top:2.5pt}
+  .think-box b{font-size:6.2pt}
+  .think-box p{font-size:7pt;line-height:1.32}
+  .think-msg{font-size:7.2pt;padding:2.5pt 4pt;margin-top:2.5pt}
+  .trace-word{gap:6pt;margin-bottom:3pt}
+  .trace-word .hw{font-size:9.5pt}
+  .trace-word .hj{font-size:6.8pt}
+  .trace-word .en{font-size:6.2pt}
+  .trace-hint{font-size:6.2pt;margin-bottom:2.5pt}
+  .trace-rows{gap:2pt}
   .trace-row{gap:0}
-  .trace-cell{font-size:13pt;padding:2.5pt 4pt 1.5pt;color:#c9bda3;text-align:left}
+  .trace-cell{font-size:12pt;padding:2pt 4pt 1pt;color:#c9bda3;text-align:left}
 
   img{image-rendering:auto}
 }
