@@ -195,10 +195,12 @@
     '</section>';
   }
 
+  function tabName(i) { var s = T(UI.tabs[i]); var parts = s.split('·'); return (parts[1] || parts[0]).trim(); }
+
   function renderPage1() {
     var p = ISSUE.p1;
     var html = '';
-    html += '<div class="sheet-head"><b>' + esc(T(UI.page1Label)) + '</b><span>' + esc(T(UI.tabs[0])) + '</span><span>' + esc(T(ISSUE.dateLabel)) + '</span></div>';
+    html += '<div class="sheet-head"><b>' + esc(T(UI.page1Label)) + '</b><span>' + esc(tabName(0)) + '</span><span>' + esc(T(ISSUE.dateLabel)) + '</span></div>';
     html += leadHTML(p.lead);
     html += '<div class="short-head"><h3>' + esc(T(UI.shortNews)) + '</h3><span>' + esc(T(UI.shortNewsSub)) + '</span></div>';
     html += '<div class="shorts">' + p.shorts.map(shortHTML).join('') + '</div>';
@@ -633,7 +635,7 @@
     var p = ISSUE.p2;
     var c = p.curiosity;
     var html = '';
-    html += '<div class="sheet-head"><b>' + esc(T(UI.page2Label)) + '</b><span>' + esc(T(UI.tabs[1])) + '</span><span>' + esc(T(ISSUE.dateLabel)) + '</span></div>';
+    html += '<div class="sheet-head"><b>' + esc(T(UI.page2Label)) + '</b><span>' + esc(tabName(1)) + '</span><span>' + esc(T(ISSUE.dateLabel)) + '</span></div>';
     html += '<div class="p2-grid">';
     html += '<article class="curiosity">' +
       '<div class="kicker-row"><span class="chip">' + esc(T(c.kicker)) + '</span>' +
