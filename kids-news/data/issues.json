@@ -1358,16 +1358,16 @@
           },
           "body": [
             {
-              "ko": "하품이 옮는 것은 감기처럼 병균이 옮는 게 아니에요. 뇌가 다른 사람의 하품을 알아보고 내 몸도 같은 동작을 준비하기 때문이에요.",
-              "en": "A yawn is not like a cold: no germs move from person to person. Your brain recognises another person's yawn and your body gets ready to do the same."
+              "ko": "하품이 옮는 것은 감기처럼 병균이 옮는 게 아니에요. 옆 사람이 크게 하품하면 나도 모르게 입이 벌어지는데, 뇌가 그 움직임을 알아보고 내 몸도 같은 동작을 준비하기 때문이에요.",
+              "en": "A yawn is not like a cold: no germs move from person to person. When someone near you yawns, your mouth opens too, because your brain recognises the movement and your body gets ready to copy it."
             },
             {
               "ko": "하품 영상을 본 사람의 55%가 따라 하품을 했다는 연구도 있어요. 가까운 사이일수록 더 빨리 따라 하고, 정확한 원인은 아직 연구 중이에요.",
               "en": "In one study, 55 out of 100 people yawned after watching a video of yawning. People copy close friends and family sooner, and scientists are still studying the exact cause."
             },
             {
-              "ko": "잠자는 동안 뇌는 낮에 배운 것을 기억으로 정리하고, 깊은 잠에는 키를 크게 하는 성장 호르몬이 많이 나와요. 하루 동안 쌓인 노폐물도 씻어 내요.",
-              "en": "While you sleep, the brain sorts what you learned into memory, and deep sleep brings lots of growth hormone, which helps you grow. Waste from the day is cleaned out too."
+              "ko": "잠자는 동안 뇌는 낮에 배운 것을 기억으로 정리하고, 깊은 잠에는 키를 크게 하는 성장 호르몬이 많이 나와요. 잠은 꿈을 꾸는 렘(REM) 수면까지 오가며 밤새 되풀이되고, 하루 동안 쌓인 노폐물도 씻어 내요.",
+              "en": "While you sleep, the brain sorts what you learned into memory, and deep sleep brings lots of growth hormone, which helps you grow. Sleep moves through REM sleep, when you dream, and cleans out the waste from your day."
             }
           ],
           "q1": {
@@ -1662,8 +1662,8 @@
               "en": "🎭 Move like a panda"
             },
             "text": {
-              "ko": "안전하고 넓은 곳에서 판다처럼 네발로 기어 보세요. 나무를 오르는 동작을 천천히 흉내 내고, 하품하는 사람처럼 입을 크게 벌려 기지개를 켜 보세요.",
-              "en": "In a safe, open space, crawl on all fours like a panda. Copy the slow climb up a tree, then stretch with a big wide yawn."
+              "ko": "안전하고 넓은 곳에서 판다처럼 네발로 기어 보세요. 나무를 오르는 동작을 천천히 흉내 내고, 하품하는 사람처럼 입을 크게 벌려 기지개를 켜 보세요. 하품이 나와도 손으로 입을 가리고 조용히 해 보세요.",
+              "en": "In a safe, open space, crawl on all fours like a panda. Copy the slow climb up a tree, then stretch with a big wide yawn — and cover your mouth when the yawn comes."
             }
           },
           "speak": {

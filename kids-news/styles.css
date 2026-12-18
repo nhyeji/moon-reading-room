@@ -564,8 +564,8 @@ html[lang="en"] .latin{display:none}
   .scell[data-c="1"]{border-right:1.4pt solid #111}
   .scell[data-r="1"]{border-bottom:1.4pt solid #111}
   /* ---- word search ---- */
-  .puzzle-wordsearch .ws{display:grid;grid-template-columns:50mm 1fr;gap:3mm;align-items:start}
-  .ws-grid{max-width:50mm;gap:1pt}
+  .puzzle-wordsearch .ws{display:grid;grid-template-columns:56mm 1fr;gap:3mm;align-items:start}
+  .ws-grid{max-width:56mm;gap:1pt}
   .ws-cell{font-size:8.2pt;border-width:.5pt}
   .ws-words{font-size:7pt;gap:1.5pt 6pt;line-height:1.32}
   .ws-words li em{font-size:6.2pt}
