@@ -975,16 +975,16 @@ window.KIDS_NEWS_DATA = {
      },
      "body": [
       {
-       "ko": "에버랜드 판다월드의 막내 판다 슈바오가 처음으로 야외 방사장에 나섰어요. 슈바오는 올해 6월 3일 엄마 아이바오와 아빠 러바오 사이에서 태어난 암컷 판다예요. 태어날 때 171g이던 몸무게는 지금 9kg을 넘었어요. 언니 푸바오와 쌍둥이 언니 루이바오·후이바오에 이어 바오 가문의 네 번째 아기예요.",
-       "en": "Shu Bao, the youngest panda at Everland's Panda World, went outside into the open yard for the first time. She is a female panda born on June 3 this year to mother Ai Bao and father Le Bao. She weighed only 171 grams at birth, and now she is over 9 kilograms. She is the fourth cub in the Bao family, after her big sister Fu Bao and the twins Rui Bao and Hui Bao."
+       "ko": "에버랜드 판다월드 막내 판다 슈바오가 처음으로 야외 방사장에 나섰어요. 슈바오는 올해 6월 3일 태어난 암컷 판다로, 태어날 때 171g이던 몸무게가 지금은 9kg을 넘었어요. 언니 푸바오와 쌍둥이 언니 루이바오·후이바오에 이어 바오 가문의 네 번째 아기예요.",
+       "en": "Shu Bao, the youngest panda at Everland's Panda World, went outside into the open yard for the first time. She is a female panda born on June 3 this year. She weighed only 171 grams at birth, and now she is over 9 kilograms. She is the fourth cub in the Bao family, after Fu Bao and the twins Rui Bao and Hui Bao."
       },
       {
-       "ko": "사육사 강철원은 슈바오가 안전하게 오르내릴 수 있도록 오르막길에 나무 계단을 만들어 줬어요. 슈바오는 엄마가 도와주기를 기다리지 않았어요. 작은 몸으로 계단을 하나씩 올랐고, 높은 턱을 만나서도 몸을 밀어 올려 혼자 넘었어요. 넓은 잔디밭에 도착하자 이번에는 데굴데굴 구르며 신나게 놀았어요.",
-       "en": "Keeper Kang Cheol-won built wooden steps on the slope so that Shu Bao could go up and down safely. Shu Bao did not wait for her mother's help. She climbed the steps one by one with her small body, and when she met a high edge, she pushed herself up and got over it alone. When she reached the wide grass, she rolled over and over and played with joy."
+       "ko": "사육사 강철원은 슈바오가 안전하게 오르내리도록 오르막길에 나무 계단을 만들어 줬어요. 슈바오는 엄마를 기다리지 않고 계단을 하나씩 올랐고, 높은 턱도 몸을 밀어 올려 혼자 넘었어요. 넓은 잔디밭에서는 데굴데굴 구르며 신나게 놀았어요.",
+       "en": "Keeper Kang Cheol-won built wooden steps on the slope so that Shu Bao could go up and down safely. She did not wait for her mother: she climbed the steps one by one, and when she met a high edge she pushed herself up and got over it alone. On the wide grass she rolled over and over with joy."
       },
       {
-       "ko": "호기심은 거기서 멈추지 않았어요. 슈바오는 높은 나무에 오르는 데 도전했지만, 내려오는 방법이 아직 서툴러 아찔한 순간도 있었어요. 다음 날 강 사육사는 슈바오 몸에 꼭 맞는 나무 타기 단련봉을 만들어 특별 훈련을 시작했어요. 슈바오가 3m 높이 나무를 정복할 수 있을지 기대를 모으고 있어요. 이 이야기는 12월 6일 SBS 「TV 동물농장」의 새 코너 '이 구역의 새끼들'에서 방송됐어요.",
-       "en": "Her curiosity did not stop there. Shu Bao tried to climb a tall tree, but she is not good at coming down yet, so there was a scary moment. The next day, the keeper made a climbing bar just the right size for her and started special training. Everyone is waiting to see if Shu Bao can master a tree that is 3 metres tall. This story was shown on December 6 on SBS's animal show “TV Animal Farm,” in a new corner about baby animals."
+       "ko": "호기심은 거기서 멈추지 않았어요. 슈바오는 높은 나무에 오르는 데 도전했지만 내려오는 법이 아직 서툴렀어요. 다음 날 강 사육사는 슈바오 몸에 맞는 나무 타기 단련봉을 만들어 특별 훈련을 시작했어요. 3m 높이 나무를 정복할 수 있을지 기대를 모아요. 이 이야기는 12월 6일 SBS 「TV 동물농장」에서 방송됐어요.",
+       "en": "Her curiosity did not stop there. Shu Bao tried to climb a tall tree, but she is not good at coming down yet. The next day the keeper made a climbing bar just the right size for her and started special training. Everyone is waiting to see if she can master a tree 3 metres tall. This story was shown on December 6 on SBS's “TV Animal Farm.”"
       }
      ],
      "q1": {
@@ -1078,16 +1078,16 @@ window.KIDS_NEWS_DATA = {
       },
       "body": [
        {
-        "ko": "잠들기까지 몇 초가 남았는지 뇌파만 보고 맞히는 인공지능이 나왔어요. LG AI연구원의 EXAONE 팀은 12월 12일 세계적인 AI 학술대회 '뉴립스(NeurIPS) 2026' 워크숍에서 열린 뇌파·근전도 대회에서 215개 팀 가운데 3위를 했어요.",
-        "en": "A new AI can tell how many seconds are left until you fall asleep, just by reading brain waves. On December 12, the EXAONE team at LG AI Research placed third among 215 teams in a brain-wave contest held at the workshop of NeurIPS 2026, a big AI conference."
+        "ko": "잠들기까지 몇 초가 남았는지 뇌파만 보고 맞히는 인공지능이 나왔어요. LG AI연구원 EXAONE 팀은 12월 12일 세계 AI 학술대회 뉴립스(NeurIPS) 2026과 함께 열린 뇌파·근전도 대회에서 215개 팀 가운데 3위를 했어요.",
+        "en": "A new AI can tell how many seconds are left until you fall asleep, just by reading brain waves. On December 12 the EXAONE team at LG AI Research placed third among 215 teams in a brain-wave contest held with NeurIPS 2026, a big AI conference."
        },
        {
-        "ko": "대회가 낸 문제는 이랬어요. 집에서 헤드밴드를 쓰고 누운 사람의 뇌파가 5초마다 들어오면, 그때까지의 신호만 보고 잠들기까지 남은 시간을 0초에서 600초 사이로 맞히는 거예요. '잠들었다'는 기준은 잠이 수면 2단계(N2)에 처음 들어간 순간으로 정했어요.",
-        "en": "The contest asked this: a person lies at home wearing a headband, and a new piece of brain signal arrives every five seconds. Using only the signal so far, guess how many seconds are left until sleep, from 0 to 600. “Falling asleep” meant the first moment the person entered stage N2 of sleep."
+        "ko": "대회는 헤드밴드로 잰 뇌파가 5초마다 들어올 때, 그 신호만 보고 잠들기까지 남은 시간을 0초에서 600초 사이로 맞히는 문제였어요. '잠들었다'는 기준은 수면 2단계(N2)에 처음 들어간 순간이에요.",
+        "en": "In the contest, a headband sent a new piece of brain signal every five seconds, and the AI had to guess the seconds left until sleep, from 0 to 600, using only that signal. “Asleep” meant the first moment of stage N2."
        },
        {
-        "ko": "LG 팀의 오차는 31.60초였고, 1·2위 팀은 31.59초로 0.01초 차이였어요. 모델이 배운 적 없는 사람의 뇌파도 맞혀야 해서 더 어려운 대회였대요. 이런 기술은 나중에 잠을 편하게 돕는 기기나 수면 습관을 알려 주는 서비스에 쓰일 수 있어요.",
-        "en": "The LG team's error was 31.60 seconds, and the first and second teams scored 31.59 seconds, a gap of only 0.01 seconds. The contest was extra hard because the AI also had to guess for people whose brain waves it had never seen. One day this kind of AI could help gadgets that help people sleep better."
+        "ko": "LG 팀의 오차는 31.60초, 1·2위 팀은 31.59초로 차이가 0.01초였어요. 배운 적 없는 사람의 뇌파도 맞혀야 해서 더 어려웠대요. 이런 기술은 나중에 잠을 돕는 기기에 쓰일 수 있어요.",
+        "en": "The LG team's error was 31.60 seconds, and the top two teams scored 31.59, a gap of 0.01 seconds. The AI also had to guess for people it had never seen. One day this could help gadgets that help people sleep."
        }
       ],
       "q1": {
@@ -1157,16 +1157,16 @@ window.KIDS_NEWS_DATA = {
       },
       "body": [
        {
-        "ko": "겨울 극장가에 어린이 애니메이션이 가득해요. 12월 3일에는 「극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스」가 개봉했어요. 방학을 맞아 할아버지 집에 간 짱구 가족이 요괴 나라로 통하는 마을에 들어가면서 벌어지는 이야기예요. 상영 시간은 약 100분이고 전체관람가예요.",
-        "en": "Winter cinemas are full of films for children. On December 3, “Crayon Shin-chan the Movie: Spooky! My Yokai Vacation” opened. The Shin family visits Grandpa's house for the holidays and walks into a village that leads to a land of yokai, or spirits. The film runs about 100 minutes and everyone may watch it."
+        "ko": "겨울 극장가에 어린이 애니메이션이 가득해요. 12월 3일에는 「극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스」가 개봉했어요. 할아버지 집에 간 짱구 가족이 요괴 나라에서 겪는 이야기로, 약 100분이고 전체관람가예요.",
+        "en": "Winter cinemas are full of films for children. On December 3, “Crayon Shin-chan the Movie: Spooky! My Yokai Vacation” opened. The Shin family visits Grandpa's house and walks into a land of yokai, or spirits. It runs about 100 minutes and everyone may watch it."
        },
        {
-        "ko": "12월 5일에는 「아기상어 크리스마스 스페셜: 산타 선발 대회」가 개봉했어요. 아기상어와 '도둑아기상어'가 올해의 산타 자리를 놓고 겨루는 50분짜리 영화로, 관객이 함께 노래하고 춤추는 '싱 앤 댄스' 영화예요.",
-        "en": "On December 5, “Baby Shark Christmas Special: Santa Selection Contest” opened. It is a 50-minute film where Baby Shark and a new Thief Baby Shark compete to be this year's Santa, and the audience sings and dances along."
+        "ko": "12월 5일에는 아기상어와 '도둑아기상어'가 산타 자리를 놓고 겨루는 「아기상어 크리스마스 스페셜: 산타 선발 대회」가 개봉했어요. 관객이 함께 노래하고 춤추는 50분짜리 영화예요.",
+        "en": "On December 5, “Baby Shark Christmas Special: Santa Selection Contest” opened, where Baby Shark and a Thief Baby Shark compete to be Santa. It is a 50-minute film that you sing and dance along with."
        },
        {
-        "ko": "12월 24일에는 「앵그리버드 3: 버드 아일랜드를 지켜라!」가 개봉할 예정이에요. 세 편 모두 전체관람가라서 가족이 함께 볼 수 있어요. 영화를 고를 때는 상영 시간과 가는 길을 먼저 확인하고, 미리 예매하면 좋아요.",
-        "en": "On December 24, “Angry Birds 3” is coming. All three films are open to every age, so the whole family can go together. Before you choose, check the running time and how to get to the cinema, and booking early helps."
+        "ko": "12월 24일에는 「앵그리버드 3: 버드 아일랜드를 지켜라!」가 개봉할 예정이에요. 세 편 모두 전체관람가라서 가족이 함께 볼 수 있어요.",
+        "en": "On December 24, “Angry Birds 3” is coming. All three films are open to every age, so the whole family can go together."
        }
       ],
       "q1": {
@@ -1357,22 +1357,18 @@ window.KIDS_NEWS_DATA = {
       "ko": "베개를 안고 크게 하품하는 아이와 함께 하품하는 고양이, 창밖에는 달과 별(작가의 상상 그림)",
       "en": "A child hugging a pillow and yawning widely, a cat yawning beside them, moon and stars outside (artist's view)"
      },
-     "caption": {
-      "ko": "하품은 잠이 오는 신호이기도 해요. 옆 사람 하품을 보면 나도 따라 하게 되지요.",
-      "en": "A yawn can be a sign of sleepiness — and seeing one makes you yawn too."
-     },
      "body": [
       {
-       "ko": "하품이 옮는 것은 감기처럼 병균이 옮는 게 아니에요. 다른 사람의 하품을 보거나, 하품 소리를 듣거나, 심지어 글자로만 읽어도 따라 하게 돼요. 뇌가 '입을 크게 벌리고 깊게 숨을 들이마시는 움직임'을 한 가지 행동으로 알아보고, 내 몸도 같은 동작을 준비하기 때문이에요.",
-       "en": "A yawn is not like a cold: no germs move from person to person. You can catch a yawn by seeing one, hearing one, or even reading the word. Your brain recognises “mouth wide open and a deep breath in” as one action, and your own body gets ready to do the same."
+       "ko": "하품이 옮는 것은 감기처럼 병균이 옮는 게 아니에요. 다른 사람의 하품을 보거나 소리를 듣거나, 글자로 읽어도 따라 하게 돼요. 뇌가 그 움직임을 알아보고 내 몸도 같은 동작을 준비하기 때문이에요.",
+       "en": "A yawn is not like a cold: no germs move from person to person. You can catch a yawn by seeing one, hearing one, or even reading the word, because your brain recognises the movement and your body gets ready to do the same."
       },
       {
-       "ko": "1986년 미국의 심리학자 로버트 프로바인은 하품하는 영상을 본 사람의 55%가 따라 하품을 했다고 발표했어요. 2011년에는 성인 109명을 지켜본 연구에서 가족이나 친한 친구의 하품을 더 빠르고 자주 따라 한다는 결과가 나왔어요. 가까운 사이일수록 그 사람의 행동에 더 주의를 기울이기 때문이라고 해요. 과학자들은 아직 원인 하나로 딱 정하지 못했고, 뇌 속 '거울 뉴런'도 여러 설명 가운데 하나라고 말해요.",
-       "en": "In 1986 the American psychologist Robert Provine reported that 55 out of 100 people yawned after watching a video of yawning. A 2011 study of 109 adults found that people copied the yawns of family and close friends sooner and more often. The reason may be that we pay more attention to people we are close to. Scientists still cannot name one single cause, and “mirror neurons” in the brain are one possible part of the answer."
+       "ko": "1986년 미국의 심리학자 로버트 프로바인은 하품하는 영상을 본 사람의 55%가 따라 하품을 했다고 발표했어요. 2011년에는 가족이나 친한 친구의 하품을 더 빨리 따라 한다는 연구 결과도 나왔어요. 정확한 원인은 아직 연구 중이고, 뇌 속 '거울 뉴런'도 여러 설명 가운데 하나예요.",
+       "en": "In 1986 the American psychologist Robert Provine reported that 55 out of 100 people yawned after watching a video of yawning. A 2011 study found that people copy the yawns of family and close friends sooner. Scientists are still studying the exact cause, and “mirror neurons” in the brain are one part of the answer."
       },
       {
-       "ko": "잠자는 동안에는 몸속에서 큰일이 벌어져요. 잠은 1단계에서 2단계, 3단계 깊은 잠, 그리고 렘(REM) 수면으로 이어지며 밤새 여러 번 되풀이돼요. 깊은 잠에는 키를 크게 하는 성장 호르몬이 많이 나오고, 뇌는 낮에 배운 것을 다시 정리해 기억으로 굳혀요. 하루 동안 쌓인 노폐물도 잠자는 동안 더 잘 씻겨 나가요. 그래서 잠이 모자라면 다음 날 머리가 멍하고 기억이 잘 안 나는 거예요.",
-       "en": "Big things happen inside you while you sleep. Sleep moves through stage 1, stage 2, deep stage 3 and REM sleep, and the cycle repeats all night. In deep sleep the body makes lots of growth hormone, which helps you grow, and the brain sorts what you learned in the day and turns it into memory. Waste that built up during the day is also cleaned out better while you sleep. That is why a short night leaves you foggy and forgetful the next day."
+       "ko": "잠자는 동안에는 큰일이 벌어져요. 잠은 얕은 잠에서 깊은 잠, 렘(REM) 수면으로 이어지며 밤새 되풀이되고, 깊은 잠에는 키를 크게 하는 성장 호르몬이 많이 나와요. 뇌는 낮에 배운 것을 다시 정리해 기억으로 굳히고, 하루 동안 쌓인 노폐물도 잠자는 동안 더 잘 씻겨 나가요.",
+       "en": "Big things happen inside you while you sleep. Sleep moves from light sleep to deep sleep to REM sleep and repeats all night. In deep sleep the body makes lots of growth hormone, which helps you grow. The brain sorts what you learned in the day into memory, and waste from the day is cleaned out better while you sleep."
       }
      ],
      "q1": {
@@ -1450,26 +1446,70 @@ window.KIDS_NEWS_DATA = {
     },
     "puzzles": [
      {
+      "type": "english_quiz",
+      "title": {
+       "ko": "🔤 쉬운 영어 퀴즈",
+       "en": "🔤 Easy English Quiz"
+      },
+      "intro": {
+       "ko": "오늘 기사를 읽었다면 답을 고를 수 있어요.",
+       "en": "If you read today's stories, you can pick the answer."
+      },
+      "items": [
+       {
+        "tag": {
+         "ko": "영어 퀴즈",
+         "en": "English quiz"
+        },
+        "q": {
+         "ko": "빈칸에 알맞은 말은?  “Shu Bao climbed a ______ in the outdoor yard.”",
+         "en": "Choose the right word: “Shu Bao climbed a ______ in the outdoor yard.”"
+        },
+        "choices": [
+         {
+          "ko": "tree (나무)",
+          "en": "tree"
+         },
+         {
+          "ko": "bus (버스)",
+          "en": "bus"
+         },
+         {
+          "ko": "book (책)",
+          "en": "book"
+         },
+         {
+          "ko": "pillow (베개)",
+          "en": "pillow"
+         }
+        ],
+        "answer": 0,
+        "explain": {
+         "ko": "climb은 '오르다'라는 뜻이에요. 슈바오는 야외 방사장에서 높은 나무에 올랐어요.",
+         "en": "“Climb” means to go up. Shu Bao climbed a tall tree in the outdoor yard."
+        }
+       }
+      ]
+     },
+     {
       "type": "wordsearch",
       "title": {
        "ko": "🔎 숨은글자찾기",
        "en": "🔎 Word Search"
       },
       "rules": {
-       "ko": "기사에 나온 영어 단어 10개를 가로·세로·대각선에서 찾아 보세요. 글자를 차례로 누르면 초록색으로 바뀌어요.",
-       "en": "Find 10 English words from today's stories across, down or diagonally. Tap the letters in order and the word turns green."
+       "ko": "기사에 나온 영어 단어 8개를 가로·세로·대각선에서 찾아 보세요. 글자를 차례로 누르면 초록색으로 바뀌어요.",
+       "en": "Find 8 English words from today's stories across, down or diagonally. Tap the letters in order and the word turns green."
       },
       "grid": [
-       "ATREEJWEKE",
-       "YPOPCORNNJ",
-       "HNBRAINILP",
-       "CNIGHTOHBA",
-       "RSANTANYCN",
-       "MEYDAJWEKD",
-       "OPEELSEYNA",
-       "VJHNILCOHB",
-       "IMOONRNYCE",
-       "ESTARYDAJW"
+       "ATREEJWE",
+       "KPOPCORN",
+       "EBRAINYP",
+       "MNIGHTNA",
+       "OSANTAJN",
+       "VHNILCOD",
+       "IPEELSHA",
+       "EBRNYCEY"
       ],
       "words": [
        {
@@ -1526,66 +1566,6 @@ window.KIDS_NEWS_DATA = {
         "clue": {
          "ko": "밤",
          "en": "night"
-        }
-       },
-       {
-        "word": "MOON",
-        "clue": {
-         "ko": "달",
-         "en": "moon"
-        }
-       },
-       {
-        "word": "STAR",
-        "clue": {
-         "ko": "별",
-         "en": "star"
-        }
-       }
-      ]
-     },
-     {
-      "type": "english_quiz",
-      "title": {
-       "ko": "🔤 쉬운 영어 퀴즈",
-       "en": "🔤 Easy English Quiz"
-      },
-      "intro": {
-       "ko": "오늘 기사를 읽었다면 답을 고를 수 있어요.",
-       "en": "If you read today's stories, you can pick the answer."
-      },
-      "items": [
-       {
-        "tag": {
-         "ko": "영어 퀴즈",
-         "en": "English quiz"
-        },
-        "q": {
-         "ko": "빈칸에 알맞은 말은?  “Shu Bao climbed a ______ in the outdoor yard.”",
-         "en": "Choose the right word: “Shu Bao climbed a ______ in the outdoor yard.”"
-        },
-        "choices": [
-         {
-          "ko": "tree (나무)",
-          "en": "tree"
-         },
-         {
-          "ko": "bus (버스)",
-          "en": "bus"
-         },
-         {
-          "ko": "book (책)",
-          "en": "book"
-         },
-         {
-          "ko": "pillow (베개)",
-          "en": "pillow"
-         }
-        ],
-        "answer": 0,
-        "explain": {
-         "ko": "climb은 '오르다'라는 뜻이에요. 슈바오는 야외 방사장에서 높은 나무에 올랐어요.",
-         "en": "“Climb” means to go up. Shu Bao climbed a tall tree in the outdoor yard."
         }
        }
       ]

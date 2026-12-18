@@ -539,8 +539,8 @@ html[lang="en"] .latin{display:none}
   }
   .curiosity .headline{font-size:13.6pt}
   .curiosity .deck{font-size:8pt}
-  .curiosity .lead-body{display:grid;grid-template-columns:33mm 1fr;gap:3mm}
-  .curiosity .lead-fig img{max-height:26mm}
+  .curiosity .lead-body{display:grid;grid-template-columns:1fr;gap:2mm}
+  .curiosity .lead-fig img{width:100%;max-height:24mm}
   .curiosity .lead-text p{font-size:8.4pt;line-height:1.4;margin-bottom:2pt}
   .curiosity .qa{margin-top:2.8pt}
   .curiosity .qa-item p{font-size:7.7pt}
@@ -563,6 +563,12 @@ html[lang="en"] .latin{display:none}
   .scell{font-size:13pt;border-width:.5pt;min-height:0}
   .scell[data-c="1"]{border-right:1.4pt solid #111}
   .scell[data-r="1"]{border-bottom:1.4pt solid #111}
+  /* ---- word search ---- */
+  .puzzle-wordsearch .ws{display:grid;grid-template-columns:50mm 1fr;gap:3mm;align-items:start}
+  .ws-grid{max-width:50mm;gap:1pt}
+  .ws-cell{font-size:8.2pt;border-width:.5pt}
+  .ws-words{font-size:7pt;gap:1.5pt 6pt;line-height:1.32}
+  .ws-words li em{font-size:6.2pt}
   .quiz-item{padding-top:3.5pt;margin-top:3.5pt;break-inside:avoid}
   .quiz-q{font-size:8.3pt;line-height:1.41}
   .quiz-choices{gap:2.2pt;margin-top:2.5pt}
