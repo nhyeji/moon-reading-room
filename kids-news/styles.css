@@ -461,7 +461,7 @@ html[lang="en"] .latin{display:none}
   .sheet[hidden]{display:block !important}
   #page1{
     display:flex !important;flex-direction:column;justify-content:space-between;
-    height:261mm;page-break-after:always;break-after:page;
+    height:248mm;page-break-after:always;break-after:page;
   }
   .sheet-head{font-size:6.8pt;padding-bottom:2pt;margin:2pt 0 4pt}
   .sheet-head b{font-size:7.3pt}
@@ -495,21 +495,21 @@ html[lang="en"] .latin{display:none}
   .short-head span{font-size:7pt}
   .shorts{grid-template-columns:1fr 1fr;gap:3.5mm;flex:1 1 auto;align-items:stretch}
   .short-card{
-    padding:6pt 6.5pt;border:.5pt solid #999;break-inside:avoid;height:100%;
-    display:grid;grid-template-columns:27mm 1fr;grid-template-rows:auto auto 1fr auto;
-    grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:3.5mm;
+    padding:5pt 6pt;border:.5pt solid #999;break-inside:avoid;height:100%;
+    display:grid;grid-template-columns:26mm 1fr;grid-template-rows:auto auto 1fr auto;
+    grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:3.2mm;
   }
   .short-card .head-area{grid-area:head}
   .short-card .short-fig{grid-area:fig;margin:0}
-  .short-card .short-fig img{aspect-ratio:1/1;height:27mm;width:27mm;object-fit:cover}
-  .short-card .headline{font-size:11pt;line-height:1.2}
-  .short-card .deck{font-size:8pt;margin-top:2pt;line-height:1.34}
-  .short-card .body{grid-area:body;margin-top:3pt}
-  .short-card .body p{font-size:8.7pt;line-height:1.4;margin-bottom:2.2pt}
-  .short-card .qa{grid-area:qa;margin-top:3.5pt;gap:2.8pt;align-content:start}
-  .short-card .qa-item{padding:2.8pt 5pt}
-  .short-card .qa-item b{font-size:6.4pt}
-  .short-card .qa-item p{font-size:8.4pt;line-height:1.38}
+  .short-card .short-fig img{aspect-ratio:1/1;height:26mm;width:26mm;object-fit:cover}
+  .short-card .headline{font-size:10.6pt;line-height:1.18}
+  .short-card .deck{font-size:7.8pt;margin-top:1.8pt;line-height:1.32}
+  .short-card .body{grid-area:body;margin-top:2.5pt}
+  .short-card .body p{font-size:8.4pt;line-height:1.36;margin-bottom:1.8pt}
+  .short-card .qa{grid-area:qa;margin-top:3pt;gap:2.4pt;align-content:start}
+  .short-card .qa-item{padding:2.4pt 4.5pt}
+  .short-card .qa-item b{font-size:6.2pt}
+  .short-card .qa-item p{font-size:8.1pt;line-height:1.35}
   .short-card .sources{grid-area:src;font-size:6pt;margin-top:3pt;padding-top:2pt;align-self:end}
   .short-card .kw{display:none}
 
