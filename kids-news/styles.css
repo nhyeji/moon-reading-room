@@ -529,7 +529,7 @@ html[lang="en"] .latin{display:none}
 
   /* ---- page 2: fixed two-column full-height grid ---- */
   .p2-grid{display:grid !important;grid-template-columns:1fr 1fr;gap:4.5mm;align-items:stretch;height:270mm}
-  .p2-col{display:flex;flex-direction:column;justify-content:space-between;gap:2.5mm;height:100%}
+  .p2-col{display:flex;flex-direction:column;justify-content:space-between;gap:2mm;height:100%}
   .p2-col > *{
     margin:0 !important;break-inside:avoid;
     border:.5pt solid #999;padding:4.5pt 5.5pt;
@@ -539,9 +539,9 @@ html[lang="en"] .latin{display:none}
   }
   .curiosity .headline{font-size:13.6pt}
   .curiosity .deck{font-size:8pt}
-  .curiosity .lead-body{display:grid;grid-template-columns:1fr;gap:2mm}
-  .curiosity .lead-fig img{width:100%;max-height:24mm}
-  .curiosity .lead-text p{font-size:8.4pt;line-height:1.4;margin-bottom:2pt}
+  .curiosity .lead-body{display:grid;grid-template-columns:1fr;gap:1.5mm}
+  .curiosity .lead-fig img{width:100%;max-height:20mm}
+  .curiosity .lead-text p{font-size:8.2pt;line-height:1.36;margin-bottom:1.8pt}
   .curiosity .qa{margin-top:2.8pt}
   .curiosity .qa-item p{font-size:7.7pt}
   .curiosity .summary{margin-top:2.8pt;padding:2.8pt 4.2pt;font-size:7.7pt;background:#111;color:#fff}
