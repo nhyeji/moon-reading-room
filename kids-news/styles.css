@@ -535,7 +535,7 @@ html[lang="en"] .latin{display:none}
     border:.5pt solid #999;padding:4.5pt 5.5pt;
   }
   .p2-left > *:last-child, .p2-right > *:last-child{
-    flex:1;display:flex;flex-direction:column;justify-content:space-between;
+    break-inside:avoid;
   }
   .curiosity .headline{font-size:13.6pt}
   .curiosity .deck{font-size:8pt}
