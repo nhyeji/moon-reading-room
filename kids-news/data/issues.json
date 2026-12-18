@@ -435,8 +435,8 @@
             "en": "有始有終"
           },
           "reading": {
-            "ko": "유시유종",
-            "en": "yu-si-yu-jong"
+            "ko": "유시유종 · 有(있을 유) 始(비로소 시) 有(있을 유) 終(마칠 종)",
+            "en": "yu-si-yu-jong · 有(have) 始(start) 有(have) 終(end)"
           },
           "meaning": {
             "ko": "시작한 일은 끝까지 해 냄",
@@ -1219,8 +1219,8 @@
           },
           "word": "溫故知新",
           "reading": {
-            "ko": "온고지신",
-            "en": "on-go-ji-sin"
+            "ko": "온고지신 · 溫(따뜻할 온) 故(옛 고) 知(알 지) 新(새 신)",
+            "en": "on-go-ji-sin · 溫(warm) 故(old) 知(know) 新(new)"
           },
           "meaning": {
             "ko": "옛것을 익혀 그것으로 새것을 앎",
