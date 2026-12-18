@@ -471,13 +471,13 @@ html[lang="en"] .latin{display:none}
   .lead-body{display:grid;grid-template-columns:59mm 1fr;gap:4mm;margin-top:3.5pt;align-items:start}
   .lead-fig img{aspect-ratio:4/3;max-height:41mm;object-fit:cover;border:.5pt solid #999}
   .lead-fig figcaption{font-size:5.9pt;margin-top:1.5pt;line-height:1.28}
-  .lead-text p{font-size:9.3pt;line-height:1.43;margin-bottom:2.4pt}
-  .qa{gap:3pt;margin-top:3.5pt}
-  .qa-item{padding:2.5pt 5pt;border-left-width:2pt;break-inside:avoid}
+  .lead-text p{font-size:9pt;line-height:1.4;margin-bottom:2.2pt}
+  .qa{gap:2.5pt;margin-top:3pt}
+  .qa-item{padding:2.2pt 5pt;border-left-width:2pt;break-inside:avoid}
   .qa-item b{font-size:6.3pt}
   .qa-item p{font-size:8.4pt;line-height:1.38}
-  .numbers{margin-top:3.5pt}
-  .numbers li{padding:2.5pt 2pt}
+  .numbers{margin-top:3pt}
+  .numbers li{padding:2.2pt 2pt}
   .numbers b{font-size:11pt}
   .numbers span{font-size:6.1pt;line-height:1.25}
   .sources{font-size:5.8pt;margin-top:3pt;padding-top:2pt}
@@ -486,7 +486,7 @@ html[lang="en"] .latin{display:none}
   .kw li{font-size:6.9pt}
 
   /* ---- short news ---- */
-  .short-head{margin:4.5pt 0 3pt;padding-top:2.5pt;border-top-width:1pt}
+  .short-head{margin:3.5pt 0 2.5pt;padding-top:2pt;border-top-width:1pt}
   .short-head h3{font-size:10.4pt}
   .short-head span{font-size:6.6pt}
   .shorts{grid-template-columns:1fr 1fr;gap:3.5mm}
@@ -500,7 +500,7 @@ html[lang="en"] .latin{display:none}
   .short-card .headline{font-size:9.5pt;line-height:1.18}
   .short-card .deck{font-size:7.2pt;margin-top:1.5pt;line-height:1.34}
   .short-card .body{grid-area:body;margin-top:2pt}
-  .short-card .body p{font-size:8pt;line-height:1.38;margin-bottom:1.5pt}
+  .short-card .body p{font-size:7.8pt;line-height:1.34;margin-bottom:1.4pt}
   .short-card .qa{grid-area:qa;margin-top:2.5pt;gap:2pt}
   .short-card .qa-item{padding:2.2pt 4.2pt}
   .short-card .qa-item b{font-size:5.9pt}
@@ -509,7 +509,7 @@ html[lang="en"] .latin{display:none}
   .short-card .kw{display:none}
 
   /* ---- strip ---- */
-  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:5pt;padding-top:4pt;border-top-width:1pt}
+  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:4pt;padding-top:3.5pt;border-top-width:1pt}
   .box{padding:4.2pt 5.2pt;border:.5pt solid #999;break-inside:avoid}
   .box-title{font-size:8.7pt;padding-bottom:1.8pt;margin-bottom:2.5pt}
   .box-sub{font-size:6pt}
@@ -528,7 +528,7 @@ html[lang="en"] .latin{display:none}
   .words p{font-size:7.2pt;line-height:1.32}
 
   /* ---- page 2: fixed two-column full-height grid ---- */
-  .p2-grid{display:grid !important;grid-template-columns:1fr 1fr;gap:4.5mm;align-items:stretch;height:270mm}
+  .p2-grid{display:grid !important;grid-template-columns:1fr 1fr;gap:4.5mm;align-items:stretch;height:279mm}
   .p2-col{display:flex;flex-direction:column;justify-content:space-between;gap:2mm;height:100%}
   .p2-col > *{
     margin:0 !important;break-inside:avoid;
