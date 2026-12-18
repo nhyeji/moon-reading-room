@@ -119,16 +119,16 @@ window.KIDS_NEWS_DATA = {
     "en": "Weather source"
    },
    "observed": {
-    "ko": "광진구 측정소 · 12:00 관측",
-    "en": "Gwangjin station · observed 12:00"
+    "ko": "광진구 측정소 · 오늘 관측",
+    "en": "Gwangjin station · observed today"
    },
    "footer": {
     "ko": "하루 한 장 키즈 신문 · MOON's Reading Room",
     "en": "The Kids Daily · MOON's Reading Room"
    },
    "footerNote": {
-    "ko": "기사는 2026년 12월 17일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-    "en": "Stories are rewritten for children from reports published up to December 17, 2026."
+    "ko": "기사는 2026년 12월 18일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+    "en": "Stories are rewritten for children from reports published up to December 18, 2026."
    }
   }
  },
@@ -922,6 +922,784 @@ window.KIDS_NEWS_DATA = {
      "meaning": {
       "ko": "모르는 곳을 찾아가 자세히 살펴봄",
       "en": "going to a new place and looking closely"
+     }
+    }
+   }
+  },
+  {
+   "no": 2,
+   "date": "2026-12-18",
+   "weekday": {
+    "ko": "금요일",
+    "en": "Friday"
+   },
+   "dateLabel": {
+    "ko": "2026년 12월 18일 금요일",
+    "en": "Friday, December 18, 2026"
+   },
+   "edition": {
+    "ko": "금요일형 · 동물·발명·몸",
+    "en": "Friday edition · animals, invention, body"
+   },
+   "assets": "assets/issue-002/",
+   "p1": {
+    "lead": {
+     "kicker": {
+      "ko": "동물 · 판다",
+      "en": "ANIMALS · PANDA"
+     },
+     "place": {
+      "ko": "경기 용인 · 에버랜드",
+      "en": "YONGIN · EVERLAND"
+     },
+     "headline": {
+      "ko": "겁 없이 나무에 오른 아기 판다 슈바오",
+      "en": "Baby Panda Shu Bao Climbs a Tree All by Herself"
+     },
+     "emphasis": {
+      "ko": "슈바오",
+      "en": "Shu Bao"
+     },
+     "deck": {
+      "ko": "에버랜드 바오 가문 막내, 생후 7개월 첫 야외 나들이 · 사육사가 나무 계단과 단련봉을 만들어 줬어요",
+      "en": "The youngest of Everland's Bao family took her first steps outside at seven months old"
+     },
+     "image": "top.webp",
+     "alt": {
+      "ko": "잔디밭 나무 계단을 오르는 아기 판다와 지켜보는 엄마 판다, 뒤에서 바라보는 사육사(작가의 상상 그림)",
+      "en": "A baby panda climbing wooden steps on a grassy yard while her mother and a zookeeper watch (artist's view)"
+     },
+     "caption": {
+      "ko": "사육사가 만든 나무 계단을 혼자 오르는 슈바오예요. 그림은 그날을 상상해 그린 그림이에요.",
+      "en": "Shu Bao climbs the wooden steps the keeper built for her. This is an artist's view of that day."
+     },
+     "body": [
+      {
+       "ko": "에버랜드 판다월드의 막내 판다 슈바오가 처음으로 야외 방사장에 나섰어요. 슈바오는 올해 6월 3일 엄마 아이바오와 아빠 러바오 사이에서 태어난 암컷 판다예요. 태어날 때 171g이던 몸무게는 지금 9kg을 넘었어요. 언니 푸바오와 쌍둥이 언니 루이바오·후이바오에 이어 바오 가문의 네 번째 아기예요.",
+       "en": "Shu Bao, the youngest panda at Everland's Panda World, went outside into the open yard for the first time. She is a female panda born on June 3 this year to mother Ai Bao and father Le Bao. She weighed only 171 grams at birth, and now she is over 9 kilograms. She is the fourth cub in the Bao family, after her big sister Fu Bao and the twins Rui Bao and Hui Bao."
+      },
+      {
+       "ko": "사육사 강철원은 슈바오가 안전하게 오르내릴 수 있도록 오르막길에 나무 계단을 만들어 줬어요. 슈바오는 엄마가 도와주기를 기다리지 않았어요. 작은 몸으로 계단을 하나씩 올랐고, 높은 턱을 만나서도 몸을 밀어 올려 혼자 넘었어요. 넓은 잔디밭에 도착하자 이번에는 데굴데굴 구르며 신나게 놀았어요.",
+       "en": "Keeper Kang Cheol-won built wooden steps on the slope so that Shu Bao could go up and down safely. Shu Bao did not wait for her mother's help. She climbed the steps one by one with her small body, and when she met a high edge, she pushed herself up and got over it alone. When she reached the wide grass, she rolled over and over and played with joy."
+      },
+      {
+       "ko": "호기심은 거기서 멈추지 않았어요. 슈바오는 높은 나무에 오르는 데 도전했지만, 내려오는 방법이 아직 서툴러 아찔한 순간도 있었어요. 다음 날 강 사육사는 슈바오 몸에 꼭 맞는 나무 타기 단련봉을 만들어 특별 훈련을 시작했어요. 슈바오가 3m 높이 나무를 정복할 수 있을지 기대를 모으고 있어요. 이 이야기는 12월 6일 SBS 「TV 동물농장」의 새 코너 '이 구역의 새끼들'에서 방송됐어요.",
+       "en": "Her curiosity did not stop there. Shu Bao tried to climb a tall tree, but she is not good at coming down yet, so there was a scary moment. The next day, the keeper made a climbing bar just the right size for her and started special training. Everyone is waiting to see if Shu Bao can master a tree that is 3 metres tall. This story was shown on December 6 on SBS's animal show “TV Animal Farm,” in a new corner about baby animals."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happened?"
+      },
+      "text": {
+       "ko": "아기 판다 슈바오가 처음으로 야외 방사장에 나가 나무 오르기에 도전했어요.",
+       "en": "Baby panda Shu Bao went outside for the first time and tried to climb a tree."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 그럴까요?",
+       "en": "Why did it happen?"
+      },
+      "text": {
+       "ko": "슈바오가 혼자 오르내리다 다치지 않도록 사육사가 안전한 나무 계단과 단련봉을 만들어 줬어요.",
+       "en": "The keeper built safe steps and a climbing bar so that Shu Bao would not get hurt while climbing alone."
+      }
+     },
+     "numbers": [
+      {
+       "value": "171g",
+       "label": {
+        "ko": "태어났을 때 몸무게",
+        "en": "weight at birth"
+       }
+      },
+      {
+       "value": "9kg",
+       "label": {
+        "ko": "지금 몸무게",
+        "en": "weight now"
+       }
+      },
+      {
+       "value": "3m",
+       "label": {
+        "ko": "도전한 나무 높이",
+        "en": "height of the tree"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "en": "cub",
+       "ko": "새끼"
+      },
+      {
+       "en": "climb",
+       "ko": "오르다"
+      },
+      {
+       "en": "keeper",
+       "ko": "사육사"
+      },
+      {
+       "en": "curiosity",
+       "ko": "호기심"
+      }
+     ],
+     "sources": {
+      "ko": "SBS TV 동물농장 · iMBC 연예(2026-12-06·12-07) · 삼성물산 뉴스룸(2026-10-27)",
+      "en": "SBS TV Animal Farm · iMBC (Dec 6–7, 2026) · Samsung C&T Newsroom (Oct 27, 2026)"
+     }
+    },
+    "shorts": [
+     {
+      "kicker": {
+       "ko": "발명 · 뇌과학",
+       "en": "INVENTION · BRAIN"
+      },
+      "headline": {
+       "ko": "뇌파를 읽어 잠들기까지 남은 시간을 맞혀요",
+       "en": "AI Reads Brain Waves to Guess When You Fall Asleep"
+      },
+      "emphasis": {
+       "ko": "뇌파",
+       "en": "Brain Waves"
+      },
+      "deck": {
+       "ko": "LG AI연구원, 세계 뇌파 대회에서 215개 팀 중 3위",
+       "en": "LG AI Research took third place among 215 teams in a world brain-wave contest"
+      },
+      "image": "short1.webp",
+      "alt": {
+       "ko": "뇌파 헤드밴드를 쓰고 누워 잠들 준비를 하는 어린이와 반짝이는 뇌파 그림(작가의 상상 그림)",
+       "en": "A child lying in bed with an EEG headband while shining brain waves float above (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "잠들기까지 몇 초가 남았는지 뇌파만 보고 맞히는 인공지능이 나왔어요. LG AI연구원의 EXAONE 팀은 12월 12일 세계적인 AI 학술대회 '뉴립스(NeurIPS) 2026' 워크숍에서 열린 뇌파·근전도 대회에서 215개 팀 가운데 3위를 했어요.",
+        "en": "A new AI can tell how many seconds are left until you fall asleep, just by reading brain waves. On December 12, the EXAONE team at LG AI Research placed third among 215 teams in a brain-wave contest held at the workshop of NeurIPS 2026, a big AI conference."
+       },
+       {
+        "ko": "대회가 낸 문제는 이랬어요. 집에서 헤드밴드를 쓰고 누운 사람의 뇌파가 5초마다 들어오면, 그때까지의 신호만 보고 잠들기까지 남은 시간을 0초에서 600초 사이로 맞히는 거예요. '잠들었다'는 기준은 잠이 수면 2단계(N2)에 처음 들어간 순간으로 정했어요.",
+        "en": "The contest asked this: a person lies at home wearing a headband, and a new piece of brain signal arrives every five seconds. Using only the signal so far, guess how many seconds are left until sleep, from 0 to 600. “Falling asleep” meant the first moment the person entered stage N2 of sleep."
+       },
+       {
+        "ko": "LG 팀의 오차는 31.60초였고, 1·2위 팀은 31.59초로 0.01초 차이였어요. 모델이 배운 적 없는 사람의 뇌파도 맞혀야 해서 더 어려운 대회였대요. 이런 기술은 나중에 잠을 편하게 돕는 기기나 수면 습관을 알려 주는 서비스에 쓰일 수 있어요.",
+        "en": "The LG team's error was 31.60 seconds, and the first and second teams scored 31.59 seconds, a gap of only 0.01 seconds. The contest was extra hard because the AI also had to guess for people whose brain waves it had never seen. One day this kind of AI could help gadgets that help people sleep better."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "뇌파로 잠들기까지 남은 시간을 예측하는 인공지능 대회에서 LG AI연구원 팀이 3위를 했어요.",
+        "en": "An LG AI Research team placed third in a contest to predict, from brain waves, how long is left until sleep."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 그럴까요?",
+        "en": "Why is it useful?"
+       },
+       "text": {
+        "ko": "잠드는 순간을 미리 알면 잠을 돕는 기기가 알맞은 때에 소리나 빛을 바꿀 수 있기 때문이에요.",
+        "en": "If a device knows when sleep is coming, it can change its sound or light at just the right moment."
+       }
+      },
+      "keywords": [
+       {
+        "en": "brain wave",
+        "ko": "뇌파"
+       },
+       {
+        "en": "predict",
+        "ko": "예측하다"
+       },
+       {
+        "en": "error",
+        "ko": "오차"
+       },
+       {
+        "en": "stage",
+        "ko": "단계"
+       }
+      ],
+      "sources": {
+       "ko": "LG AI연구원 블로그(2026-12-12) · 뉴스핌(2026-12-14) · NeurIPS 2026 뇌파·근전도 대회 리더보드",
+       "en": "LG AI Research blog (Dec 12, 2026) · Newspim (Dec 14, 2026) · NeurIPS 2026 EEG/EMG challenge leaderboard"
+      }
+     },
+     {
+      "kicker": {
+       "ko": "문화 · 영화",
+       "en": "CULTURE · FILMS"
+      },
+      "headline": {
+       "ko": "겨울 극장가, 웃음 가득한 애니메이션 3편",
+       "en": "Three Fun Films Fill the Winter Cinema"
+      },
+      "emphasis": {
+       "ko": "3편",
+       "en": "Three"
+      },
+      "deck": {
+       "ko": "짱구 · 아기상어 · 앵그리버드, 모두 전체관람가",
+       "en": "Crayon Shin-chan, Baby Shark and Angry Birds are all open to everyone"
+      },
+      "image": "short2.webp",
+      "alt": {
+       "ko": "크리스마스 트리가 반짝이는 극장에서 팝콘을 들고 영화를 보는 가족(작가의 상상 그림)",
+       "en": "A family with popcorn watching a film in a cinema with a Christmas tree (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "겨울 극장가에 어린이 애니메이션이 가득해요. 12월 3일에는 「극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스」가 개봉했어요. 방학을 맞아 할아버지 집에 간 짱구 가족이 요괴 나라로 통하는 마을에 들어가면서 벌어지는 이야기예요. 상영 시간은 약 100분이고 전체관람가예요.",
+        "en": "Winter cinemas are full of films for children. On December 3, “Crayon Shin-chan the Movie: Spooky! My Yokai Vacation” opened. The Shin family visits Grandpa's house for the holidays and walks into a village that leads to a land of yokai, or spirits. The film runs about 100 minutes and everyone may watch it."
+       },
+       {
+        "ko": "12월 5일에는 「아기상어 크리스마스 스페셜: 산타 선발 대회」가 개봉했어요. 아기상어와 '도둑아기상어'가 올해의 산타 자리를 놓고 겨루는 50분짜리 영화로, 관객이 함께 노래하고 춤추는 '싱 앤 댄스' 영화예요.",
+        "en": "On December 5, “Baby Shark Christmas Special: Santa Selection Contest” opened. It is a 50-minute film where Baby Shark and a new Thief Baby Shark compete to be this year's Santa, and the audience sings and dances along."
+       },
+       {
+        "ko": "12월 24일에는 「앵그리버드 3: 버드 아일랜드를 지켜라!」가 개봉할 예정이에요. 세 편 모두 전체관람가라서 가족이 함께 볼 수 있어요. 영화를 고를 때는 상영 시간과 가는 길을 먼저 확인하고, 미리 예매하면 좋아요.",
+        "en": "On December 24, “Angry Birds 3” is coming. All three films are open to every age, so the whole family can go together. Before you choose, check the running time and how to get to the cinema, and booking early helps."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "겨울 극장가에 어린이 애니메이션 세 편이 차례로 개봉해요.",
+        "en": "Three animated films for children open one after another this winter."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "어떻게 고르면 좋을까요?",
+        "en": "How can you choose?"
+       },
+       "text": {
+        "ko": "상영 시간과 관람 등급, 가는 길을 확인하고 가족과 함께 정해 보세요.",
+        "en": "Check the running time, the age rating and the way there, then decide together with your family."
+       }
+      },
+      "keywords": [
+       {
+        "en": "animation",
+        "ko": "애니메이션"
+       },
+       {
+        "en": "open",
+        "ko": "개봉하다"
+       },
+       {
+        "en": "audience",
+        "ko": "관객"
+       },
+       {
+        "en": "sing along",
+        "ko": "따라 노래하다"
+       }
+      ],
+      "sources": {
+       "ko": "한국영화연감·잇츠무비 12월 개봉작 안내 · 더핑크퐁컴퍼니 보도자료(2026-12-02)",
+       "en": "Korean film release lists (December 2026) · The Pinkfong Company (Dec 2, 2026)"
+      }
+     }
+    ],
+    "idiom": {
+     "title": {
+      "ko": "오늘의 사자성어",
+      "en": "Idiom of the Day"
+     },
+     "word": "溫故知新",
+     "reading": {
+      "ko": "온고지신",
+      "en": "on-go-ji-sin"
+     },
+     "meaning": {
+      "ko": "옛것을 익혀 그것으로 새것을 앎",
+      "en": "Learn the old, and know the new"
+     },
+     "example": {
+      "ko": "겨울방학에 1학기 수학 문제집을 다시 풀며 溫故知新 했다.",
+      "en": "She reviewed her first-term maths book in the winter holidays, learning the old to know the new."
+     }
+    },
+    "oneline": {
+     "title": {
+      "ko": "한 줄로 보는 세상",
+      "en": "World in One Line"
+     },
+     "items": [
+      {
+       "icon": "🌥️",
+       "label": {
+        "ko": "날씨",
+        "en": "Weather"
+       },
+       "text": {
+        "ko": "광진구 흐림 · 낮 4℃ / 밤 -2℃ · 미세먼지 좋음 30㎍/㎥ · 초미세먼지 보통 18㎍/㎥ · 일몰 17:15",
+        "en": "Gwangjin cloudy · high 4°C / low -2°C · fine dust good 30 · ultrafine dust fair 18 · sunset 5:15 p.m."
+       }
+      },
+      {
+       "icon": "⛸️",
+       "label": {
+        "ko": "문화",
+        "en": "Culture"
+       },
+       "text": {
+        "ko": "2026 서울윈터페스티벌 12월 11일~2027년 1월 31일 · 오늘(18일) 서울광장 스케이트장 개장 · 광화문 서울라이트",
+        "en": "2026 Seoul Winter Festival, Dec 11 – Jan 31, 2027 · Seoul Plaza ice rink opens today (Dec 18) · media art at Gwanghwamun"
+       }
+      },
+      {
+       "icon": "🔭",
+       "label": {
+        "ko": "과학",
+        "en": "Science"
+       },
+       "text": {
+        "ko": "보현산 1.8m 망원경에 '적응광학' 첫 적용 · 흐릿하던 별이 3배 선명해졌어요(12월 17일 한국천문연구원)",
+        "en": "Korea's largest telescope gets adaptive optics · blurry stars are three times sharper (KASI, Dec 17)"
+       }
+      }
+     ]
+    },
+    "words": {
+     "title": {
+      "ko": "뉴스 속 오늘의 단어",
+      "en": "Words in the News"
+     },
+     "sub": {
+      "ko": "오늘 기사에서 골랐어요",
+      "en": "Picked from today's stories"
+     },
+     "items": [
+      {
+       "word": {
+        "ko": "도전",
+        "en": "challenge"
+       },
+       "hanja": "挑戰",
+       "meaning": {
+        "ko": "새롭고 어려운 일에 용기를 내어 맞섬",
+        "en": "facing a new, hard thing with courage"
+       }
+      },
+      {
+       "word": {
+        "ko": "적응",
+        "en": "adapt"
+       },
+       "hanja": "適應",
+       "meaning": {
+        "ko": "새로운 환경이나 조건에 알맞게 맞춤",
+        "en": "getting used to a new place or new conditions"
+       }
+      },
+      {
+       "word": {
+        "ko": "수면",
+        "en": "sleep"
+       },
+       "hanja": "睡眠",
+       "meaning": {
+        "ko": "잠을 자는 일, 또는 잠든 상태",
+        "en": "the act of sleeping, or being asleep"
+       }
+      },
+      {
+       "word": {
+        "ko": "상영",
+        "en": "screening"
+       },
+       "hanja": "上映",
+       "meaning": {
+        "ko": "영화를 극장에서 관객에게 보여 줌",
+        "en": "showing a film to people in a cinema"
+       }
+      }
+     ]
+    }
+   },
+   "p2": {
+    "curiosity": {
+     "kicker": {
+      "ko": "우리 몸 · 잠",
+      "en": "OUR BODY · SLEEP"
+     },
+     "place": {
+      "ko": "우리 몸",
+      "en": "OUR BODY"
+     },
+     "headline": {
+      "ko": "하품은 왜 옆 사람에게 옮길까요?",
+      "en": "Why Does a Yawn Pass to the Next Person?"
+     },
+     "emphasis": {
+      "ko": "하품",
+      "en": "Yawn"
+     },
+     "deck": {
+      "ko": "잠자는 동안 우리 몸과 뇌에서는 무슨 일이 일어날까요",
+      "en": "And what happens inside your body and brain while you sleep?"
+     },
+     "image": "curiosity.webp",
+     "alt": {
+      "ko": "베개를 안고 크게 하품하는 아이와 함께 하품하는 고양이, 창밖에는 달과 별(작가의 상상 그림)",
+      "en": "A child hugging a pillow and yawning widely, a cat yawning beside them, moon and stars outside (artist's view)"
+     },
+     "caption": {
+      "ko": "하품은 잠이 오는 신호이기도 해요. 옆 사람 하품을 보면 나도 따라 하게 되지요.",
+      "en": "A yawn can be a sign of sleepiness — and seeing one makes you yawn too."
+     },
+     "body": [
+      {
+       "ko": "하품이 옮는 것은 감기처럼 병균이 옮는 게 아니에요. 다른 사람의 하품을 보거나, 하품 소리를 듣거나, 심지어 글자로만 읽어도 따라 하게 돼요. 뇌가 '입을 크게 벌리고 깊게 숨을 들이마시는 움직임'을 한 가지 행동으로 알아보고, 내 몸도 같은 동작을 준비하기 때문이에요.",
+       "en": "A yawn is not like a cold: no germs move from person to person. You can catch a yawn by seeing one, hearing one, or even reading the word. Your brain recognises “mouth wide open and a deep breath in” as one action, and your own body gets ready to do the same."
+      },
+      {
+       "ko": "1986년 미국의 심리학자 로버트 프로바인은 하품하는 영상을 본 사람의 55%가 따라 하품을 했다고 발표했어요. 2011년에는 성인 109명을 지켜본 연구에서 가족이나 친한 친구의 하품을 더 빠르고 자주 따라 한다는 결과가 나왔어요. 가까운 사이일수록 그 사람의 행동에 더 주의를 기울이기 때문이라고 해요. 과학자들은 아직 원인 하나로 딱 정하지 못했고, 뇌 속 '거울 뉴런'도 여러 설명 가운데 하나라고 말해요.",
+       "en": "In 1986 the American psychologist Robert Provine reported that 55 out of 100 people yawned after watching a video of yawning. A 2011 study of 109 adults found that people copied the yawns of family and close friends sooner and more often. The reason may be that we pay more attention to people we are close to. Scientists still cannot name one single cause, and “mirror neurons” in the brain are one possible part of the answer."
+      },
+      {
+       "ko": "잠자는 동안에는 몸속에서 큰일이 벌어져요. 잠은 1단계에서 2단계, 3단계 깊은 잠, 그리고 렘(REM) 수면으로 이어지며 밤새 여러 번 되풀이돼요. 깊은 잠에는 키를 크게 하는 성장 호르몬이 많이 나오고, 뇌는 낮에 배운 것을 다시 정리해 기억으로 굳혀요. 하루 동안 쌓인 노폐물도 잠자는 동안 더 잘 씻겨 나가요. 그래서 잠이 모자라면 다음 날 머리가 멍하고 기억이 잘 안 나는 거예요.",
+       "en": "Big things happen inside you while you sleep. Sleep moves through stage 1, stage 2, deep stage 3 and REM sleep, and the cycle repeats all night. In deep sleep the body makes lots of growth hormone, which helps you grow, and the brain sorts what you learned in the day and turns it into memory. Waste that built up during the day is also cleaned out better while you sleep. That is why a short night leaves you foggy and forgetful the next day."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일이 일어나나요?",
+       "en": "What happens?"
+      },
+      "text": {
+       "ko": "다른 사람의 하품을 보거나 들으면 나도 모르게 따라 하게 돼요.",
+       "en": "When you see or hear someone yawn, you often yawn too without meaning to."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 그럴까요?",
+       "en": "Why?"
+      },
+      "text": {
+       "ko": "뇌가 그 움직임을 알아보고 내 몸도 같은 동작을 준비하기 때문이에요. 정확한 원인은 아직 연구 중이에요.",
+       "en": "Your brain recognises the movement and your body gets ready to copy it. Scientists are still studying the exact cause."
+      }
+     },
+     "summary": {
+      "ko": "하품은 병이 아니라 뇌가 다른 사람의 행동에 맞춰 준비하는 현상이고, 잠자는 동안 뇌와 몸은 기억을 정리하고 몸을 키워요.",
+      "en": "A yawn is not an illness but your brain matching another person's action — and while you sleep, your brain files memories and your body grows."
+     },
+     "keywords": [
+      {
+       "en": "contagious",
+       "ko": "옮는"
+      },
+      {
+       "en": "mirror neuron",
+       "ko": "거울 뉴런"
+      },
+      {
+       "en": "growth hormone",
+       "ko": "성장 호르몬"
+      },
+      {
+       "en": "memory",
+       "ko": "기억"
+      }
+     ],
+     "sources": {
+      "ko": "프로바인(1986) · Norscia & Palagi, PLOS ONE(2011) · 국립수면재단 수면 단계 안내",
+      "en": "Provine (1986) · Norscia & Palagi, PLOS ONE (2011) · sleep-stage guides"
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    },
+    "tracing": {
+     "title": {
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
+      "en": "✏️ Word of the Day"
+     },
+     "word": {
+      "ko": "도전",
+      "en": "도전"
+     },
+     "hanja": "挑戰",
+     "english": "challenge",
+     "meaning": {
+      "ko": "새롭고 어려운 일에 용기를 내어 맞섬",
+      "en": "facing a new, hard thing with courage"
+     }
+    },
+    "puzzles": [
+     {
+      "type": "wordsearch",
+      "title": {
+       "ko": "🔎 숨은글자찾기",
+       "en": "🔎 Word Search"
+      },
+      "rules": {
+       "ko": "기사에 나온 영어 단어 10개를 가로·세로·대각선에서 찾아 보세요. 글자를 차례로 누르면 초록색으로 바뀌어요.",
+       "en": "Find 10 English words from today's stories across, down or diagonally. Tap the letters in order and the word turns green."
+      },
+      "grid": [
+       "ATREEJWEKE",
+       "YPOPCORNNJ",
+       "HNBRAINILP",
+       "CNIGHTOHBA",
+       "RSANTANYCN",
+       "MEYDAJWEKD",
+       "OPEELSEYNA",
+       "VJHNILCOHB",
+       "IMOONRNYCE",
+       "ESTARYDAJW"
+      ],
+      "words": [
+       {
+        "word": "PANDA",
+        "clue": {
+         "ko": "판다",
+         "en": "panda"
+        }
+       },
+       {
+        "word": "TREE",
+        "clue": {
+         "ko": "나무",
+         "en": "tree"
+        }
+       },
+       {
+        "word": "SLEEP",
+        "clue": {
+         "ko": "잠",
+         "en": "sleep"
+        }
+       },
+       {
+        "word": "BRAIN",
+        "clue": {
+         "ko": "뇌",
+         "en": "brain"
+        }
+       },
+       {
+        "word": "MOVIE",
+        "clue": {
+         "ko": "영화",
+         "en": "movie"
+        }
+       },
+       {
+        "word": "SANTA",
+        "clue": {
+         "ko": "산타",
+         "en": "Santa"
+        }
+       },
+       {
+        "word": "POPCORN",
+        "clue": {
+         "ko": "팝콘",
+         "en": "popcorn"
+        }
+       },
+       {
+        "word": "NIGHT",
+        "clue": {
+         "ko": "밤",
+         "en": "night"
+        }
+       },
+       {
+        "word": "MOON",
+        "clue": {
+         "ko": "달",
+         "en": "moon"
+        }
+       },
+       {
+        "word": "STAR",
+        "clue": {
+         "ko": "별",
+         "en": "star"
+        }
+       }
+      ]
+     },
+     {
+      "type": "english_quiz",
+      "title": {
+       "ko": "🔤 쉬운 영어 퀴즈",
+       "en": "🔤 Easy English Quiz"
+      },
+      "intro": {
+       "ko": "오늘 기사를 읽었다면 답을 고를 수 있어요.",
+       "en": "If you read today's stories, you can pick the answer."
+      },
+      "items": [
+       {
+        "tag": {
+         "ko": "영어 퀴즈",
+         "en": "English quiz"
+        },
+        "q": {
+         "ko": "빈칸에 알맞은 말은?  “Shu Bao climbed a ______ in the outdoor yard.”",
+         "en": "Choose the right word: “Shu Bao climbed a ______ in the outdoor yard.”"
+        },
+        "choices": [
+         {
+          "ko": "tree (나무)",
+          "en": "tree"
+         },
+         {
+          "ko": "bus (버스)",
+          "en": "bus"
+         },
+         {
+          "ko": "book (책)",
+          "en": "book"
+         },
+         {
+          "ko": "pillow (베개)",
+          "en": "pillow"
+         }
+        ],
+        "answer": 0,
+        "explain": {
+         "ko": "climb은 '오르다'라는 뜻이에요. 슈바오는 야외 방사장에서 높은 나무에 올랐어요.",
+         "en": "“Climb” means to go up. Shu Bao climbed a tall tree in the outdoor yard."
+        }
+       }
+      ]
+     }
+    ],
+    "ox": {
+     "title": {
+      "ko": "⭕❌ OX 퀴즈",
+      "en": "⭕❌ OX Quiz"
+     },
+     "intro": {
+      "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+      "en": "If you read today's stories, you can answer them all. Tap O or X."
+     },
+     "items": [
+      {
+       "q": {
+        "ko": "슈바오는 첫 야외 나들이에서 엄마 아이바오보다 먼저 계단을 올랐어요.",
+        "en": "Shu Bao climbed the steps before her mother Ai Bao on her first day outside."
+       },
+       "a": true,
+       "why": {
+        "ko": "엄마의 도움을 기다리지 않고 작은 몸으로 계단을 하나씩 올랐어요.",
+        "en": "She did not wait for help and went up the steps one by one by herself."
+       }
+      },
+      {
+       "q": {
+        "ko": "슈바오는 태어날 때 몸무게가 9kg이었어요.",
+        "en": "Shu Bao weighed 9 kilograms when she was born."
+       },
+       "a": false,
+       "why": {
+        "ko": "태어날 때는 171g이었고, 지금 9kg을 넘었어요.",
+        "en": "She weighed 171 grams at birth and is now over 9 kilograms."
+       }
+      },
+      {
+       "q": {
+        "ko": "LG AI연구원 팀은 뇌파로 잠들기까지 남은 시간을 맞히는 대회에서 3위를 했어요.",
+        "en": "The LG AI Research team placed third in a contest to predict the time left until sleep."
+       },
+       "a": true,
+       "why": {
+        "ko": "215개 팀 가운데 3위, 오차는 31.60초였어요.",
+        "en": "It was third among 215 teams, with an error of 31.60 seconds."
+       }
+      },
+      {
+       "q": {
+        "ko": "짱구 극장판은 초등학생은 볼 수 없는 영화예요.",
+        "en": "The new Crayon Shin-chan film is not for primary school children."
+       },
+       "a": false,
+       "why": {
+        "ko": "전체관람가라서 어린이도 볼 수 있어요.",
+        "en": "It is open to every age, so children can watch it."
+       }
+      },
+      {
+       "q": {
+        "ko": "앵그리버드 3는 12월 24일 개봉할 예정이에요.",
+        "en": "“Angry Birds 3” is coming to cinemas on December 24."
+       },
+       "a": true,
+       "why": {
+        "ko": "12월 24일 목요일에 개봉해요.",
+        "en": "It opens on Thursday, December 24."
+       }
+      }
+     ]
+    },
+    "thinking": {
+     "title": {
+      "ko": "💭 생각 주머니",
+      "en": "💭 Think & Talk"
+     },
+     "questions": [
+      {
+       "ko": "슈바오처럼 처음 해 보는 일에 도전했던 때를 떠올려 보세요. 무엇이 두려웠고, 어떻게 해냈나요?",
+       "en": "Think of a time you tried something new, like Shu Bao. What was scary, and how did you do it?"
+      },
+      {
+       "ko": "잠들기까지 남은 시간을 미리 알 수 있다면, 무엇에 쓸 수 있을까요?",
+       "en": "If a gadget could tell you how long until you fall asleep, what would you use it for?"
+      },
+      {
+       "ko": "세 편의 영화 가운데 가족과 함께 보고 싶은 것은 무엇이고, 그 이유는 무엇인가요?",
+       "en": "Which of the three films would you see with your family, and why?"
+      }
+     ],
+     "body": {
+      "title": {
+       "ko": "🎭 몸으로 표현해요",
+       "en": "🎭 Move like a panda"
+      },
+      "text": {
+       "ko": "안전하고 넓은 곳에서 판다처럼 네발로 기어 보세요. 나무를 오르는 동작을 천천히 흉내 내고, 하품하는 사람처럼 입을 크게 벌려 기지개를 켜 보세요.",
+       "en": "In a safe, open space, crawl on all fours like a panda. Copy the slow climb up a tree, then stretch with a big wide yawn."
+      }
+     },
+     "speak": {
+      "title": {
+       "ko": "🎤 30초 뉴스 전하기",
+       "en": "🎤 30-second news"
+      },
+      "text": {
+       "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+       "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+      }
+     },
+     "message": {
+      "ko": "오늘의 한 마디: 넘어져도 다시 오르는 사람이 나무를 정복합니다.",
+      "en": "Word for today: the one who climbs again after falling is the one who masters the tree."
      }
     }
    }
