@@ -564,8 +564,8 @@ html[lang="en"] .latin{display:none}
   .scell[data-c="1"]{border-right:1.4pt solid #111}
   .scell[data-r="1"]{border-bottom:1.4pt solid #111}
   /* ---- word search ---- */
-  .puzzle-wordsearch .ws{display:grid;grid-template-columns:56mm 1fr;gap:3mm;align-items:start}
-  .ws-grid{max-width:56mm;gap:1pt}
+  .puzzle-wordsearch .ws{display:grid;grid-template-columns:62mm 1fr;gap:3mm;align-items:start}
+  .ws-grid{max-width:62mm;gap:1pt}
   .ws-cell{font-size:8.2pt;border-width:.5pt}
   .ws-words{font-size:7pt;gap:1.5pt 6pt;line-height:1.32}
   .ws-words li em{font-size:6.2pt}
@@ -575,8 +575,8 @@ html[lang="en"] .latin{display:none}
   .quiz-choice{padding:2.3pt 4.5pt;font-size:7.8pt;line-height:1.37;border-width:.5pt}
   .quiz-tag{font-size:5.6pt}
   .quiz-explain{font-size:6.9pt;padding:1.8pt 3.5pt;margin-top:1.8pt}
-  .ox-list{gap:3pt;margin-top:3.5pt}
-  .ox-item{padding:2.8pt 4.8pt;border-width:.5pt;break-inside:avoid}
+  .ox-list{gap:5pt;margin-top:4pt}
+  .ox-item{padding:5.5pt 4.8pt;border-width:.5pt;break-inside:avoid}
   .ox-q{font-size:8.1pt;line-height:1.39;grid-template-columns:9pt 1fr;gap:2.8pt}
   .ox-opts{margin-top:2.2pt;gap:4pt}
   .ox-opt{width:13.2pt;height:13.2pt;border-width:.8pt;font-size:7pt;background:#fff}
