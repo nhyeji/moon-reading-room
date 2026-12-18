@@ -1249,8 +1249,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Weather"
        },
        "text": {
-        "ko": "오늘 흐림 4℃/-2℃(미세 좋음·초미세 보통) · 내일 흐림 1℃/-5℃(미세·초미세 좋음)",
-        "en": "Today cloudy 4°C/-2°C (dust good/fair) · Tomorrow cloudy 1°C/-5°C (dust good)"
+        "ko": "오늘 흐림 4℃/-2℃(미세 좋음·초미세 보통)\n내일 흐림 1℃/-5℃(미세·초미세 좋음)",
+        "en": "Today cloudy 4°C/-2°C (dust good/fair)\nTomorrow cloudy 1°C/-5°C (dust good)"
        }
       },
       {

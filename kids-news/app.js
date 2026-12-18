@@ -211,7 +211,7 @@
       '<h3 class="box-title">' + esc(T(d.title)) + '</h3>' +
       '<ul class="oneline">' + d.items.map(function (it) {
         return '<li><span class="ic" aria-hidden="true">' + esc(it.icon) + '</span>' +
-          '<span><span class="lb">' + esc(T(it.label)) + '</span>' + esc(T(it.text)) + '</span></li>';
+          '<span><span class="lb">' + esc(T(it.label)) + '</span>' + esc(T(it.text)).replace(/\n/g, '<br>') + '</span></li>';
       }).join('') + '</ul>' + attr +
     '</section>';
   }
@@ -261,7 +261,7 @@
     var articleLabel = LANG === 'ko' ? '기억에 남는 기사: ' : 'Favorite article: ';
     var lines = '<div class="reflect-lines" aria-hidden="true">' +
       '<div class="reflect-line"><span>' + esc(articleLabel) + '</span></div>' +
-      '<div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div><div class="reflect-line"></div>' +
+      '<div class="reflect-line"></div><div class="reflect-line"></div>' +
     '</div>';
     return '<aside class="reflect">' +
       '<h3 class="box-title">' + esc(title) + '</h3>' +

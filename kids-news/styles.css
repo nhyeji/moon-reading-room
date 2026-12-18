@@ -487,47 +487,49 @@ html[lang="en"] .latin{display:none}
   .kw li{font-size:6.9pt}
 
   /* ---- short news ---- */
-  .short-head{margin:3.5pt 0 2.5pt;padding-top:2pt;border-top-width:1pt}
-  .short-head h3{font-size:10.4pt}
-  .short-head span{font-size:6.6pt}
-  .shorts{grid-template-columns:1fr 1fr;gap:3.5mm}
+  .short-head{margin:5pt 0 3.5pt;padding-top:3pt;border-top-width:1pt}
+  .short-head h3{font-size:10.8pt}
+  .short-head span{font-size:6.8pt}
+  .shorts{grid-template-columns:1fr 1fr;gap:4mm}
   .short-card{
-    padding:3.5pt 5pt;border:.5pt solid #999;break-inside:avoid;
-    display:grid;grid-template-columns:23mm 1fr;grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:3mm;
+    padding:5.5pt 6.5pt;border:.5pt solid #999;break-inside:avoid;
+    display:grid;grid-template-columns:27mm 1fr;grid-template-areas:"fig head" "fig body" "fig qa" "src src";column-gap:3.5mm;
   }
   .short-card .head-area{grid-area:head}
   .short-card .short-fig{grid-area:fig;margin:0}
-  .short-card .short-fig img{aspect-ratio:1/1;height:23mm;width:23mm;object-fit:cover}
-  .short-card .headline{font-size:9.5pt;line-height:1.18}
-  .short-card .deck{font-size:7.2pt;margin-top:1.5pt;line-height:1.32}
-  .short-card .body{grid-area:body;margin-top:1.5pt}
-  .short-card .body p{font-size:7.7pt;line-height:1.3;margin-bottom:1.2pt}
-  .short-card .qa{grid-area:qa;margin-top:2.5pt;gap:2pt}
-  .short-card .qa-item{padding:2.2pt 4.2pt}
-  .short-card .qa-item b{font-size:5.9pt}
-  .short-card .qa-item p{font-size:7.7pt;line-height:1.36}
-  .short-card .sources{grid-area:src;font-size:5.7pt;margin-top:2pt;padding-top:1.5pt}
+  .short-card .short-fig img{aspect-ratio:1/1;height:27mm;width:27mm;object-fit:cover}
+  .short-card .headline{font-size:10.6pt;line-height:1.2}
+  .short-card .deck{font-size:7.8pt;margin-top:2pt;line-height:1.34}
+  .short-card .body{grid-area:body;margin-top:2.5pt}
+  .short-card .body p{font-size:8.4pt;line-height:1.37;margin-bottom:1.8pt}
+  .short-card .qa{grid-area:qa;margin-top:3pt;gap:2.5pt}
+  .short-card .qa-item{padding:2.5pt 4.5pt}
+  .short-card .qa-item b{font-size:6.2pt}
+  .short-card .qa-item p{font-size:8.1pt;line-height:1.37}
+  .short-card .sources{grid-area:src;font-size:5.9pt;margin-top:3pt;padding-top:2pt}
   .short-card .kw{display:none}
 
   /* ---- strip ---- */
-  .strip{grid-template-columns:.9fr 1.25fr 1fr;gap:3.2mm;margin-top:3pt;padding-top:2.5pt;border-top-width:1pt}
-  .box{padding:3.8pt 5pt;border:.5pt solid #999;break-inside:avoid}
-  .box-title{font-size:8.7pt;padding-bottom:1.8pt;margin-bottom:2.5pt}
-  .box-sub{font-size:6pt}
-  .idiom-word{font-size:14.2pt}
-  .idiom-read{font-size:7pt}
-  .idiom-mean{font-size:7.9pt;margin-top:2pt}
-  .idiom-ex{font-size:7.2pt;margin-top:2.5pt}
-  .oneline li{font-size:7.7pt;padding:2pt 0;grid-template-columns:9.5pt 1fr;gap:2.8pt;line-height:1.38}
-  .oneline .ic{font-size:7.7pt}
-  .attr{font-size:5.2pt;margin-top:2pt;line-height:1.3}
-  .words li{padding:1.2pt 0}
-  .words .w{gap:4.5pt}
-  .words .w b{font-size:8.3pt}
-  .words .w .han{font-size:6.3pt}
-  .words .w .en{font-size:6pt}
-  .words .han-detail{font-size:5.8pt;line-height:1.18;margin-top:.3pt}
-  .words p{font-size:6.9pt;line-height:1.25}
+  .strip{grid-template-columns:.66fr 1.04fr 1.45fr;gap:3mm;margin-top:4pt;padding-top:3pt;border-top-width:1pt}
+  .box{padding:3.4pt 4.6pt;border:.5pt solid #999;break-inside:avoid}
+  .box-title{font-size:8.5pt;padding-bottom:1.5pt;margin-bottom:2.2pt}
+  .box-sub{font-size:5.8pt;margin-bottom:3pt}
+  .idiom-word{font-size:13.2pt;letter-spacing:.08em}
+  .idiom-read{font-size:6.6pt;line-height:1.3}
+  .idiom-mean{font-size:7.6pt;margin-top:2pt}
+  .idiom-ex{font-size:6.9pt;margin-top:2pt;padding-left:6pt}
+  .oneline li{font-size:7.3pt;padding:1.6pt 0;grid-template-columns:9pt 1fr;gap:2.4pt;line-height:1.34}
+  .oneline .ic{font-size:7.4pt}
+  .attr{font-size:5pt;margin-top:1.5pt;line-height:1.25}
+  .words ul{display:grid;grid-template-columns:1fr 1fr;gap:3pt 6pt}
+  .words li{padding:1.2pt 0 2pt;border-bottom:1px dotted var(--line-soft)}
+  .words li:nth-last-child(-n+2){border-bottom:0}
+  .words .w{gap:3.5pt}
+  .words .w b{font-size:8.5pt}
+  .words .w .han{font-size:6.4pt}
+  .words .w .en{font-size:6.1pt}
+  .words .han-detail{font-size:5.9pt;line-height:1.2;margin-top:.5pt}
+  .words p{font-size:7pt;line-height:1.28}
 
   /* ---- page 2: fixed two-column full-height grid ---- */
   .p2-grid{display:grid !important;grid-template-columns:1fr 1fr;gap:4.5mm;align-items:stretch;height:279mm}
@@ -553,7 +555,7 @@ html[lang="en"] .latin{display:none}
   .reflect-guide{font-size:7.6pt;line-height:1.36;margin-bottom:2pt}
   .reflect-input{display:none !important}
   .reflect-lines{display:flex;flex-direction:column;gap:0}
-  .reflect-line{height:16.5pt;border-bottom:.6pt dashed #888;display:flex;align-items:flex-end;padding-bottom:2pt;font-size:7.2pt;color:#444}
+  .reflect-line{height:30pt;border-bottom:.6pt dashed #888;display:flex;align-items:flex-end;padding-bottom:3pt;font-size:7.6pt;color:#444}
   .reflect-line span{font-weight:700;color:#111}
   .puzzles{display:contents}
   .puzzle{border:.5pt solid #999;padding:4.5pt 5.5pt;margin:0 0 2.8mm;break-inside:avoid}
