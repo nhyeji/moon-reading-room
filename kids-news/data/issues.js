@@ -505,6 +505,7 @@ window.KIDS_NEWS_DATA = {
         "en": "viewing"
        },
        "hanja": "觀覽",
+       "hanjaDetail": "觀(볼 관) 覽(볼 람)",
        "meaning": {
         "ko": "전시나 공연을 눈으로 봄",
         "en": "seeing a show or an exhibition with your eyes"
@@ -516,6 +517,7 @@ window.KIDS_NEWS_DATA = {
         "en": "exploration"
        },
        "hanja": "探査",
+       "hanjaDetail": "探(찾을 탐) 査(조사할 사)",
        "meaning": {
         "ko": "모르는 곳을 찾아가 자세히 살펴봄",
         "en": "going to a new place and looking closely"
@@ -527,6 +529,7 @@ window.KIDS_NEWS_DATA = {
         "en": "teamwork"
        },
        "hanja": "協力",
+       "hanjaDetail": "協(화합할 협) 力(힘 력)",
        "meaning": {
         "ko": "여럿이 힘을 모아 함께 일함",
         "en": "many people working together with one power"
@@ -538,6 +541,7 @@ window.KIDS_NEWS_DATA = {
         "en": "free"
        },
        "hanja": "無料",
+       "hanjaDetail": "無(없을 무) 料(헤아릴 료)",
        "meaning": {
         "ko": "돈을 내지 않아도 됨",
         "en": "you do not have to pay money"
@@ -1245,8 +1249,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Weather"
        },
        "text": {
-        "ko": "광진구 흐림 · 낮 4℃ / 밤 -2℃ · 미세먼지 좋음 30㎍/㎥ · 초미세먼지 보통 18㎍/㎥ · 일몰 17:15",
-        "en": "Gwangjin cloudy · high 4°C / low -2°C · fine dust good 30 · ultrafine dust fair 18 · sunset 5:15 p.m."
+        "ko": "오늘 흐림 4℃/-2℃(미세 좋음·초미세 보통) · 내일 흐림 1℃/-5℃(미세·초미세 좋음)",
+        "en": "Today cloudy 4°C/-2°C (dust good/fair) · Tomorrow cloudy 1°C/-5°C (dust good)"
        }
       },
       {
@@ -1289,6 +1293,7 @@ window.KIDS_NEWS_DATA = {
         "en": "challenge"
        },
        "hanja": "挑戰",
+       "hanjaDetail": "挑(돋울 도) 戰(싸울 전)",
        "meaning": {
         "ko": "새롭고 어려운 일에 용기를 내어 맞섬",
         "en": "facing a new, hard thing with courage"
@@ -1300,6 +1305,7 @@ window.KIDS_NEWS_DATA = {
         "en": "adapt"
        },
        "hanja": "適應",
+       "hanjaDetail": "適(맞을 적) 應(응할 응)",
        "meaning": {
         "ko": "새로운 환경이나 조건에 알맞게 맞춤",
         "en": "getting used to a new place or new conditions"
@@ -1311,6 +1317,7 @@ window.KIDS_NEWS_DATA = {
         "en": "sleep"
        },
        "hanja": "睡眠",
+       "hanjaDetail": "睡(잘 수) 眠(잘 면)",
        "meaning": {
         "ko": "잠을 자는 일, 또는 잠든 상태",
         "en": "the act of sleeping, or being asleep"
@@ -1322,6 +1329,7 @@ window.KIDS_NEWS_DATA = {
         "en": "screening"
        },
        "hanja": "上映",
+       "hanjaDetail": "上(오를 상) 映(비칠 영)",
        "meaning": {
         "ko": "영화를 극장에서 관객에게 보여 줌",
         "en": "showing a film to people in a cinema"

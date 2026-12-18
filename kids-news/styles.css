@@ -241,6 +241,7 @@ html[lang="en"] .latin{display:none}
 .words .w b{font-size:1.05rem;font-weight:800}
 .words .w .han{font-size:.84rem;color:var(--accent-ink);letter-spacing:.06em}
 .words .w .en{font-size:.82rem;color:var(--teal);font-weight:700}
+.words .han-detail{font-size:.74rem;color:var(--ink-soft);margin-top:1px;line-height:1.35}
 .words p{font-size:.88rem;color:var(--ink-soft);line-height:1.5}
 
 /* ---------- page 2 ---------- */
@@ -525,6 +526,7 @@ html[lang="en"] .latin{display:none}
   .words .w b{font-size:8.5pt}
   .words .w .han{font-size:6.4pt}
   .words .w .en{font-size:6.1pt}
+  .words .han-detail{font-size:6pt;line-height:1.22;margin-top:.5pt}
   .words p{font-size:7.2pt;line-height:1.32}
 
   /* ---- page 2: fixed two-column full-height grid ---- */

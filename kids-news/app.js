@@ -224,7 +224,9 @@
         return '<li><div class="w"><b>' + esc(T(w.word)) + '</b>' +
           (w.hanja ? '<span class="han">' + esc(w.hanja) + '</span>' : '') +
           (LANG === 'en' || !w.word || !w.word.en ? '' : '<span class="en">' + esc(w.word.en) + '</span>') +
-          '</div><p>' + esc(T(w.meaning)) + '</p></li>';
+          '</div>' +
+          (w.hanjaDetail && LANG === 'ko' ? '<div class="han-detail">' + esc(w.hanjaDetail) + '</div>' : '') +
+          '<p>' + esc(T(w.meaning)) + '</p></li>';
       }).join('') + '</ul>' +
     '</section>';
   }
