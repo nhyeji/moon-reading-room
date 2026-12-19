@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19 06:40",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-19 06:36~06:40 조회)",
+ "updatedAt": "2026-12-19 18:08",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-19 18:04~18:08 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,16 +10,41 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-19 06:37",
-   "notice": "대출가능회원",
+   "verifiedAt": "2026-12-19 18:05",
+   "notice": "대출가능회원 · 상호대차 4건 발송(수령 대기)",
    "noticeLevel": "ok",
    "loans": [],
    "reservations": [],
-   "interloans": [],
+   "interloans": [
+    {
+     "title": "슈퍼 토끼의 결심",
+     "provider": "광진정보도서관",
+     "pickup": "구의역 스마트도서관",
+     "state": "발송 · 수령 대기"
+    },
+    {
+     "title": "댓글왕 곰손 선생님",
+     "provider": "광진정보도서관",
+     "pickup": "구의역 스마트도서관",
+     "state": "발송 · 수령 대기"
+    },
+    {
+     "title": "K탐정의 척척척 대한민국. 10, 태권 가족, 인기 유튜버가 되다!",
+     "provider": "광진정보도서관",
+     "pickup": "구의역 스마트도서관",
+     "state": "발송 · 수령 대기"
+    },
+    {
+     "title": "(읽으면서 바로 써먹는) 어린이 감정 표현",
+     "provider": "구의제3동도서관",
+     "pickup": "구의역 스마트도서관",
+     "state": "발송 · 수령 대기"
+    }
+   ],
    "stats": {
     "누적 대출이용": "162건",
     "관심도서": "91건",
-    "누적 상호대차": "212건",
+    "누적 상호대차": "217건",
     "최근 수령처": "구의역 스마트도서관"
    }
   },
@@ -30,7 +55,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-19 06:39",
+   "verifiedAt": "2026-12-19 18:07",
    "notice": "대출가능회원 · 대출 5권(반납 2027-01-01)",
    "noticeLevel": "ok",
    "loans": [
