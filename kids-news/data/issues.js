@@ -2098,68 +2098,64 @@ window.KIDS_NEWS_DATA = {
       "ko": "한국사 · 절기 상식",
       "en": "KOREAN HISTORY · CULTURE"
      },
+     "place": {
+      "ko": "우리 역사",
+      "en": "OUR HISTORY"
+     },
      "headline": {
       "ko": "내일은 밤이 가장 긴 '동지'! 왜 팥죽을 먹을까요?",
       "en": "Tomorrow Is the Longest Night! Why Do We Eat Red Bean Porridge?"
+     },
+     "emphasis": {
+      "ko": "동지",
+      "en": "Longest Night"
+     },
+     "deck": {
+      "ko": "2026년 12월 22일 동지, 조선시대의 '작은 설' 이야기",
+      "en": "Winter solstice on December 22 and Joseon's “Little New Year”"
      },
      "image": "curiosity.webp",
      "alt": {
       "ko": "눈 오는 겨울밤 한옥 방안에서 가족이 새알심이 든 붉은 팥죽을 먹는 모습(상상 그림)",
       "en": "A Joseon-era family sharing steaming red bean porridge on a snowy winter night (artist's view)"
      },
-     "intro": {
-      "ko": "2026년 12월 22일 화요일은 24절기 가운데 스물두 번째 절기인 동지(冬至)예요. 옛날 사람들은 동지를 왜 '작은 설'이라고 불렀을까요?",
-      "en": "Tuesday, December 22, 2026 is Dongji, the winter solstice. Why did Koreans long ago call Dongji a “Little New Year”?"
-     },
-     "steps": [
+     "body": [
       {
-       "num": "1",
-       "title": {
-        "ko": "일 년 중 밤이 가장 긴 날",
-        "en": "The longest night of the year"
-       },
-       "text": {
-        "ko": "지구가 기울어진 채 태양을 돌기 때문에 북반구에서는 동짓날 해가 가장 짧게 뜨고 밤이 가장 길어요. 이날이 지나면 낮의 길이가 조금씩 길어지기 시작해요.",
-        "en": "Because Earth tilts as it orbits the Sun, the Northern Hemisphere gets its shortest day and longest night on Dongji. Right after, daytime slowly starts growing longer."
-       }
+       "ko": "2026년 12월 22일 화요일은 24절기 가운데 일 년 중 밤이 가장 긴 동지(冬至)예요. 지구가 기울어진 채 태양을 돌기 때문에 북반구에서는 이날 해가 가장 짧게 뜨고, 동지가 지나면 낮의 길이가 조금씩 길어지기 시작해요.",
+       "en": "Tuesday, December 22, 2026 is Dongji, the winter solstice — the longest night of the year. Because Earth tilts as it orbits the Sun, daylight begins growing longer again right after Dongji."
       },
       {
-       "num": "2",
-       "title": {
-        "ko": "조선시대의 '작은 설', 아세(亞歲)",
-        "en": "A “Little New Year” in Joseon times"
-       },
-       "text": {
-        "ko": "옛사람들은 태양이 다시 힘차게 길어지는 동지를 새해의 시작처럼 여겨 '아세(작은 설)'라고 불렀어요. 동지팥죽 한 그릇을 먹어야 나이 한 살을 더 먹는다는 말도 여기에서 나왔어요.",
-        "en": "People saw the return of longer daylight as a fresh start and called Dongji “Ase,” the Little New Year. That is where the saying came from that eating patjuk makes you one year older."
-       }
+       "ko": "옛 조선시대 사람들은 낮이 다시 길어지는 동지를 새해의 시작처럼 여겨 '작은 설(아세·亞歲)'이라고 불렀어요. 동지팥죽 한 그릇을 먹어야 나이 한 살을 더 먹는다는 말도 여기에서 나왔어요.",
+       "en": "In Joseon times, people treated the return of longer days as a fresh start and called Dongji “Ase,” the Little New Year. That is why Koreans said eating patjuk made you one year older."
       },
       {
-       "num": "3",
-       "title": {
-        "ko": "붉은 팥이 나쁜 기운을 막아요",
-        "en": "Red beans to keep bad luck away"
-       },
-       "text": {
-        "ko": "옛 풍속에서는 붉은색이 나쁜 기운과 병을 물리친다고 믿었어요. 그래서 동짓날 붉은 팥으로 죽을 쑤어 가족이 나눠 먹고, 대문이나 장독대 주변에 놓아 건강과 평안을 빌었어요.",
-        "en": "Old folk stories said the bright red colour scared away bad luck and illness. Families cooked red bean porridge, shared it warmly, and wished everyone good health for the year ahead."
-       }
-      },
-      {
-       "num": "4",
-       "title": {
-        "ko": "동글동글 찹쌀 새알심의 의미",
-        "en": "Round rice balls inside"
-       },
-       "text": {
-        "ko": "팥죽 속 쫄깃한 새알심은 찹쌀가루를 새알 모양으로 빚은 것이에요. 가족 각자의 나이 수만큼 새알심을 넣어 먹으며 몸을 든든하게 채웠어요.",
-        "en": "The chewy white balls inside patjuk are called saealsim, shaped like tiny bird eggs from glutinous rice flour. Traditionally people ate as many balls as their age!"
-       }
+       "ko": "옛 풍속에서는 붉은색이 나쁜 기운과 병을 물리친다고 믿었어요. 그래서 동짓날 붉은 팥으로 죽을 쑤어 찹쌀로 빚은 동그란 '새알심'을 나이 수만큼 넣어 나눠 먹으며 가족의 건강과 평안을 빌었어요.",
+       "en": "Old folk stories said bright red scared away bad luck and illness. Families cooked red bean porridge with chewy white rice balls called saealsim, eating as many as their age to wish for health."
       }
      ],
-     "note": {
-      "ko": "알아두면 좋아요: 옛 풍속에서 음력 11월 초순에 동지가 들면 '애동지'라고 해 팥죽 대신 팥떡을 먹기도 했어요.",
-      "en": "Fun fact: When Dongji fell in early lunar November, it was called “Ae-dongji,” and families often made red bean rice cakes instead of porridge."
+     "q1": {
+      "label": {
+       "ko": "무슨 날인가요?",
+       "en": "What day is it?"
+      },
+      "text": {
+       "ko": "일 년 중 밤이 가장 길고, 다음 날부터 낮이 조금씩 길어지는 절기예요.",
+       "en": "It is the longest night of the year, after which days slowly grow longer."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 팥죽을 먹을까요?",
+       "en": "Why eat red bean porridge?"
+      },
+      "text": {
+       "ko": "붉은 팥이 나쁜 기운을 막아 주고 건강을 지켜 준다는 옛 풍속 때문이에요.",
+       "en": "Tradition says red beans keep bad luck away and bring good health."
+      }
+     },
+     "summary": {
+      "ko": "동지는 일 년 중 밤이 가장 긴 '작은 설'로, 붉은 팥죽과 새알심을 나누며 한 해의 건강을 비는 우리나라 전통 절기예요.",
+      "en": "Dongji is Korea's traditional “Little New Year” on the longest night, when families share red bean porridge for health."
      },
      "keywords": [
       {
@@ -2171,6 +2167,10 @@ window.KIDS_NEWS_DATA = {
        "ko": "전통"
       },
       {
+       "en": "rice ball",
+       "ko": "새알심"
+      },
+      {
        "en": "wish",
        "ko": "기원하다"
       }
@@ -2178,16 +2178,6 @@ window.KIDS_NEWS_DATA = {
      "sources": {
       "ko": "국립민속박물관 한국민속대백과사전 · 국사편찬위원회 우리역사넷",
       "en": "Encyclopedia of Korean Folk Culture · National Institute of Korean History"
-     }
-    },
-    "journal": {
-     "title": {
-      "ko": "✍️ 오늘의 생각 기록",
-      "en": "✍️ My Reading Note"
-     },
-     "intro": {
-      "ko": "오늘 신문에서 가장 기억에 남는 기사를 고르고, 읽고 느낀 점을 적어 보세요.",
-      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
      }
     },
     "tracing": {
@@ -2493,6 +2483,16 @@ window.KIDS_NEWS_DATA = {
      "message": {
       "ko": "오늘의 한 마디: 가장 긴 밤이 지나면 낮이 다시 길어집니다.",
       "en": "Word for today: after the longest night, the days begin to grow bright again."
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
      }
     }
    }
