@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-21 18:05",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-21 18:02~18:04 조회)",
+ "updatedAt": "2026-12-22 06:38",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-22 06:35~06:36 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,7 +10,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-21 18:02",
+   "verifiedAt": "2026-12-22 06:35",
    "notice": "대출가능회원 · 상호대차 입수 3건(수령 기한 2026-12-22) · 발송 1건",
    "noticeLevel": "warn",
    "loans": [],
@@ -55,7 +55,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-21 18:04",
+   "verifiedAt": "2026-12-22 06:36",
    "notice": "대출가능회원 · 대출 5권(반납 2027-01-01)",
    "noticeLevel": "ok",
    "loans": [
