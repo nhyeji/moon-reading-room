@@ -126,8 +126,8 @@
         "en": "The Kids Daily · MOON's Reading Room"
       },
       "footerNote": {
-        "ko": "기사는 2026년 12월 18일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-        "en": "Stories are rewritten for children from reports published up to December 18, 2026."
+        "ko": "기사는 2026년 12월 21일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+        "en": "Stories are rewritten for children from reports published up to December 21, 2026."
       }
     }
   },
@@ -1687,6 +1687,811 @@
           "message": {
             "ko": "오늘의 한 마디: 넘어져도 다시 오르는 사람이 나무를 정복합니다.",
             "en": "Word for today: the one who climbs again after falling is the one who masters the tree."
+          }
+        }
+      }
+    },
+    {
+      "no": 3,
+      "date": "2026-12-21",
+      "weekday": {
+        "ko": "월요일",
+        "en": "Monday"
+      },
+      "dateLabel": {
+        "ko": "2026년 12월 21일 월요일",
+        "en": "Monday, December 21, 2026"
+      },
+      "edition": {
+        "ko": "월요일형 · 우리 고장·문화·한국사",
+        "en": "Monday edition · Seoul, culture & history"
+      },
+      "assets": "assets/issue-003/",
+      "p1": {
+        "lead": {
+          "kicker": {
+            "ko": "서울 · 문화 · AI",
+            "en": "SEOUL · CULTURE · AI"
+          },
+          "place": {
+            "ko": "서울 · 동대문 DDP",
+            "en": "SEOUL · DONGDAEMUN DDP"
+          },
+          "headline": {
+            "ko": "아기상어 바닷속에도 크리스마스 눈이 내려요",
+            "en": "Christmas Snow Falls Under the Sea with Baby Shark"
+          },
+          "emphasis": {
+            "ko": "크리스마스",
+            "en": "Christmas"
+          },
+          "deck": {
+            "ko": "DDP 체험 전시 「아기상어 비밀 초대장」, 내년 3월 1일까지 연장",
+            "en": "DDP's interactive show “Baby Shark: Unlock the Secret Ocean” runs until March 1"
+          },
+          "image": "top.webp",
+          "alt": {
+            "ko": "반짝이는 바닷속 마을 트리와 AI 화면 속 상어 캐릭터를 보는 어린이들(상상 그림)",
+            "en": "Children looking at a glowing underwater tree and AI shark characters (artist's view)"
+          },
+          "caption": {
+            "ko": "바닷속 뾰족이빨마을 광장에 2.9m 크리스마스트리가 세워졌어요. 상상해 그린 그림이에요.",
+            "en": "A 2.9-metre Christmas tree stands in the underwater village. This is an artist's view."
+          },
+          "body": [
+            {
+              "ko": "서울 동대문디자인플라자(DDP)에서 열리는 체험 전시 「아기상어 비밀 초대장: 비커밍 샤크」가 큰 인기에 힘입어 2027년 3월 1일까지 연장돼요. 더핑크퐁컴퍼니는 12월 17일 이 소식을 알리며 내년 1월 31일까지 '해피 윈터' 행사도 연다고 밝혔어요.",
+              "en": "The hands-on exhibition “Baby Shark The Experience: Unlock the Secret Ocean” at Dongdaemun Design Plaza (DDP) in Seoul is staying open until March 1, 2027. The Pinkfong Company announced the extension on December 17, along with a “Happy Winter” event running through January 31."
+            },
+            {
+              "ko": "전시장의 바닷속 광장에는 2.9m 높이의 대형 크리스마스트리가 들어섰고, 바다로 94길 정류장과 별빛 산호숲에도 눈 내리는 겨울 풍경이 더해졌어요. 1,650㎡(약 500평) 공간에 7개 체험존과 20여 개 프로그램이 있어 음악 만들기와 움직임 인식 게임도 즐길 수 있어요.",
+              "en": "A 2.9-metre Christmas tree now lights up the underwater village square, and snowy scenes appear across the coral forest and ocean bus stop. Across 1,650 square metres, visitors can explore seven zones and more than 20 activities, including music-making and motion games."
+            },
+            {
+              "ko": "특히 생성형 인공지능(AI)으로 내 모습을 닮은 '나만의 상어' 캐릭터를 만들고 상어가족과 대화할 수 있어요. 이번 겨울 업데이트로 크리스마스 틀이 들어간 바다 여권 스티커와 내 상어 그림까지 직접 저장할 수 있게 됐어요.",
+              "en": "Using generative AI, children can create their own shark character and chat with the Shark Family in real time. With the winter update, visitors can now download their shark picture and a Christmas-framed ocean passport sticker."
+            }
+          ],
+          "q1": {
+            "label": {
+              "ko": "무슨 일인가요?",
+              "en": "What happened?"
+            },
+            "text": {
+              "ko": "DDP 아기상어 AI 체험 전시가 내년 3월 1일까지 연장되고 겨울 트리가 추가됐어요.",
+              "en": "DDP's Baby Shark AI show was extended to March 1 with a new winter tree."
+            }
+          },
+          "q2": {
+            "label": {
+              "ko": "왜 그럴까요?",
+              "en": "Why did it happen?"
+            },
+            "text": {
+              "ko": "가족 관람객의 호응이 커서 전시를 늘리고 크리스마스·겨울 체험을 더했어요.",
+              "en": "Strong support from families led to a longer run and new winter activities."
+            }
+          },
+          "numbers": [
+            {
+              "value": "2.9m",
+              "label": {
+                "ko": "바닷속 트리 높이",
+                "en": "underwater tree height"
+              }
+            },
+            {
+              "value": "7개",
+              "label": {
+                "ko": "전시장 체험존",
+                "en": "experience zones"
+              }
+            },
+            {
+              "value": "3월 1일",
+              "label": {
+                "ko": "연장 전시 마지막 날",
+                "en": "final day of the show"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "en": "exhibition",
+              "ko": "전시회"
+            },
+            {
+              "en": "extend",
+              "ko": "연장하다"
+            },
+            {
+              "en": "create",
+              "ko": "만들다"
+            },
+            {
+              "en": "underwater",
+              "ko": "바닷속의"
+            }
+          ],
+          "sources": {
+            "ko": "뉴시스(2026-12-17) · 더핑크퐁컴퍼니",
+            "en": "Newsis (Dec 17, 2026) · The Pinkfong Company"
+          }
+        },
+        "shorts": [
+          {
+            "kicker": {
+              "ko": "야구 · MLB",
+              "en": "BASEBALL · MLB"
+            },
+            "headline": {
+              "ko": "18살 한국 투수 유망주 2명, 메이저리그 팀 입단!",
+              "en": "Two 18-Year-Old Korean Pitchers Sign with an MLB Team"
+            },
+            "emphasis": {
+              "ko": "유망주",
+              "en": "Pitchers"
+            },
+            "deck": {
+              "ko": "장충고 권시우·장안고 조우진, 토론토 블루제이스와 계약",
+              "en": "Kwon Si-woo and Cho Woo-jin join the Toronto Blue Jays"
+            },
+            "image": "short1.webp",
+            "alt": {
+              "ko": "파란 모자를 쓴 젊은 한국 투수 두 명이 야구장에서 공을 던지는 모습(상상 그림)",
+              "en": "Two young Korean pitchers in blue caps throwing on a baseball mound (artist's view)"
+            },
+            "body": [
+              {
+                "ko": "한국의 18살 동갑내기 우완 투수 권시우(장충고)와 조우진(장안고) 선수가 미국프로야구(MLB) 토론토 블루제이스 유니폼을 입었어요. 토론토 구단은 12월 17일(현지시간) 두 선수를 포함한 국제자유계약 선수 9명과의 계약을 발표했어요.",
+                "en": "Two 18-year-old right-handed pitchers from Korea, Kwon Si-woo and Cho Woo-jin, are joining the Toronto Blue Jays in Major League Baseball. On December 17, the club announced contracts with nine international free agents, including the two Koreans."
+              },
+              {
+                "ko": "권시우 선수는 최고 시속 149km의 빠른 공을 던지며 올해 12경기에서 평균자책점 1.96, 삼진 60개를 기록했어요. 조우진 선수도 12경기에서 삼진 60개를 잡았고, 두 선수 모두 올해 홈런을 하나도 맞지 않았어요.",
+                "en": "Kwon throws fastballs up to 149 kph and posted a 1.96 ERA with 60 strikeouts in 12 games this year. Cho also struck out 60 batters in 12 games, and neither pitcher gave up a single home run all season."
+              },
+              {
+                "ko": "MLB닷컴에 따르면 권시우 선수의 계약금은 33만 달러(약 4억 4,700만 원)로 이번 9명 중 두 번째로 많아요. KBO 드래프트에서 지명받지 못했던 조우진 선수도 포기하지 않고 해외 무대에서 프로 꿈을 이루게 됐어요.",
+                "en": "According to MLB.com, Kwon's signing bonus is $330,000, the second highest among the nine new players. Cho was not picked in Korea's draft in September, but he kept going and earned his start in pro baseball overseas."
+              }
+            ],
+            "q1": {
+              "label": {
+                "ko": "무슨 일인가요?",
+                "en": "What happened?"
+              },
+              "text": {
+                "ko": "고교 투수 권시우·조우진이 MLB 토론토 블루제이스와 계약했어요.",
+                "en": "High school pitchers Kwon and Cho signed with the Toronto Blue Jays."
+              }
+            },
+            "q2": {
+              "label": {
+                "ko": "왜 대단한가요?",
+                "en": "Why is it special?"
+              },
+              "text": {
+                "ko": "두 선수 모두 올해 홈런을 한 개도 내주지 않고 삼진 60개를 잡았어요.",
+                "en": "Both struck out 60 batters this year without allowing a home run."
+              }
+            },
+            "keywords": [
+              {
+                "en": "pitcher",
+                "ko": "투수"
+              },
+              {
+                "en": "strikeout",
+                "ko": "삼진"
+              },
+              {
+                "en": "contract",
+                "ko": "계약"
+              }
+            ],
+            "sources": {
+              "ko": "연합뉴스·연합뉴스TV(2026-12-18) · 코리아헤럴드(2026-12-17)",
+              "en": "Yonhap News (Dec 18, 2026) · The Korea Herald (Dec 17, 2026)"
+            }
+          },
+          {
+            "kicker": {
+              "ko": "우리 고장 · 서울",
+              "en": "OUR TOWN · SEOUL"
+            },
+            "headline": {
+              "ko": "한강부터 한옥까지, 서울 겨울 무료 전시 가득",
+              "en": "Free Winter Exhibitions Brighten Seoul from Hangang to Hanok"
+            },
+            "emphasis": {
+              "ko": "무료 전시",
+              "en": "Free Winter"
+            },
+            "deck": {
+              "ko": "뚝섬한강공원 크리스마스 캔디케인·종로구 상촌재 오너먼트 전시",
+              "en": "Ttukseom Hangang Park candy-cane display and Jongno hanok ornaments"
+            },
+            "image": "short2.webp",
+            "alt": {
+              "ko": "눈 내리는 서울 한강공원과 한옥 처마의 겨울 장식을 바라보는 가족(상상 그림)",
+              "en": "A family admiring winter lights by the river and under hanok eaves in Seoul (artist's view)"
+            },
+            "body": [
+              {
+                "ko": "광진구 뚝섬한강공원 한강플플에서는 12월 27일까지 '2026 한강플플 크리스마스 캔디케인'이 열려요. 누구나 무료로 들를 수 있고 화~목요일은 오전 10시~오후 7시, 금·토요일은 밤 10시까지 불을 밝혀요(월요일 휴관).",
+                "en": "At Ttukseom Hangang Park in Gwangjin-gu, the “2026 Hangang Plpl Christmas Candy Cane” display runs through December 27. Admission is free, open until 7 p.m. Tuesday to Thursday and until 10 p.m. on Fridays and Saturdays (closed Mondays)."
+              },
+              {
+                "ko": "가까운 서울상상나라 지하 1층 기획전시실에서도 「그림책 작업실: 사소하고 특별한」이 12월 31일까지 무료로 열려요. 매주 월요일은 쉬는 날이라 화요일 이후에 들르면 좋아요.",
+                "en": "Nearby at the Seoul Children's Museum, the free exhibition “Picture Book Workshop: Small and Special” is open until December 31. It is closed on Mondays, so Tuesday or later is the best time to visit."
+              },
+              {
+                "ko": "종로구 한옥문화공간 상촌재에서는 12월 31일까지 '체코 크리스마스 오너먼트 전시'가 무료로 열리고, 마로니에공원 대형 트리는 내년 1월 18일까지 켜져 있어요.",
+                "en": "In Jongno-gu, the traditional hanok Sangchonjae hosts a free Czech Christmas ornament show until December 31, and the giant tree at Marronnier Park shines through January 18, 2027."
+              }
+            ],
+            "q1": {
+              "label": {
+                "ko": "무슨 일인가요?",
+                "en": "What happened?"
+              },
+              "text": {
+                "ko": "광진구와 종로구 곳곳에서 무료 크리스마스·겨울 전시가 열려요.",
+                "en": "Free Christmas and winter shows are open across Gwangjin and Jongno."
+              }
+            },
+            "q2": {
+              "label": {
+                "ko": "언제 가야 할까요?",
+                "en": "When should you go?"
+              },
+              "text": {
+                "ko": "월요일에 쉬는 곳이 많으니 화요일~주말 운영 시간을 확인하고 가요.",
+                "en": "Many venues close on Mondays, so check weekday and weekend hours first."
+              }
+            },
+            "keywords": [
+              {
+                "en": "free",
+                "ko": "무료의"
+              },
+              {
+                "en": "ornament",
+                "ko": "장식품"
+              },
+              {
+                "en": "closed",
+                "ko": "휴관인"
+              }
+            ],
+            "sources": {
+              "ko": "광진구 문화행사 안내(2026-12-21) · e종로구정신문(2026-12-03)",
+              "en": "Gwangjin Events (Dec 21, 2026) · Jongno News (Dec 3, 2026)"
+            }
+          }
+        ],
+        "idiom": {
+          "title": {
+            "ko": "오늘의 사자성어",
+            "en": "Idiom of the Day"
+          },
+          "word": "靑出於藍",
+          "reading": {
+            "ko": "청출어람 · 靑(푸를 청) 出(날 출) 於(어조사 어) 藍(쪽 람)",
+            "en": "cheong-chul-eo-ram · 靑(blue) 出(come out) 於(from) 藍(indigo plant)"
+          },
+          "meaning": {
+            "ko": "쪽에서 뽑은 푸른 물감이 쪽보다 더 푸름, 곧 제자가 스승보다 더 나아짐",
+            "en": "Blue dye from indigo is bluer than the plant — a student surpasses the teacher"
+          },
+          "example": {
+            "ko": "고교 투수들이 프로 무대에서 훌륭한 선배를 넘어 靑出於藍하길 응원한다.",
+            "en": "Fans cheer for young pitchers to grow even stronger than their seniors."
+          }
+        },
+        "oneline": {
+          "title": {
+            "ko": "한 줄로 보는 세상",
+            "en": "World in One Line"
+          },
+          "items": [
+            {
+              "icon": "🌨️",
+              "label": {
+                "ko": "날씨",
+                "en": "Weather"
+              },
+              "text": {
+                "ko": "오늘 눈발·흐림 3℃/-6℃(미세·초미세 보통)\n내일 구름 많음 6℃/-1℃(미세 보통·초미세 나쁨)",
+                "en": "Today flurries 3°C/-6°C (dust fair)\nTomorrow mostly cloudy 6°C/-1°C (PM10 fair · PM2.5 poor)"
+              }
+            },
+            {
+              "icon": "📅",
+              "label": {
+                "ko": "절기",
+                "en": "Season"
+              },
+              "text": {
+                "ko": "내일(12월 22일)은 일 년 중 밤이 가장 긴 절기 '동지(冬至)'예요 · 모레부터 낮이 조금씩 길어져요",
+                "en": "Tomorrow (Dec 22) is Dongji, the longest night of the year · Days slowly grow longer after that"
+              }
+            },
+            {
+              "icon": "📚",
+              "label": {
+                "ko": "우리 고장",
+                "en": "Local"
+              },
+              "text": {
+                "ko": "광진구 책자판기 5개소 정상 운영 중 · 광진미래기술체험관 '포근한 겨울' 12월 31일까지",
+                "en": "Gwangjin's 5 book kiosks are open · Gwangjin Future Tech Center runs winter classes until Dec 31"
+              }
+            }
+          ]
+        },
+        "words": {
+          "title": {
+            "ko": "뉴스 속 오늘의 단어",
+            "en": "Words in the News"
+          },
+          "sub": {
+            "ko": "오늘 기사에서 골랐어요",
+            "en": "Picked from today's stories"
+          },
+          "items": [
+            {
+              "word": {
+                "ko": "연장",
+                "en": "extend"
+              },
+              "hanja": "延長",
+              "hanjaDetail": "延(늘일 연) 長(길 장)",
+              "meaning": {
+                "ko": "정한 기간이나 길이를 더 길게 늘임",
+                "en": "making a period or length longer"
+              }
+            },
+            {
+              "word": {
+                "ko": "유망주",
+                "en": "prospect"
+              },
+              "hanja": "有望株",
+              "hanjaDetail": "有(있을 유) 望(바랄 망) 株(그루 주)",
+              "meaning": {
+                "ko": "앞으로 크게 잘될 가능성이 높은 사람",
+                "en": "a young person with a bright future"
+              }
+            },
+            {
+              "word": {
+                "ko": "동지",
+                "en": "solstice"
+              },
+              "hanja": "冬至",
+              "hanjaDetail": "冬(겨울 동) 至(이를 지)",
+              "meaning": {
+                "ko": "24절기 중 하나로 일 년 중 밤이 가장 긴 날",
+                "en": "the winter day with the longest night"
+              }
+            },
+            {
+              "word": {
+                "ko": "절기",
+                "en": "season"
+              },
+              "hanja": "節氣",
+              "hanjaDetail": "節(마디 절) 氣(기운 기)",
+              "meaning": {
+                "ko": "계절의 변화를 나타내기 위해 한 해를 24개로 나눈 때",
+                "en": "one of the 24 seasonal markers of the year"
+              }
+            }
+          ]
+        }
+      },
+      "p2": {
+        "curiosity": {
+          "kicker": {
+            "ko": "한국사 · 절기 상식",
+            "en": "KOREAN HISTORY · CULTURE"
+          },
+          "headline": {
+            "ko": "내일은 밤이 가장 긴 '동지'! 왜 팥죽을 먹을까요?",
+            "en": "Tomorrow Is the Longest Night! Why Do We Eat Red Bean Porridge?"
+          },
+          "image": "curiosity.webp",
+          "alt": {
+            "ko": "눈 오는 겨울밤 한옥 방안에서 가족이 새알심이 든 붉은 팥죽을 먹는 모습(상상 그림)",
+            "en": "A Joseon-era family sharing steaming red bean porridge on a snowy winter night (artist's view)"
+          },
+          "intro": {
+            "ko": "2026년 12월 22일 화요일은 24절기 가운데 스물두 번째 절기인 동지(冬至)예요. 옛날 사람들은 동지를 왜 '작은 설'이라고 불렀을까요?",
+            "en": "Tuesday, December 22, 2026 is Dongji, the winter solstice. Why did Koreans long ago call Dongji a “Little New Year”?"
+          },
+          "steps": [
+            {
+              "num": "1",
+              "title": {
+                "ko": "일 년 중 밤이 가장 긴 날",
+                "en": "The longest night of the year"
+              },
+              "text": {
+                "ko": "지구가 기울어진 채 태양을 돌기 때문에 북반구에서는 동짓날 해가 가장 짧게 뜨고 밤이 가장 길어요. 이날이 지나면 낮의 길이가 조금씩 길어지기 시작해요.",
+                "en": "Because Earth tilts as it orbits the Sun, the Northern Hemisphere gets its shortest day and longest night on Dongji. Right after, daytime slowly starts growing longer."
+              }
+            },
+            {
+              "num": "2",
+              "title": {
+                "ko": "조선시대의 '작은 설', 아세(亞歲)",
+                "en": "A “Little New Year” in Joseon times"
+              },
+              "text": {
+                "ko": "옛사람들은 태양이 다시 힘차게 길어지는 동지를 새해의 시작처럼 여겨 '아세(작은 설)'라고 불렀어요. 동지팥죽 한 그릇을 먹어야 나이 한 살을 더 먹는다는 말도 여기에서 나왔어요.",
+                "en": "People saw the return of longer daylight as a fresh start and called Dongji “Ase,” the Little New Year. That is where the saying came from that eating patjuk makes you one year older."
+              }
+            },
+            {
+              "num": "3",
+              "title": {
+                "ko": "붉은 팥이 나쁜 기운을 막아요",
+                "en": "Red beans to keep bad luck away"
+              },
+              "text": {
+                "ko": "옛 풍속에서는 붉은색이 나쁜 기운과 병을 물리친다고 믿었어요. 그래서 동짓날 붉은 팥으로 죽을 쑤어 가족이 나눠 먹고, 대문이나 장독대 주변에 놓아 건강과 평안을 빌었어요.",
+                "en": "Old folk stories said the bright red colour scared away bad luck and illness. Families cooked red bean porridge, shared it warmly, and wished everyone good health for the year ahead."
+              }
+            },
+            {
+              "num": "4",
+              "title": {
+                "ko": "동글동글 찹쌀 새알심의 의미",
+                "en": "Round rice balls inside"
+              },
+              "text": {
+                "ko": "팥죽 속 쫄깃한 새알심은 찹쌀가루를 새알 모양으로 빚은 것이에요. 가족 각자의 나이 수만큼 새알심을 넣어 먹으며 몸을 든든하게 채웠어요.",
+                "en": "The chewy white balls inside patjuk are called saealsim, shaped like tiny bird eggs from glutinous rice flour. Traditionally people ate as many balls as their age!"
+              }
+            }
+          ],
+          "note": {
+            "ko": "알아두면 좋아요: 옛 풍속에서 음력 11월 초순에 동지가 들면 '애동지'라고 해 팥죽 대신 팥떡을 먹기도 했어요.",
+            "en": "Fun fact: When Dongji fell in early lunar November, it was called “Ae-dongji,” and families often made red bean rice cakes instead of porridge."
+          },
+          "keywords": [
+            {
+              "en": "porridge",
+              "ko": "죽"
+            },
+            {
+              "en": "tradition",
+              "ko": "전통"
+            },
+            {
+              "en": "wish",
+              "ko": "기원하다"
+            }
+          ],
+          "sources": {
+            "ko": "국립민속박물관 한국민속대백과사전 · 국사편찬위원회 우리역사넷",
+            "en": "Encyclopedia of Korean Folk Culture · National Institute of Korean History"
+          }
+        },
+        "journal": {
+          "title": {
+            "ko": "✍️ 오늘의 생각 기록",
+            "en": "✍️ My Reading Note"
+          },
+          "intro": {
+            "ko": "오늘 신문에서 가장 기억에 남는 기사를 고르고, 읽고 느낀 점을 적어 보세요.",
+            "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+          }
+        },
+        "tracing": {
+          "title": {
+            "ko": "✏️ 오늘의 영단어 따라쓰기",
+            "en": "✏️ Word of the Day"
+          },
+          "word": {
+            "ko": "연장",
+            "en": "연장"
+          },
+          "hanja": "延長",
+          "english": "extend",
+          "meaning": {
+            "ko": "정한 기간이나 길이를 더 길게 늘임",
+            "en": "making a period or length longer"
+          }
+        },
+        "puzzles": [
+          {
+            "type": "personality_quiz",
+            "title": {
+              "ko": "🧭 나는 어떤 겨울 탐험가일까?",
+              "en": "🧭 What Winter Explorer Are You?"
+            },
+            "intro": {
+              "ko": "두 가지 질문에서 마음이 가는 쪽을 골라 보세요. 나만의 겨울 탐험 타입이 나와요!",
+              "en": "Pick the answer that sounds most like you to find your winter explorer style!"
+            },
+            "items": [
+              {
+                "q": {
+                  "ko": "1. 눈 오는 날 놀러 갈 곳을 하나 고른다면?",
+                  "en": "1. Where would you visit on a snowy day?"
+                },
+                "choices": [
+                  {
+                    "text": {
+                      "ko": "AI로 나만의 상어를 만드는 체험 전시",
+                      "en": "An AI shark-making exhibition"
+                    },
+                    "trait": "creator"
+                  },
+                  {
+                    "text": {
+                      "ko": "야구장이나 넓은 한강공원 나들이",
+                      "en": "A baseball field or Hangang Park"
+                    },
+                    "trait": "active"
+                  },
+                  {
+                    "text": {
+                      "ko": "따뜻한 방에서 팥죽 먹고 책 읽기",
+                      "en": "Reading with warm patjuk indoors"
+                    },
+                    "trait": "story"
+                  }
+                ]
+              },
+              {
+                "q": {
+                  "ko": "2. 동짓날 가장 해 보고 싶은 일은?",
+                  "en": "2. What sounds most fun on Dongji?"
+                },
+                "choices": [
+                  {
+                    "text": {
+                      "ko": "크리스마스 트리 장식 직접 디자인하기",
+                      "en": "Designing tree ornaments"
+                    },
+                    "trait": "creator"
+                  },
+                  {
+                    "text": {
+                      "ko": "가족과 쫄깃한 새알심 빠르게 빚기 대결",
+                      "en": "A rice-ball rolling contest"
+                    },
+                    "trait": "active"
+                  },
+                  {
+                    "text": {
+                      "ko": "옛날 동지 풍속 이야기를 더 찾아보기",
+                      "en": "Learning old winter folk tales"
+                    },
+                    "trait": "story"
+                  }
+                ]
+              }
+            ],
+            "results": [
+              {
+                "trait": "creator",
+                "title": {
+                  "ko": "반짝이는 아이디어 발명가",
+                  "en": "Bright Idea Maker"
+                },
+                "text": {
+                  "ko": "새 기술과 꾸미기에 흥미가 많아요! 나만의 상어나 크리스마스 장식을 만들어 보세요.",
+                  "en": "You love making new things! Try designing your own shark character or ornament."
+                }
+              },
+              {
+                "trait": "active",
+                "title": {
+                  "ko": "씩씩한 에너지 챔피언",
+                  "en": "High-Energy Champion"
+                },
+                "text": {
+                  "ko": "몸을 움직이고 도전하는 걸 좋아해요! 야구 연습이나 공원 산책이 딱이에요.",
+                  "en": "You love action and teamwork! Outdoor walks and sports fit you best."
+                }
+              },
+              {
+                "trait": "story",
+                "title": {
+                  "ko": "따뜻한 이야기 박사",
+                  "en": "Warm Story Explorer"
+                },
+                "text": {
+                  "ko": "옛날 이야기와 궁금증을 깊이 파고들어요! 동지의 유래를 가족에게 들려줘 보세요.",
+                  "en": "You enjoy history and deep stories! Tell your family the story of Dongji."
+                }
+              }
+            ]
+          },
+          {
+            "type": "crossword",
+            "title": {
+              "ko": "🧩 가로세로 낱말퍼즐",
+              "en": "🧩 Mini Crossword"
+            },
+            "rules": {
+              "ko": "오늘 기사에 나온 한글 낱말 5개를 채워 보세요. 영자신문에서도 한글 낱말로 풀어요.",
+              "en": "Fill in 5 Korean words from today's stories. Use Hangul letters in both editions."
+            },
+            "rows": 5,
+            "cols": 5,
+            "entries": [
+              {
+                "no": 1,
+                "dir": "across",
+                "row": 0,
+                "col": 0,
+                "answer": "아기상어",
+                "clue": {
+                  "ko": "DDP에서 겨울 체험 전시가 열리는 인기 바다 캐릭터",
+                  "en": "Popular sea character at the DDP winter show"
+                }
+              },
+              {
+                "no": 2,
+                "dir": "down",
+                "row": 0,
+                "col": 2,
+                "answer": "상촌재",
+                "clue": {
+                  "ko": "체코 크리스마스 오너먼트 전시가 열리는 종로구 한옥 공간",
+                  "en": "Hanok cultural house in Jongno hosting Czech ornaments"
+                }
+              },
+              {
+                "no": 3,
+                "dir": "down",
+                "row": 0,
+                "col": 3,
+                "answer": "어린이",
+                "clue": {
+                  "ko": "만 12세 이하의 어린 사람, 이 신문의 주인공!",
+                  "en": "Young readers — the stars of this newspaper!"
+                }
+              },
+              {
+                "no": 4,
+                "dir": "across",
+                "row": 3,
+                "col": 0,
+                "answer": "동지팥죽",
+                "clue": {
+                  "ko": "내일처럼 밤이 가장 긴 날 먹는 붉은 죽",
+                  "en": "Red bean porridge eaten on the longest night"
+                }
+              },
+              {
+                "no": 5,
+                "dir": "down",
+                "row": 3,
+                "col": 0,
+                "answer": "동지",
+                "clue": {
+                  "ko": "12월 22일, 일 년 중 밤이 가장 긴 24절기",
+                  "en": "The winter solstice on December 22"
+                }
+              }
+            ]
+          }
+        ],
+        "ox": {
+          "title": {
+            "ko": "⭕❌ OX 퀴즈",
+            "en": "⭕❌ OX Quiz"
+          },
+          "intro": {
+            "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+            "en": "If you read today's stories, you can answer them all. Tap O or X."
+          },
+          "items": [
+            {
+              "q": {
+                "ko": "DDP 아기상어 체험 전시는 2027년 3월 1일까지 연장됐어요.",
+                "en": "The DDP Baby Shark exhibition is extended until March 1, 2027."
+              },
+              "a": true,
+              "why": {
+                "ko": "원래 12월 19일까지였지만 인기가 많아 내년 3월 1일까지 열려요.",
+                "en": "Due to strong popularity, it stays open until March 1, 2027."
+              }
+            },
+            {
+              "q": {
+                "ko": "권시우·조우진 선수는 올해 고교 경기에서 홈런을 10개씩 맞았어요.",
+                "en": "Kwon and Cho each allowed 10 home runs this year."
+              },
+              "a": false,
+              "why": {
+                "ko": "두 선수 모두 올해 한 번도 홈런을 맞지 않았어요.",
+                "en": "Neither pitcher allowed a single home run all season."
+              }
+            },
+            {
+              "q": {
+                "ko": "뚝섬한강공원 크리스마스 캔디케인 행사는 월요일에도 쉬지 않고 열려요.",
+                "en": "The Ttukseom Christmas Candy Cane display stays open on Mondays."
+              },
+              "a": false,
+              "why": {
+                "ko": "월요일은 휴관일이에요. 화~일요일에 찾아가세요.",
+                "en": "It is closed on Mondays. Visit from Tuesday to Sunday."
+              }
+            },
+            {
+              "q": {
+                "ko": "조선시대에는 동지를 '작은 설(아세)'이라고 불렀어요.",
+                "en": "In Joseon times, Dongji was called the “Little New Year.”"
+              },
+              "a": true,
+              "why": {
+                "ko": "동지가 지나면 낮이 길어지기 시작해 새해의 시작처럼 여겼어요.",
+                "en": "People saw the return of longer days as a fresh start."
+              }
+            },
+            {
+              "q": {
+                "ko": "동지팥죽에 넣는 동그란 찹쌀 경단의 이름은 '새알심'이에요.",
+                "en": "The round rice balls inside red bean porridge are called saealsim."
+              },
+              "a": true,
+              "why": {
+                "ko": "새알처럼 동그랗게 빚어 나이 수만큼 먹는 풍속이 있어요.",
+                "en": "They are shaped like tiny bird eggs and eaten for good health."
+              }
+            }
+          ]
+        },
+        "thinking": {
+          "title": {
+            "ko": "💭 생각 주머니",
+            "en": "💭 Think & Talk"
+          },
+          "questions": [
+            {
+              "ko": "AI로 '나만의 캐릭터'를 만든다면 어떤 모습과 이름을 지어 주고 싶나요?",
+              "en": "If AI helped you design your own character, what would it look like and be named?"
+            },
+            {
+              "ko": "조우진 선수처럼 원하는 결과를 바로 얻지 못해도 포기하지 않았던 경험이 있나요?",
+              "en": "Have you ever kept trying even when things did not go your way at first?"
+            },
+            {
+              "ko": "올겨울 우리 가족이 꼭 함께 해 보고 싶은 동지·크리스마스 일은 무엇인가요?",
+              "en": "What winter or Christmas tradition would your family love to do together?"
+            }
+          ],
+          "body": {
+            "title": {
+              "ko": "🎭 몸으로 표현해요",
+              "en": "🎭 Act it out"
+            },
+            "text": {
+              "ko": "안전한 자리에서 투수처럼 천천히 다리를 들었다가 공을 던지는 자세(와인드업)를 흉내 내 보세요. 이번에는 두 손을 둥글게 비비며 동지 새알심을 빚는 동작도 해 봐요!",
+              "en": "In a safe spot, pretend to wind up like a baseball pitcher. Then rub your palms gently as if rolling round saealsim rice balls!"
+            }
+          },
+          "speak": {
+            "title": {
+              "ko": "🎤 30초 뉴스 전하기",
+              "en": "🎤 30-second news"
+            },
+            "text": {
+              "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+              "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+            }
+          },
+          "message": {
+            "ko": "오늘의 한 마디: 가장 긴 밤이 지나면 낮이 다시 길어집니다.",
+            "en": "Word for today: after the longest night, the days begin to grow bright again."
           }
         }
       }
