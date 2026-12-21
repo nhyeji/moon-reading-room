@@ -571,16 +571,26 @@ html[lang="en"] .latin{display:none}
   .scell{font-size:13pt;border-width:.5pt;min-height:0}
   .scell[data-c="1"]{border-right:1.4pt solid #111}
   .scell[data-r="1"]{border-bottom:1.4pt solid #111}
+  /* ---- crossword ---- */
+  .puzzle-crossword .cw{display:grid;grid-template-columns:36mm 1fr;gap:3mm;align-items:start}
+  .cw-grid{width:36mm;max-width:36mm;border:1.2pt solid #111;background:#111}
+  .cw-cell{border:.5pt solid #888;background:#fff}
+  .cw-cell.block{background:#111;border-color:#111}
+  .cw-cell .no{font-size:4.8pt;top:.5pt;left:1pt;color:#333}
+  .cw-cell input{font-size:8.5pt}
+  .cw-clues{gap:3pt;font-size:6.9pt;line-height:1.3}
+  .cw-clues h4{font-size:6.5pt;margin-bottom:1.5pt}
+  .cw-clues li{margin-bottom:1.5pt;line-height:1.28}
   /* ---- word search ---- */
   .puzzle-wordsearch .ws{display:grid;grid-template-columns:62mm 1fr;gap:3mm;align-items:start}
   .ws-grid{max-width:62mm;gap:1pt}
   .ws-cell{font-size:8.2pt;border-width:.5pt}
   .ws-words{font-size:7pt;gap:1.5pt 6pt;line-height:1.32}
   .ws-words li em{font-size:6.2pt}
-  .quiz-item{padding-top:3.5pt;margin-top:3.5pt;break-inside:avoid}
-  .quiz-q{font-size:8.3pt;line-height:1.41}
-  .quiz-choices{gap:2.2pt;margin-top:2.5pt}
-  .quiz-choice{padding:2.3pt 4.5pt;font-size:7.8pt;line-height:1.37;border-width:.5pt}
+  .quiz-item{padding-top:2.8pt;margin-top:2.8pt;break-inside:avoid}
+  .quiz-q{font-size:8pt;line-height:1.35}
+  .quiz-choices{gap:1.8pt;margin-top:2pt}
+  .quiz-choice{padding:2pt 4pt;font-size:7.5pt;line-height:1.3;border-width:.5pt}
   .quiz-tag{font-size:5.6pt}
   .quiz-explain{font-size:6.9pt;padding:1.8pt 3.5pt;margin-top:1.8pt}
   .ox-list{gap:5pt;margin-top:4pt}
