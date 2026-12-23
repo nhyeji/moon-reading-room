@@ -2545,16 +2545,16 @@
           },
           "body": [
             {
-              "ko": "머리카락만큼 가는 실 한 가닥이 자기 무게의 150배가 넘는 물체를 들어 올려요. 서울대학교 첨단융합학부 박성준 교수 연구팀이 한국과학기술원(KAIST), 울산과학기술원(UNIST), 미국 카네기멜론대 연구팀과 함께 '인공근육 섬유'를 만들었다고 12월 22일 밝혔어요. 연구 결과는 국제 학술지 '네이처 커뮤니케이션즈'에 실렸어요.",
-              "en": "A strand as thin as a hair lifted more than 150 times its own weight. Professor Park Seong-jun's team at Seoul National University, working with KAIST, UNIST and Carnegie Mellon University, announced on December 22 that it had built an artificial muscle fiber. The study appeared in the journal Nature Communications."
+              "ko": "머리카락만큼 가는 실 한 가닥이 자기 무게의 150배가 넘는 물체를 들어 올려요. 서울대 박성준 교수 연구팀이 KAIST, UNIST, 카네기멜론대와 함께 이 '인공근육 섬유'를 만들었다고 12월 22일 밝혔어요. 결과는 국제 학술지 '네이처 커뮤니케이션즈'에 실렸어요.",
+              "en": "A strand as thin as a hair lifted more than 150 times its own weight. Professor Park Seong-jun's team at Seoul National University, working with KAIST, UNIST and Carnegie Mellon University, announced on December 22 that it had built an artificial muscle fiber. The study appeared in Nature Communications."
             },
             {
-              "ko": "비밀은 실 한 가닥 속에 나란히 들어 있는 두 부분이에요. 물이 들어가는 부드러운 통로에 물을 넣으면 긴 풍선처럼 한 곳이 부풀고, 옆의 단단한 코어가 버텨 주는 덕분에 섬유가 용수철처럼 감기며 짧아져요. 동시에 코어를 지나는 빛의 양이 달라지는 것을 재면, 섬유가 얼마나 줄거나 늘었는지 스스로 알 수 있어요. 별도 센서를 붙이지 않아도 1초에 최대 10번 움직임을 느껴요.",
-              "en": "The secret is two parts side by side inside one thread. When water fills a soft channel, it bulges like a long balloon, and a firm core beside it holds steady, so the fiber curls up like a spring and gets shorter. At the same time, the amount of light passing through the core changes, so the fiber can tell how much it has shrunk or stretched. It can sense up to 10 movements a second without any extra sensor."
+              "ko": "비밀은 한 가닥 속에 나란히 든 두 부분이에요. 물이 들어가는 부드러운 통로가 풍선처럼 부풀면, 단단한 코어가 버텨 주는 덕분에 섬유가 용수철처럼 감기며 짧아져요. 코어를 지나는 빛의 양을 재면 얼마나 줄거나 늘었는지 스스로 알아요. 별도 센서 없이 1초에 최대 10번 움직임을 느껴요.",
+              "en": "The secret is two parts side by side inside one thread. When a soft water channel bulges like a balloon, a firm core holds steady, so the fiber curls up like a spring and gets shorter. Measuring the light passing through the core tells the fiber how much it has shrunk or stretched. It senses up to 10 movements a second without any extra sensor."
             },
             {
-              "ko": "연구팀은 엿가락을 뽑듯 열을 가해 실을 길게 빼는 방법으로, 한 번에 100m가 넘는 섬유를 만들었어요. 수십 가닥을 묶은 다발은 실제 근육처럼 부풀며 자기 무게의 수백 배를 들어 올렸어요. 모형 팔에 이두근·삼두근처럼 설치하면 사과를 들어 올리고, 개미 모형 로봇의 더듬이와 다리도 움직였어요. 사람과 부딪혀도 다치지 않는 부드러운 로봇을 만드는 데 쓰일 전망이에요.",
-              "en": "By heating a thick rod and pulling it out like taffy, the team made more than 100 metres of fiber in one go. Bundles of dozens of strands puffed up like real muscle and lifted hundreds of times their own weight. On a model arm they worked like a biceps and triceps to lift an apple, and on an ant-sized robot they moved the antennae and legs. The fibers could help build soft robots that are safe around people."
+              "ko": "연구팀은 엿가락을 뽑듯 열을 가해 한 번에 100m가 넘는 섬유를 만들었어요. 수십 가닥 다발은 자기 무게의 수백 배를 들어 올렸어요. 모형 팔에 달면 사과를 들어 올리고, 개미 로봇의 더듬이와 다리도 움직였어요. 부딪혀도 안전한 부드러운 로봇에 쓰일 전망이에요.",
+              "en": "By heating a thick rod and pulling it out like taffy, the team made more than 100 metres of fiber in one go. Bundles of dozens of strands lifted hundreds of times their own weight. On a model arm they lifted an apple, and on an ant-sized robot they moved the antennae and legs. The fibers could help build soft robots that are safe around people."
             }
           ],
           "q1": {
@@ -2573,8 +2573,8 @@
               "en": "Why is it special?"
             },
             "text": {
-              "ko": "별도 센서 없이 한 가닥으로 힘과 감각을 함께 내고, 한 번에 100m 넘게 만들 수 있기 때문이에요.",
-              "en": "One thread gives both power and feeling without an extra sensor, and more than 100 metres can be made at once."
+              "ko": "별도 센서 없이 한 가닥으로 힘과 감각을 내고, 100m 넘게 만들 수 있기 때문이에요.",
+              "en": "One thread gives power and feeling without an extra sensor, and over 100 metres can be made at once."
             }
           },
           "numbers": [
@@ -2651,16 +2651,16 @@
             },
             "body": [
               {
-                "ko": "한국프로야구 KT 위즈가 메이저리그(MLB)에서 통산 57승을 거둔 오른손 투수 마이클 로렌젠(34)을 영입했어요. KT는 12월 22일 계약금 20만 달러와 연봉 80만 달러, 합쳐서 100만 달러(약 13억 4,000만 원)에 계약했다고 발표했어요.",
+                "ko": "한국프로야구 KT 위즈가 메이저리그(MLB)에서 통산 57승을 거둔 투수 마이클 로렌젠(34)을 영입했어요. KT는 12월 22일 계약금 20만 달러와 연봉 80만 달러, 합쳐 100만 달러(약 13억 4,000만 원)에 계약했다고 발표했어요.",
                 "en": "KT Wiz in Korea's pro league has signed right-handed pitcher Michael Lorenzen, 34, who has won 57 games in Major League Baseball (MLB). On December 22, KT said it agreed to a $200,000 bonus and an $800,000 salary, $1 million in all."
               },
               {
-                "ko": "로렌젠은 2015년부터 MLB에서 뛰며 427경기에 나서 57승 68패, 평균자책점 4.44를 기록했어요. 2023년에는 올스타로 뽑혔고, 그해 8월에는 안타를 하나도 맞지 않은 '노히트노런'을 달성했어요. 최고 시속 155km의 빠른 공과 여러 가지 변화구를 던져요.",
-                "en": "Lorenzen has played in MLB since 2015, going 57–68 with a 4.44 ERA in 427 games. He was an All-Star in 2023 and threw a no-hitter that August, allowing no hits at all. His fastball reaches 155 kph, and he also throws several breaking balls."
+                "ko": "로렌젠은 2015년부터 MLB에서 427경기에 나서 57승 68패, 평균자책점 4.44를 기록했어요. 2023년에는 올스타로 뽑혔고 그해 8월에는 안타를 하나도 맞지 않은 '노히트노런'을 달성했어요. 최고 시속 155km의 빠른 공을 던져요.",
+                "en": "Lorenzen has played in MLB since 2015, going 57–68 with a 4.44 ERA in 427 games. He was an All-Star in 2023 and threw a no-hitter that August, allowing no hits at all. His fastball reaches 155 kph."
               },
               {
-                "ko": "그런 그가 한국에 온 까닭은 MLB의 '직장폐쇄'예요. 구단주 쪽과 선수 노동조합이 연봉 총액 상한제를 놓고 맞서다 12월 2일부터 새로운 계약과 선수 이동을 멈췄어요. 계약서에는 2027시즌 중이라도 MLB 구단에서 제안이 오면 이적료를 KT에 내고 미국으로 돌아갈 수 있다는 특별 조항도 들어갔어요.",
-                "en": "The reason he came to Korea is MLB's lockout. Team owners and the players' union clashed over a salary cap and stopped all new contracts and player moves on December 2. His contract has a special clause: if an MLB team offers him a deal during the 2027 season, he can return to the U.S. after a fee is paid to KT."
+                "ko": "그가 한국에 온 까닭은 MLB의 '직장폐쇄'예요. 구단주 쪽과 선수 노동조합이 연봉 상한제를 놓고 맞서 12월 2일부터 계약과 선수 이동을 멈췄어요. 계약서에는 2027시즌 중 MLB 제안이 오면 이적료를 내고 미국으로 돌아가는 조항도 넣었어요.",
+                "en": "The reason he came to Korea is MLB's lockout. Team owners and the players' union clashed over a salary cap and stopped new contracts and player moves on December 2. His contract lets him return to the U.S. if an MLB team offers a deal in 2027 and pays KT a fee."
               }
             ],
             "q1": {
@@ -2679,8 +2679,8 @@
                 "en": "Why is it big news?"
               },
               "text": {
-                "ko": "메이저리그 직장폐쇄로 계약이 멈춘 사이 빅리그 투수를 데려왔고, 복귀 조항도 넣었어요.",
-                "en": "With MLB locked out, KT brought in a big-league pitcher and even added a return clause."
+                "ko": "직장폐쇄로 계약이 멈춘 사이 빅리그 투수를 데려왔어요.",
+                "en": "With MLB locked out, KT brought in a big-league pitcher."
               }
             },
             "keywords": [
@@ -2730,16 +2730,16 @@
             },
             "body": [
               {
-                "ko": "국립울진해양과학관이 12월 22일 어린이와 청소년을 위한 과학 책 「고래 똥이 바다를 살린다고?」를 냈어요. 2024년 4월부터 올해 11월까지 관람객들이 '해양과학 무엇이든 물어보세요' 프로그램에서 남긴 질문 가운데 30개를 골라 6장으로 엮었어요.",
-                "en": "On December 22, the National Uljin Marine Science Museum published a science book for children and teens called “Can Whale Poop Keep the Ocean Alive?” The museum picked 30 questions visitors asked at its “Ask Me Anything About Ocean Science” program from April 2024 to November 2026 and made them into six chapters."
+                "ko": "국립울진해양과학관이 12월 22일 어린이·청소년을 위한 과학 책 「고래 똥이 바다를 살린다고?」를 냈어요. 2024년 4월부터 올해 11월까지 관람객 질문 가운데 30개를 골라 6장으로 엮었어요.",
+                "en": "On December 22, the National Uljin Marine Science Museum published a science book for children and teens called “Can Whale Poop Keep the Ocean Alive?” It picked 30 questions visitors asked from April 2024 to November 2026 and made them into six chapters."
               },
               {
-                "ko": "책에는 바다 생물의 잠과 호흡, 심해 생물, 고래를 둘러싼 먹이사슬, 바닷물의 성질이 담겼어요. 산호가 하얗게 변하는 이유와 바다거북이 비닐봉지를 먹이로 착각하는 까닭, 바다 쓰레기를 줄이는 방법도 다뤄요.",
-                "en": "The book covers how sea animals sleep and breathe, deep-sea creatures, the food web around whales and the properties of seawater. It also explains why coral turns white, why sea turtles mistake plastic bags for food, and how to cut ocean trash."
+                "ko": "책에는 바다 생물의 잠과 호흡, 심해 생물, 고래를 둘러싼 먹이사슬, 바닷물의 성질이 담겼어요. 산호가 하얗게 변하는 이유와 바다거북이 비닐봉지를 먹이로 착각하는 까닭도 다뤄요.",
+                "en": "The book covers how sea animals sleep and breathe, deep-sea creatures, the food web around whales and the properties of seawater. It also explains why coral turns white and why sea turtles mistake plastic bags for food."
               },
               {
-                "ko": "제목처럼 고래 똥은 바다에 도움이 돼요. 고래가 깊은 바다에서 크릴 같은 먹이를 먹고 수면 가까이에서 똥을 누면, 똥에 든 질소와 철 같은 영양분이 식물플랑크톤이 자라는 일을 도와줄 수 있거든요. 책은 창의융합교육팀 배진호 팀장 등 3명이 썼어요.",
-                "en": "The title is true: whale poop can help the sea. When a whale eats krill deep down and poops near the surface, nutrients like nitrogen and iron in the poop can help plant plankton grow. The book was written by three staff members, led by team head Bae Jin-ho."
+                "ko": "제목처럼 고래 똥은 바다에 도움이 돼요. 고래가 깊은 바다에서 크릴을 먹고 수면 가까이에서 똥을 누면, 똥에 든 질소와 철이 식물플랑크톤이 자라는 일을 도와줄 수 있거든요. 책은 배진호 팀장 등 3명이 썼어요.",
+                "en": "The title is true: whale poop can help the sea. When a whale eats krill deep down and poops near the surface, nutrients like nitrogen and iron in the poop can help plant plankton grow. The book was written by three staff members led by team head Bae Jin-ho."
               }
             ],
             "q1": {
@@ -2797,7 +2797,7 @@
             "en": "bul-chi-ha-mun · 不(not) 恥(ashamed) 下(below) 問(ask)"
           },
           "meaning": {
-            "ko": "아랫사람이나 어린이에게 묻는 것을 부끄러워하지 않음, 곧 모르는 것은 누구에게나 배운다는 뜻",
+            "ko": "아랫사람이나 어린이에게 묻기를 부끄러워하지 않음, 곧 누구에게나 배운다는 뜻",
             "en": "Not being ashamed to ask people below you — learning from anyone"
           },
           "example": {
