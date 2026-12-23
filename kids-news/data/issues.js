@@ -2670,8 +2670,8 @@ window.KIDS_NEWS_DATA = {
         "en": "What happened?"
        },
        "text": {
-        "ko": "KT가 MLB 올스타 출신 투수 마이클 로렌젠과 계약했어요.",
-        "en": "KT signed Michael Lorenzen, a former MLB All-Star pitcher."
+        "ko": "KT, MLB 올스타 투수 로렌젠 영입",
+        "en": "KT signs MLB All-Star pitcher Lorenzen"
        }
       },
       "q2": {
@@ -2680,8 +2680,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Why is it big news?"
        },
        "text": {
-        "ko": "직장폐쇄로 계약이 멈춘 사이 빅리그 투수를 데려왔어요.",
-        "en": "With MLB locked out, KT brought in a big-league pitcher."
+        "ko": "직장폐쇄 틈에 빅리그 투수 영입",
+        "en": "During the MLB lockout, KT signed a big-league pitcher"
        }
       },
       "keywords": [
@@ -2865,8 +2865,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "人工筋肉",
        "hanjaDetail": "人(사람 인) 工(장인 공) 筋(힘줄 근) 肉(고기 육)",
        "meaning": {
-        "ko": "사람의 근육처럼 힘을 내도록 만든 것",
-        "en": "a man-made muscle that pulls like a real one"
+        "ko": "사람 근육처럼 힘을 내는 것",
+        "en": "something that pulls like a real muscle"
        }
       },
       {
@@ -2889,8 +2889,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "紫外線",
        "hanjaDetail": "紫(자줏빛 자) 外(바깥 외) 線(줄 선)",
        "meaning": {
-        "ko": "보라빛 바로 바깥쪽에 있어 눈에 보이지 않는 빛",
-        "en": "a kind of light just beyond violet that our eyes cannot see"
+        "ko": "눈에 안 보이는 보라 너머의 빛",
+        "en": "light just past violet that eyes cannot see"
        }
       },
       {
@@ -2901,8 +2901,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "職場閉鎖",
        "hanjaDetail": "職(벼슬 직) 場(마당 장) 閉(닫을 폐) 鎖(잠글 쇄)",
        "meaning": {
-        "ko": "일터를 잠시 닫고 일이나 계약을 멈추는 일",
-        "en": "closing the workplace and stopping work or contracts for a time"
+        "ko": "일터를 닫고 일을 멈추는 일",
+        "en": "closing the workplace and stopping work for a time"
        }
       }
      ]
