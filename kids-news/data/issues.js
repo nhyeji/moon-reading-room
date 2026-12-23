@@ -127,8 +127,8 @@ window.KIDS_NEWS_DATA = {
     "en": "The Kids Daily · MOON's Reading Room"
    },
    "footerNote": {
-    "ko": "기사는 2026년 12월 21일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-    "en": "Stories are rewritten for children from reports published up to December 21, 2026."
+    "ko": "기사는 2026년 12월 23일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+    "en": "Stories are rewritten for children from reports published up to December 23, 2026."
    }
   }
  },
@@ -2493,6 +2493,792 @@ window.KIDS_NEWS_DATA = {
      "prompt": {
       "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
       "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    }
+   }
+  },
+  {
+   "no": 4,
+   "date": "2026-12-23",
+   "weekday": {
+    "ko": "수요일",
+    "en": "Wednesday"
+   },
+   "dateLabel": {
+    "ko": "2026년 12월 23일 수요일",
+    "en": "Wednesday, December 23, 2026"
+   },
+   "edition": {
+    "ko": "수요일형 · 말랑 과학·자연",
+    "en": "Wednesday edition · soft science and nature"
+   },
+   "assets": "assets/issue-004/",
+   "p1": {
+    "lead": {
+     "kicker": {
+      "ko": "로봇 · 발명",
+      "en": "ROBOT · INVENTION"
+     },
+     "place": {
+      "ko": "서울대학교",
+      "en": "SEOUL NATIONAL UNIVERSITY"
+     },
+     "headline": {
+      "ko": "머리카락보다 가는 실 한 가닥이 150배를 들어요",
+      "en": "A Hair-Thin Fiber Lifts 150 Times Its Own Weight"
+     },
+     "emphasis": {
+      "ko": "150배",
+      "en": "150 Times"
+     },
+     "deck": {
+      "ko": "서울대 연구팀, 힘을 내고 움직임도 스스로 느끼는 '인공근육' 개발",
+      "en": "Seoul National University team builds an artificial muscle that lifts and senses its own movement"
+     },
+     "image": "top.webp",
+     "alt": {
+      "ko": "가는 섬유가 매달린 모형 로봇 팔이 사과를 들어 올리고, 어린이 두 명이 신기하게 바라보는 모습(상상 그림)",
+      "en": "A model robot arm with a thin fiber lifts an apple while two children watch in wonder (artist's view)"
+     },
+     "caption": {
+      "ko": "머리카락 굵기의 인공근육 섬유가 사과를 들어 올려요. 상상해 그린 그림이에요.",
+      "en": "A hair-thin artificial muscle fiber lifts an apple. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "머리카락만큼 가는 실 한 가닥이 자기 무게의 150배가 넘는 물체를 들어 올려요. 서울대학교 첨단융합학부 박성준 교수 연구팀이 한국과학기술원(KAIST), 울산과학기술원(UNIST), 미국 카네기멜론대 연구팀과 함께 '인공근육 섬유'를 만들었다고 12월 22일 밝혔어요. 연구 결과는 국제 학술지 '네이처 커뮤니케이션즈'에 실렸어요.",
+       "en": "A strand as thin as a hair lifted more than 150 times its own weight. Professor Park Seong-jun's team at Seoul National University, working with KAIST, UNIST and Carnegie Mellon University, announced on December 22 that it had built an artificial muscle fiber. The study appeared in the journal Nature Communications."
+      },
+      {
+       "ko": "비밀은 실 한 가닥 속에 나란히 들어 있는 두 부분이에요. 물이 들어가는 부드러운 통로에 물을 넣으면 긴 풍선처럼 한 곳이 부풀고, 옆의 단단한 코어가 버텨 주는 덕분에 섬유가 용수철처럼 감기며 짧아져요. 동시에 코어를 지나는 빛의 양이 달라지는 것을 재면, 섬유가 얼마나 줄거나 늘었는지 스스로 알 수 있어요. 별도 센서를 붙이지 않아도 1초에 최대 10번 움직임을 느껴요.",
+       "en": "The secret is two parts side by side inside one thread. When water fills a soft channel, it bulges like a long balloon, and a firm core beside it holds steady, so the fiber curls up like a spring and gets shorter. At the same time, the amount of light passing through the core changes, so the fiber can tell how much it has shrunk or stretched. It can sense up to 10 movements a second without any extra sensor."
+      },
+      {
+       "ko": "연구팀은 엿가락을 뽑듯 열을 가해 실을 길게 빼는 방법으로, 한 번에 100m가 넘는 섬유를 만들었어요. 수십 가닥을 묶은 다발은 실제 근육처럼 부풀며 자기 무게의 수백 배를 들어 올렸어요. 모형 팔에 이두근·삼두근처럼 설치하면 사과를 들어 올리고, 개미 모형 로봇의 더듬이와 다리도 움직였어요. 사람과 부딪혀도 다치지 않는 부드러운 로봇을 만드는 데 쓰일 전망이에요.",
+       "en": "By heating a thick rod and pulling it out like taffy, the team made more than 100 metres of fiber in one go. Bundles of dozens of strands puffed up like real muscle and lifted hundreds of times their own weight. On a model arm they worked like a biceps and triceps to lift an apple, and on an ant-sized robot they moved the antennae and legs. The fibers could help build soft robots that are safe around people."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happened?"
+      },
+      "text": {
+       "ko": "서울대 연구팀이 힘을 내고 움직임도 스스로 느끼는 머리카락 굵기의 인공근육을 만들었어요.",
+       "en": "A team at Seoul National University made a hair-thin artificial muscle that lifts and senses its own movement."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 대단한가요?",
+       "en": "Why is it special?"
+      },
+      "text": {
+       "ko": "별도 센서 없이 한 가닥으로 힘과 감각을 함께 내고, 한 번에 100m 넘게 만들 수 있기 때문이에요.",
+       "en": "One thread gives both power and feeling without an extra sensor, and more than 100 metres can be made at once."
+      }
+     },
+     "numbers": [
+      {
+       "value": "150배",
+       "label": {
+        "ko": "한 가닥이 들어 올린 무게",
+        "en": "lifted by one strand"
+       }
+      },
+      {
+       "value": "100m",
+       "label": {
+        "ko": "한 번에 만드는 섬유 길이",
+        "en": "fiber made in one pull"
+       }
+      },
+      {
+       "value": {
+        "ko": "50분의 1",
+        "en": "1/50"
+       },
+       "label": {
+        "ko": "얼마나 가늘게 뽑나",
+        "en": "how thin it can be pulled"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "en": "fiber",
+       "ko": "섬유"
+      },
+      {
+       "en": "muscle",
+       "ko": "근육"
+      },
+      {
+       "en": "sensor",
+       "ko": "센서"
+      },
+      {
+       "en": "lift",
+       "ko": "들어 올리다"
+      }
+     ],
+     "sources": {
+      "ko": "서울대학교(2026-12-22) · 동아사이언스(2026-12-22) · 아시아경제(2026-12-23)",
+      "en": "Seoul National University (Dec 22, 2026) · Donga Science (Dec 22, 2026) · Asia Economy (Dec 23, 2026)"
+     }
+    },
+    "shorts": [
+     {
+      "kicker": {
+       "ko": "야구 · MLB",
+       "en": "BASEBALL · MLB"
+      },
+      "headline": {
+       "ko": "미국 야구가 멈춘 사이, KT에 온 올스타 투수",
+       "en": "While U.S. Baseball Paused, an All-Star Pitcher Came to KT"
+      },
+      "emphasis": {
+       "ko": "올스타 투수",
+       "en": "All-Star"
+      },
+      "deck": {
+       "ko": "KT 위즈, 메이저리그 통산 57승 마이클 로렌젠과 100만 달러 계약",
+       "en": "KT Wiz signs Michael Lorenzen, a 57-win MLB pitcher, for $1 million"
+      },
+      "image": "short1.webp",
+      "alt": {
+       "ko": "검정과 빨강 유니폼을 입은 투수가 야구장 마운드에서 힘차게 공을 던지는 모습(상상 그림)",
+       "en": "A pitcher in a black and red uniform throws hard from the mound in a stadium (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "한국프로야구 KT 위즈가 메이저리그(MLB)에서 통산 57승을 거둔 오른손 투수 마이클 로렌젠(34)을 영입했어요. KT는 12월 22일 계약금 20만 달러와 연봉 80만 달러, 합쳐서 100만 달러(약 13억 4,000만 원)에 계약했다고 발표했어요.",
+        "en": "KT Wiz in Korea's pro league has signed right-handed pitcher Michael Lorenzen, 34, who has won 57 games in Major League Baseball (MLB). On December 22, KT said it agreed to a $200,000 bonus and an $800,000 salary, $1 million in all."
+       },
+       {
+        "ko": "로렌젠은 2015년부터 MLB에서 뛰며 427경기에 나서 57승 68패, 평균자책점 4.44를 기록했어요. 2023년에는 올스타로 뽑혔고, 그해 8월에는 안타를 하나도 맞지 않은 '노히트노런'을 달성했어요. 최고 시속 155km의 빠른 공과 여러 가지 변화구를 던져요.",
+        "en": "Lorenzen has played in MLB since 2015, going 57–68 with a 4.44 ERA in 427 games. He was an All-Star in 2023 and threw a no-hitter that August, allowing no hits at all. His fastball reaches 155 kph, and he also throws several breaking balls."
+       },
+       {
+        "ko": "그런 그가 한국에 온 까닭은 MLB의 '직장폐쇄'예요. 구단주 쪽과 선수 노동조합이 연봉 총액 상한제를 놓고 맞서다 12월 2일부터 새로운 계약과 선수 이동을 멈췄어요. 계약서에는 2027시즌 중이라도 MLB 구단에서 제안이 오면 이적료를 KT에 내고 미국으로 돌아갈 수 있다는 특별 조항도 들어갔어요.",
+        "en": "The reason he came to Korea is MLB's lockout. Team owners and the players' union clashed over a salary cap and stopped all new contracts and player moves on December 2. His contract has a special clause: if an MLB team offers him a deal during the 2027 season, he can return to the U.S. after a fee is paid to KT."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "KT가 MLB 올스타 출신 투수 마이클 로렌젠과 계약했어요.",
+        "en": "KT signed Michael Lorenzen, a former MLB All-Star pitcher."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 화제인가요?",
+        "en": "Why is it big news?"
+       },
+       "text": {
+        "ko": "메이저리그 직장폐쇄로 계약이 멈춘 사이 빅리그 투수를 데려왔고, 복귀 조항도 넣었어요.",
+        "en": "With MLB locked out, KT brought in a big-league pitcher and even added a return clause."
+       }
+      },
+      "keywords": [
+       {
+        "en": "all-star",
+        "ko": "올스타"
+       },
+       {
+        "en": "contract",
+        "ko": "계약"
+       },
+       {
+        "en": "lockout",
+        "ko": "직장폐쇄"
+       },
+       {
+        "en": "fastball",
+        "ko": "빠른 공"
+       }
+      ],
+      "sources": {
+       "ko": "연합뉴스(2026-12-22) · 동아일보(2026-12-22) · 한국일보(2026-12-22)",
+       "en": "Yonhap News (Dec 22, 2026) · The Dong-A Ilbo (Dec 22, 2026) · Hankook Ilbo (Dec 22, 2026)"
+      }
+     },
+     {
+      "kicker": {
+       "ko": "바다 · 과학책",
+       "en": "OCEAN · SCIENCE BOOK"
+      },
+      "headline": {
+       "ko": "고래 똥이 바다를 살린다고?",
+       "en": "Can Whale Poop Keep the Ocean Alive?"
+      },
+      "emphasis": {
+       "ko": "고래 똥",
+       "en": "Whale Poop"
+      },
+      "deck": {
+       "ko": "국립울진해양과학관, 관람객 질문 30개를 어린이 과학 책으로 발간",
+       "en": "National Uljin Marine Science Museum turns 30 visitor questions into a children's science book"
+      },
+      "image": "short2.webp",
+      "alt": {
+       "ko": "햇빛이 드는 바다에서 고래가 헤엄치고, 그 옆으로 영양분과 플랑크톤이 반짝이는 모습(상상 그림)",
+       "en": "A whale swims near the sunlit ocean surface while nutrient sparkles and plankton glow around it (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "국립울진해양과학관이 12월 22일 어린이와 청소년을 위한 과학 책 「고래 똥이 바다를 살린다고?」를 냈어요. 2024년 4월부터 올해 11월까지 관람객들이 '해양과학 무엇이든 물어보세요' 프로그램에서 남긴 질문 가운데 30개를 골라 6장으로 엮었어요.",
+        "en": "On December 22, the National Uljin Marine Science Museum published a science book for children and teens called “Can Whale Poop Keep the Ocean Alive?” The museum picked 30 questions visitors asked at its “Ask Me Anything About Ocean Science” program from April 2024 to November 2026 and made them into six chapters."
+       },
+       {
+        "ko": "책에는 바다 생물의 잠과 호흡, 심해 생물, 고래를 둘러싼 먹이사슬, 바닷물의 성질이 담겼어요. 산호가 하얗게 변하는 이유와 바다거북이 비닐봉지를 먹이로 착각하는 까닭, 바다 쓰레기를 줄이는 방법도 다뤄요.",
+        "en": "The book covers how sea animals sleep and breathe, deep-sea creatures, the food web around whales and the properties of seawater. It also explains why coral turns white, why sea turtles mistake plastic bags for food, and how to cut ocean trash."
+       },
+       {
+        "ko": "제목처럼 고래 똥은 바다에 도움이 돼요. 고래가 깊은 바다에서 크릴 같은 먹이를 먹고 수면 가까이에서 똥을 누면, 똥에 든 질소와 철 같은 영양분이 식물플랑크톤이 자라는 일을 도와줄 수 있거든요. 책은 창의융합교육팀 배진호 팀장 등 3명이 썼어요.",
+        "en": "The title is true: whale poop can help the sea. When a whale eats krill deep down and poops near the surface, nutrients like nitrogen and iron in the poop can help plant plankton grow. The book was written by three staff members, led by team head Bae Jin-ho."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "울진해양과학관이 관람객 질문 30개로 어린이 해양과학 책을 냈어요.",
+        "en": "The Uljin Marine Science Museum published a children's ocean science book from 30 visitor questions."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "제목이 왜 이래요?",
+        "en": "Why that title?"
+       },
+       "text": {
+        "ko": "고래 똥에 든 질소와 철이 식물플랑크톤을 자라게 해 바다를 돕기 때문이에요.",
+        "en": "Because nitrogen and iron in whale poop help plant plankton grow, which helps the sea."
+       }
+      },
+      "keywords": [
+       {
+        "en": "whale",
+        "ko": "고래"
+       },
+       {
+        "en": "plankton",
+        "ko": "플랑크톤"
+       },
+       {
+        "en": "trash",
+        "ko": "쓰레기"
+       },
+       {
+        "en": "question",
+        "ko": "질문"
+       }
+      ],
+      "sources": {
+       "ko": "연합뉴스(2026-12-22) · 국립울진해양과학관",
+       "en": "Yonhap News (Dec 22, 2026) · National Uljin Marine Science Museum"
+      }
+     }
+    ],
+    "idiom": {
+     "title": {
+      "ko": "오늘의 사자성어",
+      "en": "Idiom of the Day"
+     },
+     "word": "不恥下問",
+     "reading": {
+      "ko": "불치하문 · 不(아니 불) 恥(부끄러울 치) 下(아래 하) 問(물을 문)",
+      "en": "bul-chi-ha-mun · 不(not) 恥(ashamed) 下(below) 問(ask)"
+     },
+     "meaning": {
+      "ko": "아랫사람이나 어린이에게 묻는 것을 부끄러워하지 않음, 곧 모르는 것은 누구에게나 배운다는 뜻",
+      "en": "Not being ashamed to ask people below you — learning from anyone"
+     },
+     "example": {
+      "ko": "관람객들의 不恥下問이 모여 한 권의 과학 책이 됐다.",
+      "en": "Many curious questions became one science book."
+     }
+    },
+    "oneline": {
+     "title": {
+      "ko": "한 줄로 보는 세상",
+      "en": "World in One Line"
+     },
+     "items": [
+      {
+       "icon": "🌦️",
+       "label": {
+        "ko": "날씨",
+        "en": "Weather"
+       },
+       "text": {
+        "ko": "오늘 이슬비·흐림 8℃/1℃(미세 보통·초미세 나쁨)\n내일 흐림 5℃/-1℃(미세 보통·초미세 나쁨)",
+        "en": "Today drizzle 8°C/1°C (PM10 fair · PM2.5 poor)\nTomorrow cloudy 5°C/-1°C (PM10 fair · PM2.5 poor)"
+       }
+      },
+      {
+       "icon": "🐑",
+       "label": {
+        "ko": "문화",
+        "en": "Culture"
+       },
+       "text": {
+        "ko": "국립중앙과학관 「양심 특별전」 12월 22일~2027년 2월 14일 · 양의 해와 복제 양 '돌리' 30주년 기념",
+        "en": "National Science Museum “Yangsim Special Show” Dec 22–Feb 14, 2027 · for the Year of the Sheep and 30 years since Dolly"
+       }
+      },
+      {
+       "icon": "🛰️",
+       "label": {
+        "ko": "과학",
+        "en": "Science"
+       },
+       "text": {
+        "ko": "보이저 1호, 24일 만에 지구와 다시 교신 · 12월 8일 공학 데이터 재개 · 약 259억 km",
+        "en": "Voyager 1 talks to Earth again after 24 days · engineering data back Dec 8 · about 25.9 billion km away"
+       }
+      }
+     ]
+    },
+    "words": {
+     "title": {
+      "ko": "뉴스 속 오늘의 단어",
+      "en": "Words in the News"
+     },
+     "sub": {
+      "ko": "오늘 기사에서 골랐어요",
+      "en": "Picked from today's stories"
+     },
+     "items": [
+      {
+       "word": {
+        "ko": "인공근육",
+        "en": "artificial muscle"
+       },
+       "hanja": "人工筋肉",
+       "hanjaDetail": "人(사람 인) 工(장인 공) 筋(힘줄 근) 肉(고기 육)",
+       "meaning": {
+        "ko": "사람의 근육처럼 힘을 내도록 만든 것",
+        "en": "a man-made muscle that pulls like a real one"
+       }
+      },
+      {
+       "word": {
+        "ko": "섬유",
+        "en": "fiber"
+       },
+       "hanja": "纖維",
+       "hanjaDetail": "纖(가늘 섬) 維(맬 유)",
+       "meaning": {
+        "ko": "실처럼 가늘고 길게 이어진 것",
+        "en": "a thin, long thread-like material"
+       }
+      },
+      {
+       "word": {
+        "ko": "자외선",
+        "en": "ultraviolet"
+       },
+       "hanja": "紫外線",
+       "hanjaDetail": "紫(자줏빛 자) 外(바깥 외) 線(줄 선)",
+       "meaning": {
+        "ko": "보라빛 바로 바깥쪽에 있어 눈에 보이지 않는 빛",
+        "en": "a kind of light just beyond violet that our eyes cannot see"
+       }
+      },
+      {
+       "word": {
+        "ko": "직장폐쇄",
+        "en": "lockout"
+       },
+       "hanja": "職場閉鎖",
+       "hanjaDetail": "職(벼슬 직) 場(마당 장) 閉(닫을 폐) 鎖(잠글 쇄)",
+       "meaning": {
+        "ko": "일터를 잠시 닫고 일이나 계약을 멈추는 일",
+        "en": "closing the workplace and stopping work or contracts for a time"
+       }
+      }
+     ]
+    }
+   },
+   "p2": {
+    "curiosity": {
+     "kicker": {
+      "ko": "동물 · 겨울 과학",
+      "en": "ANIMAL SCIENCE · WINTER"
+     },
+     "place": {
+      "ko": "미국 조지아",
+      "en": "GEORGIA, USA"
+     },
+     "headline": {
+      "ko": "산타 순록 대신? 사슴 꼬리가 밤에 빛나요",
+      "en": "Instead of Rudolph? A Deer's Tail Glows at Night"
+     },
+     "emphasis": {
+      "ko": "꼬리",
+      "en": "Tail"
+     },
+     "deck": {
+      "ko": "흰꼬리사슴 꼬리, 자외선을 받으면 파란 빛을 내요",
+      "en": "The white-tailed deer's tail glows blue under ultraviolet light"
+     },
+     "image": "curiosity.webp",
+     "alt": {
+      "ko": "눈 내리는 겨울 밤 숲에서 흰 꼬리를 세우고 서 있는 사슴(상상 그림)",
+      "en": "A deer stands with its white tail raised in a snowy winter forest at night (artist's view)"
+     },
+     "caption": {
+      "ko": "흰꼬리사슴은 천적을 만나면 흰 꼬리를 깃발처럼 세워요. 그림은 상상해 그린 거예요.",
+      "en": "A white-tailed deer raises its white tail like a flag when it meets a predator. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "산타클로스가 밤에 썰매를 끌 사슴으로 순록 루돌프 대신 '밤비'를 고를지도 몰라요. 미국 조지아대 연구팀이 흰꼬리사슴 몸에 자외선을 비추자, 꼬리 밑의 흰 털이 파란빛으로 가장 밝게 빛났어요. 연구 결과는 12월 10일 '사이언티픽 리포트'에 실렸고, 12월 23일 국내에도 소개됐어요.",
+       "en": "Santa may pick Bambi instead of Rudolph to pull his sleigh at night. When a University of Georgia team shone ultraviolet light on white-tailed deer, the white fur under their tails glowed brightest blue. The study was published in Scientific Reports on December 10 and reported in Korea on December 23."
+      },
+      {
+       "ko": "이 빛은 사슴이 스스로 만드는 게 아니에요. 반딧불이처럼 효소의 화학반응으로 빛을 내는 '생물발광'과 달리, 밖에서 받은 자외선을 흡수했다가 다시 내보내는 '광발광'이에요. 연구팀은 조지아주에서 얻은 흰꼬리사슴 48마리의 털에 365나노미터(nm) 자외선을 비춰 빛의 세기를 쟀어요.",
+       "en": "The deer does not make the light itself. Unlike a firefly's bioluminescence, which makes light from a chemical reaction, this is photoluminescence: it takes in ultraviolet light from outside and sends it back out. The team shone 365-nanometre UV light on fur from 48 white-tailed deer in Georgia and measured how bright it glowed."
+      },
+      {
+       "ko": "흰꼬리사슴은 위험을 만나면 흰 꼬리를 깃발처럼 세워 무리에게 위험과 도망갈 방향을 알려요. 꼬리에서 나오는 파란 빛은 사슴의 눈이 잘 보는 빛이라 밤에도 신호가 통해요. 성체의 꼬리가 새끼보다 밝고, 번식기가 있는 가을에 가장 밝아요. 다만 실험실 표본으로 확인한 결과라, 자연에서도 그런지는 더 연구가 필요해요.",
+       "en": "When in danger, a white-tailed deer raises its white tail like a flag to warn the herd and show the way to run. The blue light from the tail is a color deer eyes see well, so the signal works at night too. Adult tails glow more than fawns', and the glow peaks in autumn, the mating season. The test used lab samples, so more study is needed in the wild."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일이 일어나나요?",
+       "en": "What is happening?"
+      },
+      "text": {
+       "ko": "흰꼬리사슴의 흰 꼬리가 자외선을 받으면 파란빛으로 빛나요.",
+       "en": "The white tail of a white-tailed deer glows blue when ultraviolet light hits it."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 빛나나요?",
+       "en": "Why does it glow?"
+      },
+      "text": {
+       "ko": "받은 자외선을 다시 내보내는 '광발광' 때문이고, 밤에도 위험 신호를 보내는 데 도움이 돼요.",
+       "en": "Because it sends back UV light as photoluminescence, which helps it signal danger even at night."
+      }
+     },
+     "summary": {
+      "ko": "흰꼬리사슴의 흰 꼬리는 자외선을 받아 파랗게 빛나, 밤에도 무리에게 위험을 알리는 깃발 역할을 해요.",
+      "en": "A white-tailed deer's white tail glows blue under UV light and works as a night-time warning flag for the herd."
+     },
+     "keywords": [
+      {
+       "en": "glow",
+       "ko": "빛나다"
+      },
+      {
+       "en": "ultraviolet",
+       "ko": "자외선"
+      },
+      {
+       "en": "tail",
+       "ko": "꼬리"
+      },
+      {
+       "en": "warning",
+       "ko": "경고"
+      }
+     ],
+     "sources": {
+      "ko": "조선비즈(2026-12-23) · Scientific Reports(2026-12-10) · 미국 조지아대학교",
+      "en": "Chosun Biz (Dec 23, 2026) · Scientific Reports (Dec 10, 2026) · University of Georgia"
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    },
+    "tracing": {
+     "title": {
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
+      "en": "✏️ Word of the Day"
+     },
+     "word": {
+      "ko": "근육",
+      "en": "근육"
+     },
+     "hanja": "筋肉",
+     "english": "muscle",
+     "meaning": {
+      "ko": "몸에서 힘을 내고 움직이게 하는 살",
+      "en": "the body tissue that pulls to make us move"
+     }
+    },
+    "puzzles": [
+     {
+      "type": "sudoku4",
+      "title": {
+       "ko": "4×4 미니 스도쿠",
+       "en": "4×4 Mini Sudoku"
+      },
+      "rules": {
+       "ko": "1부터 4까지를 한 번씩만 넣어요. 가로줄, 세로줄, 굵은 2×2 칸 안에서 숫자가 겹치면 안 돼요.",
+       "en": "Put 1 to 4 once in every row, every column and every thick 2×2 box."
+      },
+      "givens": [
+       [
+        0,
+        3,
+        4,
+        0
+       ],
+       [
+        4,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        3,
+        0,
+        2,
+        0
+       ]
+      ],
+      "solution": [
+       [
+        1,
+        3,
+        4,
+        2
+       ],
+       [
+        4,
+        2,
+        1,
+        3
+       ],
+       [
+        2,
+        4,
+        3,
+        1
+       ],
+       [
+        3,
+        1,
+        2,
+        4
+       ]
+      ]
+     },
+     {
+      "type": "thinking_quiz",
+      "title": {
+       "ko": "🧠 사고력 수학 · 영재원 과학",
+       "en": "🧠 Thinking Math · Gifted Science"
+      },
+      "intro": {
+       "ko": "답을 고른 뒤 풀이를 열어 확인해 보세요.",
+       "en": "Pick an answer, then open the explanation."
+      },
+      "items": [
+       {
+        "tag": {
+         "ko": "사고력 수학",
+         "en": "Thinking math"
+        },
+        "q": {
+         "ko": "무게가 2g인 인공근육 섬유 한 가닥은 자기 무게의 150배, 곧 300g까지 들어 올려요. 450g짜리 추를 들어 올리려면 이 섬유가 최소 몇 가닥 필요할까요?",
+         "en": "One 2 g artificial muscle strand lifts 150 times its own weight, which is 300 g. How many strands are needed at least to lift a 450 g weight?"
+        },
+        "choices": [
+         {
+          "ko": "1가닥",
+          "en": "1 strand"
+         },
+         {
+          "ko": "2가닥",
+          "en": "2 strands"
+         },
+         {
+          "ko": "3가닥",
+          "en": "3 strands"
+         },
+         {
+          "ko": "4가닥",
+          "en": "4 strands"
+         }
+        ],
+        "answer": 1,
+        "explain": {
+         "ko": "한 가닥은 2g×150=300g까지라서 450g에는 모자라요. 두 가닥이면 600g까지 들어 올릴 수 있으니 2가닥이 필요해요.",
+         "en": "One strand lifts 2 g × 150 = 300 g, which is not enough for 450 g. Two strands lift up to 600 g, so 2 strands are needed."
+        }
+       },
+       {
+        "tag": {
+         "ko": "영재원 과학",
+         "en": "Gifted science"
+        },
+        "q": {
+         "ko": "흰꼬리사슴 꼬리는 자외선을 받으면 빛나요. 반딧불이가 스스로 빛을 내는 것과 어떤 점이 다를까요?",
+         "en": "A white-tailed deer's tail glows under UV light. How is this different from a firefly making its own light?"
+        },
+        "choices": [
+         {
+          "ko": "둘 다 효소의 화학반응으로 스스로 빛을 만들어요",
+          "en": "Both make light by themselves from a chemical reaction"
+         },
+         {
+          "ko": "사슴 꼬리는 받은 빛을 다시 내보내고, 반딧불이는 화학반응으로 스스로 빛을 만들어요",
+          "en": "The deer's tail sends back light it receives; the firefly makes light from a chemical reaction"
+         },
+         {
+          "ko": "사슴 꼬리는 열을 내서 빛나고, 반딧불이는 빛을 반사해요",
+          "en": "The deer's tail glows from heat; the firefly reflects light"
+         },
+         {
+          "ko": "둘 다 자외선이 없으면 빛을 낼 수 없어요",
+          "en": "Neither can glow without ultraviolet light"
+         }
+        ],
+        "answer": 1,
+        "explain": {
+         "ko": "사슴 꼬리는 밖에서 받은 자외선을 흡수했다가 다시 내보내는 광발광이고, 반딧불이는 외부 빛 없이 효소의 화학반응으로 빛을 만드는 생물발광이에요.",
+         "en": "The tail uses photoluminescence: it takes in UV light and sends it back out. A firefly uses bioluminescence: a chemical reaction inside its body makes light with no outside light."
+        }
+       }
+      ]
+     }
+    ],
+    "ox": {
+     "title": {
+      "ko": "⭕❌ OX 퀴즈",
+      "en": "⭕❌ OX Quiz"
+     },
+     "intro": {
+      "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+      "en": "If you read today's stories, you can answer them all. Tap O or X."
+     },
+     "items": [
+      {
+       "q": {
+        "ko": "머리카락 굵기의 인공근육 섬유 한 가닥은 자기 무게의 150배가 넘는 무게를 들어 올렸어요.",
+        "en": "One hair-thin artificial muscle strand lifted more than 150 times its own weight."
+       },
+       "a": true,
+       "why": {
+        "ko": "서울대 연구팀이 만든 섬유 한 가닥이 자기 무게의 150배가 넘는 추를 들어 올렸어요.",
+        "en": "A strand made by the Seoul National University team lifted more than 150 times its own weight."
+       }
+      },
+      {
+       "q": {
+        "ko": "이 인공근육은 힘만 낼 뿐, 스스로 움직임을 느끼지는 못해요.",
+        "en": "This artificial muscle only pulls; it cannot sense its own movement."
+       },
+       "a": false,
+       "why": {
+        "ko": "코어를 지나는 빛의 양이 달라지는 것을 재서 스스로 얼마나 줄거나 늘었는지 느껴요.",
+        "en": "It measures changes in light passing through its core to sense how much it has shrunk or stretched."
+       }
+      },
+      {
+       "q": {
+        "ko": "KT 위즈는 로렌젠과 계약하면서, 시즌 중 MLB 구단의 제안이 오면 KT에 이적료를 내고 미국으로 갈 수 있는 조항을 넣었어요.",
+        "en": "KT's contract lets Lorenzen return to MLB during the season if a team pays KT a fee."
+       },
+       "a": true,
+       "why": {
+        "ko": "2027시즌 중 빅리그 구단이 영입을 제안하면 이적료 지급 조건으로 옮길 수 있어요.",
+        "en": "If an MLB team offers him a deal in 2027, he can leave after the fee is paid."
+       }
+      },
+      {
+       "q": {
+        "ko": "국립울진해양과학관의 책 「고래 똥이 바다를 살린다고?」는 관람객 질문 30개를 담고 있어요.",
+        "en": "The Uljin museum book “Can Whale Poop Keep the Ocean Alive?” is built from 30 visitor questions."
+       },
+       "a": true,
+       "why": {
+        "ko": "2024년 4월부터 모인 질문 가운데 30개를 골라 6장으로 엮었어요.",
+        "en": "It weaves 30 questions gathered from April 2024 into six chapters."
+       }
+      },
+      {
+       "q": {
+        "ko": "흰꼬리사슴은 반딧불이처럼 스스로 빛을 만드는 생물발광으로 꼬리를 빛내요.",
+        "en": "A white-tailed deer's tail glows by bioluminescence, like a firefly making its own light."
+       },
+       "a": false,
+       "why": {
+        "ko": "받은 자외선을 다시 내보내는 광발광이에요. 스스로 빛을 만드는 게 아니에요.",
+        "en": "It is photoluminescence: it sends back UV light it receives rather than making light."
+       }
+      }
+     ]
+    },
+    "thinking": {
+     "title": {
+      "ko": "💭 생각 주머니",
+      "en": "💭 Think & Talk"
+     },
+     "questions": [
+      {
+       "ko": "인공근육으로 사람을 돕는 로봇을 만든다면, 어떤 일을 하게 하고 싶나요?",
+       "en": "If you could build a robot with artificial muscles, what would you have it do?"
+      },
+      {
+       "ko": "산타의 썰매를 끌 사슴을 고른다면, 밤에 빛나는 꼬리의 흰꼬리사슴과 코가 따뜻한 순록 루돌프 중 누구를 고르겠어요?",
+       "en": "To pull Santa's sleigh, would you pick the white-tailed deer with a glowing tail or Rudolph with the warm nose?"
+      },
+      {
+       "ko": "오늘 읽은 기사 중 하나를 과학관에 가서 직접 해 보고 싶은 것은 무엇인가요?",
+       "en": "Which thing from today's stories would you most like to try yourself at a science museum?"
+      }
+     ],
+     "body": {
+      "title": {
+       "ko": "🎭 몸으로 표현해요",
+       "en": "🎭 Act it out"
+      },
+      "text": {
+       "ko": "안전한 자리에서 팔을 천천히 굽혔다 펴며 이두근이 짧아지고 길어지는 모습을 흉내 내 보세요. 그다음 사슴처럼 한 손을 꼬리 삼아 위로 세워 위험을 알려 보세요!",
+       "en": "In a safe spot, bend and stretch your arm slowly to feel your biceps get shorter and longer. Then raise one hand like a deer's tail to give a warning!"
+      }
+     },
+     "speak": {
+      "title": {
+       "ko": "🎤 30초 뉴스 전하기",
+       "en": "🎤 30-second news"
+      },
+      "text": {
+       "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+       "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+      }
+     },
+     "message": {
+      "ko": "오늘의 한 마디: 작은 호기심 하나가 큰 발견을 부릅니다.",
+      "en": "Word for today: one small question can lead to a big discovery."
      }
     }
    }
