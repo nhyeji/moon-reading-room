@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-24 18:18",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-24 18:08~18:17 조회)",
+ "updatedAt": "2026-12-25 06:42",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2026-12-25 06:36~06:41 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,10 +10,18 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2026-12-24 18:08",
-   "notice": "대출가능회원 · 대출 2권(반납 2027-01-06) · 상호대차 입수 1건(수령 기한 2026-12-26) · 발송 2건",
-   "noticeLevel": "warn",
+   "verifiedAt": "2026-12-25 06:36",
+   "notice": "대출가능회원 · 대출 3권(반납 2027-01-06·2027-01-07) · 발송 2건",
+   "noticeLevel": "ok",
    "loans": [
+    {
+     "title": "(읽으면서 바로 써먹는) 어린이 감정 표현",
+     "library": "구의제3동도서관",
+     "loanedAt": "2026-12-24",
+     "dueAt": "2027-01-07",
+     "status": "상호대차 대출중",
+     "pickup": "구의역 스마트도서관"
+    },
     {
      "title": "슈퍼 토끼의 결심",
      "library": "광진정보도서관",
@@ -61,7 +69,7 @@
      "title": "(읽으면서 바로 써먹는) 어린이 감정 표현",
      "provider": "구의제3동도서관",
      "pickup": "구의역 스마트도서관",
-     "state": "입수(~2026.12.26) · 대출대기"
+     "state": "입수(~2027.01.06) · 대출중"
     }
    ],
    "stats": {
@@ -78,7 +86,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2026-12-24 18:10",
+   "verifiedAt": "2026-12-25 06:40",
    "notice": "대출가능회원 · 대출 5권(반납 2027-01-01)",
    "noticeLevel": "ok",
    "loans": [
