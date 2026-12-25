@@ -126,8 +126,8 @@
         "en": "The Kids Daily · MOON's Reading Room"
       },
       "footerNote": {
-        "ko": "기사는 2026년 12월 23일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-        "en": "Stories are rewritten for children from reports published up to December 23, 2026."
+        "ko": "기사는 2026년 12월 25일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+        "en": "Stories are rewritten for children from reports published up to December 25, 2026."
       }
     }
   },
@@ -3278,6 +3278,779 @@
           "message": {
             "ko": "오늘의 한 마디: 작은 호기심 하나가 큰 발견을 부릅니다.",
             "en": "Word for today: one small question can lead to a big discovery."
+          }
+        }
+      }
+    },
+    {
+      "no": 5,
+      "date": "2026-12-25",
+      "weekday": {
+        "ko": "금요일",
+        "en": "Friday"
+      },
+      "dateLabel": {
+        "ko": "2026년 12월 25일 금요일",
+        "en": "Friday, December 25, 2026"
+      },
+      "edition": {
+        "ko": "금요일형 · 동물·발명·몸",
+        "en": "Friday edition · animals, invention, body"
+      },
+      "assets": "assets/issue-005/",
+      "p1": {
+        "lead": {
+          "kicker": {
+            "ko": "동물 · 펭귄",
+            "en": "ANIMALS · PENGUINS"
+          },
+          "place": {
+            "ko": "영국 하트퍼드셔 동물원",
+            "en": "HERTFORDSHIRE ZOO, UK"
+          },
+          "headline": {
+            "ko": "크리스마스 캐럴처럼 찾아온 아기 펭귄 '머라이어'와 '캐리'",
+            "en": "Two Baby Penguins Named After Mariah Carey Hatch Before Christmas"
+          },
+          "emphasis": {
+            "ko": "머라이어",
+            "en": "Mariah Carey"
+          },
+          "deck": {
+            "ko": "멸종위기 아프리카펭귄 새끼 두 마리 부화 · 사육사가 크리스마스 캐럴 가수 이름을 붙였어요",
+            "en": "Two endangered African penguin chicks hatched — and keepers named them after the Christmas carol star"
+          },
+          "image": "top.webp",
+          "alt": {
+            "ko": "눈 덮인 동물원 보금자리에서 부모 펭귄 사이에 앉은 두 아기 아프리카펭귄과 크리스마스 트리, 지켜보는 사육사(작가의 상상 그림)",
+            "en": "Two African penguin chicks sit between their parents beside a Christmas tree while a zookeeper watches (artist's view)"
+          },
+          "caption": {
+            "ko": "머라이어와 캐리는 11월 30일과 12월 3일에 알에서 깨어났어요. 그림은 그 순간을 상상해 그린 거예요.",
+            "en": "Mariah and Carey hatched on November 30 and December 3. This is an artist's view."
+          },
+          "body": [
+            {
+              "ko": "영국 하트퍼드셔 동물원에서 크리스마스를 앞두고 멸종위기 아프리카펭귄 새끼 두 마리가 알에서 깨어났어요. 11월 30일과 12월 3일에 각각 부화한 두 새끼는 부모 펭귄 아키키와 템바의 보살핌을 받으며 쑥쑥 크고 있어요.",
+              "en": "At Hertfordshire Zoo in England, two endangered African penguin chicks hatched from their eggs just before Christmas. The chicks, born on November 30 and December 3, are growing fast with the care of their parents, Akiki and Tempa."
+            },
+            {
+              "ko": "동물원은 12월 23일 두 새끼에게 '머라이어(Mariah)'와 '캐리(Carey)'라는 이름을 붙였어요. 크리스마스마다 빠지지 않고 들리는 캐럴 'All I Want for Christmas Is You'를 부른 가수 머라이어 캐리의 이름을 나눠 준 거예요.",
+              "en": "On December 23 the zoo named the chicks “Mariah” and “Carey,” after the singer Mariah Carey, whose Christmas song “All I Want for Christmas Is You” is heard every year."
+            },
+            {
+              "ko": "지금 몸무게는 각각 736g과 561g이에요. 아프리카펭귄 새끼는 자라는 동안 하루 최대 50g씩 늘어서, 새해 첫날이면 부화 때보다 최대 25배까지 무거워지고 2월에는 부모만큼 커질 거라고 동물원은 예상했어요.",
+              "en": "They weigh 736 g and 561 g now. African penguin chicks can gain up to 50 g a day, so the zoo expects them to be up to 25 times heavier by New Year's Day and as big as their parents by February."
+            },
+            {
+              "ko": "아프리카펭귄은 세계에서 가장 위험한 펭귄이에요. IUCN은 2024년 10월 멸종위기 등급을 야생 멸종 직전 단계인 '위급(CR)'으로 높였고, 2023년 기준 야생에는 약 1만 9800마리만 남아 있어요. 두 새끼는 이 동물원에서 올해 다섯 번째와 여섯 번째로 태어난 아기 펭귄이에요.",
+              "en": "African penguins are among the world's most threatened penguins. In October 2024 the IUCN raised their status to Critically Endangered, just one step from extinction in the wild, and only about 19,800 remain in the wild. The two chicks are the fifth and sixth to hatch at the zoo this year."
+            }
+          ],
+          "q1": {
+            "label": {
+              "ko": "무슨 일인가요?",
+              "en": "What happened?"
+            },
+            "text": {
+              "ko": "영국 하트퍼드셔 동물원에서 멸종위기 아프리카펭귄 새끼 두 마리가 태어났어요.",
+              "en": "Two endangered African penguin chicks hatched at Hertfordshire Zoo in England."
+            }
+          },
+          "q2": {
+            "label": {
+              "ko": "왜 이름이 이래요?",
+              "en": "Why those names?"
+            },
+            "text": {
+              "ko": "크리스마스 캐럴로 유명한 가수 머라이어 캐리의 이름에서 따왔어요.",
+              "en": "Keepers named them after Mariah Carey, the singer of a famous Christmas carol."
+            }
+          },
+          "numbers": [
+            {
+              "value": "736g",
+              "label": {
+                "ko": "머라이어 몸무게",
+                "en": "Mariah's weight"
+              }
+            },
+            {
+              "value": "561g",
+              "label": {
+                "ko": "캐리 몸무게",
+                "en": "Carey's weight"
+              }
+            },
+            {
+              "value": {
+                "ko": "25배",
+                "en": "25×"
+              },
+              "label": {
+                "ko": "1월 1일 예상 몸무게",
+                "en": "expected weight by Jan 1"
+              }
+            }
+          ],
+          "keywords": [
+            {
+              "en": "penguin",
+              "ko": "펭귄"
+            },
+            {
+              "en": "hatch",
+              "ko": "알에서 깨어나다"
+            },
+            {
+              "en": "endangered",
+              "ko": "멸종위기의"
+            },
+            {
+              "en": "chick",
+              "ko": "새끼 새"
+            }
+          ],
+          "sources": {
+            "ko": "뉴스트리(2026-12-24) · Hertfordshire Zoo(2026-12-23) · IUCN 적색목록",
+            "en": "Newstree (Dec 24, 2026) · Hertfordshire Zoo (Dec 23, 2026) · IUCN Red List"
+          }
+        },
+        "shorts": [
+          {
+            "kicker": {
+              "ko": "로봇 · 발명",
+              "en": "ROBOT · INVENTION"
+            },
+            "headline": {
+              "ko": "그림 속 푸른 아기호랑이, 로봇으로 살아났어요",
+              "en": "A Blue Tiger Cub from a Painting Comes Alive as a Robot"
+            },
+            "emphasis": {
+              "ko": "아기호랑이",
+              "en": "Robot"
+            },
+            "deck": {
+              "ko": "갤럭시코퍼레이션 '로봇동물원', 첫 로봇 동물 '토리' 공개",
+              "en": "Galaxy Corporation's Robot Zoo unveils its first robot animal, Tori the tiger cub"
+            },
+            "image": "short1.webp",
+            "alt": {
+              "ko": "무대 위에서 휴머노이드 로봇들과 함께 손을 흔드는 파란 아기호랑이 로봇과 이를 바라보는 아이들(상상 그림)",
+              "en": "A blue tiger cub robot waves on stage with humanoid robots while children watch with joy (artist's view)"
+            },
+            "body": [
+              {
+                "ko": "멸종위기 동물을 푸른색으로 그려 온 고상우 작가의 그림 속 아기호랑이가 진짜 로봇이 됐어요. 갤럭시코퍼레이션은 12월 23일 서울 고덕동 갤럭시 로봇파크에서 쇼케이스를 열고 아기호랑이 로봇 '토리'를 처음 선보였어요.",
+                "en": "A blue tiger cub from a painting by artist Koh Sang-woo, who draws endangered animals in blue, has become a real robot. On December 23 Galaxy Corporation held a show at Galaxy Robot Park in Seoul and unveiled Tori, its first tiger cub robot."
+              },
+              {
+                "ko": "토리는 살아 있는 야생동물을 가두지 않고도 동물의 아름다움과 생명의 소중함을 느끼게 하자는 '로봇동물원'의 첫 번째 동물이에요. 호랑이가 한국을 상징하는 동물이라 첫 주자로 뽑혔고, 이날 무대에서는 토리와 소년 '우주'가 꿈속 푸른 숲을 여행하는 15분짜리 로봇 뮤지컬이 펼쳐졌어요.",
+                "en": "Tori is the first animal of the Robot Zoo, which aims to show the beauty of animals and the value of life without keeping wild animals in cages. The tiger was chosen first because it is a symbol of Korea. At the show, a 15-minute robot musical told the story of a boy named Uju travelling through a blue dream forest with Tori."
+              },
+              {
+                "ko": "회사는 고 작가의 작품 5점으로 로봇 동물 5종을 차례로 만들 계획이에요. 두 번째인 아기원숭이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 공개하고, 2월 중순부터는 40~50분짜리 정규 공연을 선보일 예정이에요.",
+                "en": "The company plans to build five robot animals based on five of Koh's paintings. The second, a baby monkey, will appear at CES 2027 in Las Vegas in January, and a longer 40–50 minute show will open in mid-February."
+              }
+            ],
+            "q1": {
+              "label": {
+                "ko": "무슨 일인가요?",
+                "en": "What happened?"
+              },
+              "text": {
+                "ko": "갤럭시코퍼레이션이 그림 속 아기호랑이를 로봇 '토리'로 만들었어요.",
+                "en": "Galaxy Corporation turned a painted tiger cub into a robot named Tori."
+              }
+            },
+            "q2": {
+              "label": {
+                "ko": "왜 만들었나요?",
+                "en": "Why build it?"
+              },
+              "text": {
+                "ko": "살아 있는 동물을 가두지 않고도 동물의 아름다움을 느끼게 하려고요.",
+                "en": "To share the beauty of animals without keeping live wild animals in cages."
+              }
+            },
+            "keywords": [
+              {
+                "en": "robot",
+                "ko": "로봇"
+              },
+              {
+                "en": "tiger",
+                "ko": "호랑이"
+              },
+              {
+                "en": "stage",
+                "ko": "무대"
+              },
+              {
+                "en": "cub",
+                "ko": "새끼"
+              }
+            ],
+            "sources": {
+              "ko": "플래텀(2026-12-24) · 갤럭시코퍼레이션(2026-12-23)",
+              "en": "Platum (Dec 24, 2026) · Galaxy Corporation (Dec 23, 2026)"
+            }
+          },
+          {
+            "kicker": {
+              "ko": "영화 · 캐릭터",
+              "en": "FILM · CHARACTERS"
+            },
+            "headline": {
+              "ko": "뽀로로, 산타 썰매 타고 하늘도시로 출발",
+              "en": "Pororo Rides Santa's Sleigh to the Sky City"
+            },
+            "emphasis": {
+              "ko": "하늘도시",
+              "en": "Sky City"
+            },
+            "deck": {
+              "ko": "「뽀로로 극장판 하늘도시 대모험」 크리스마스 프리미어 · 2027년 1월 1일 개봉",
+              "en": "“Pororo the Movie: Adventure in the Sky City” gets a Christmas premiere and opens January 1, 2027"
+            },
+            "image": "short2.webp",
+            "alt": {
+              "ko": "산타 썰매를 타고 별이 가득한 하늘을 날아 빛나는 하늘도시로 향하는 뽀로로와 친구들(상상 그림)",
+              "en": "Pororo and his friends ride a sleigh through a starry sky toward a glowing floating city (artist's view)"
+            },
+            "body": [
+              {
+                "ko": "겨울 방학 극장가에 뽀로로가 돌아와요. 「뽀로로 극장판 하늘도시 대모험」이 12월 25일부터 27일까지 사흘간 CGV, 롯데시네마, 메가박스에서 크리스마스 프리미어 상영회를 열어요. 관람객에게는 뽀로로 칭찬 스티커(A5)를 선착순으로 줘요.",
+                "en": "Pororo is back in cinemas for the winter holidays. “Pororo the Movie: Adventure in the Sky City” holds Christmas premiere screenings from December 25 to 27 at CGV, Lotte Cinema and Megabox, with a free Pororo sticker for early visitors."
+              },
+              {
+                "ko": "이야기는 완벽한 인공지능(AI) 미래도시 '엘리시온'에서 시작돼요. 콘서트를 마치고 집으로 가던 뽀로로와 친구들은 사고로 하늘도시에 불시착하고, 에디의 발명품을 눈여겨본 시장 칼디아가 새 장치를 만들어 달라고 부탁해요.",
+                "en": "The story begins in Elysion, a perfect AI future city. Pororo and his friends crash-land there on their way home from a concert, and the mayor, Caldía, asks them to build a new device after seeing Eddy's inventions."
+              },
+              {
+                "ko": "정체를 알 수 없는 천재 발명가 '폭시'가 나타나 도시를 위협하고, 친구들은 뽀로로를 기억하지 못하게 돼요. 영화는 2027년 1월 1일 전국 극장에서 개봉해요. 상영 시간은 78분이고 전체관람가예요.",
+                "en": "Then a mysterious genius inventor named Foxy threatens the city, and Pororo's friends start to forget him. The film opens nationwide on January 1, 2027. It runs 78 minutes and is open to every age."
+              }
+            ],
+            "q1": {
+              "label": {
+                "ko": "무슨 일인가요?",
+                "en": "What happened?"
+              },
+              "text": {
+                "ko": "「뽀로로 극장판 하늘도시 대모험」이 크리스마스에 먼저 상영되고 새해에 개봉해요.",
+                "en": "The new Pororo film gets Christmas previews and opens on New Year's Day."
+              }
+            },
+            "q2": {
+              "label": {
+                "ko": "어떤 영화인가요?",
+                "en": "What kind of film is it?"
+              },
+              "text": {
+                "ko": "AI 하늘도시의 비밀을 밝히는 78분짜리 SF 어드벤처예요.",
+                "en": "A 78-minute science-fiction adventure about uncovering the secret of an AI sky city."
+              }
+            },
+            "keywords": [
+              {
+                "en": "movie",
+                "ko": "영화"
+              },
+              {
+                "en": "premiere",
+                "ko": "첫 상영"
+              },
+              {
+                "en": "invention",
+                "ko": "발명"
+              },
+              {
+                "en": "sky",
+                "ko": "하늘"
+              }
+            ],
+            "sources": {
+              "ko": "SBS연예뉴스(2026-12-24) · NEW·오콘(2026-12-23)",
+              "en": "SBS Entertainment News (Dec 24, 2026) · NEW·OCON (Dec 23, 2026)"
+            }
+          }
+        ],
+        "idiom": {
+          "title": {
+            "ko": "오늘의 사자성어",
+            "en": "Idiom of the Day"
+          },
+          "word": "苦盡甘來",
+          "reading": {
+            "ko": "고진감래 · 苦(쓸 고) 盡(다할 진) 甘(달 감) 來(올 래)",
+            "en": "go-jin-gam-rae · 苦(bitter) 盡(end) 甘(sweet) 來(come)"
+          },
+          "meaning": {
+            "ko": "쓴 것이 다하면 단 것이 온다, 곧 어려움을 참고 견디면 좋은 날이 온다는 뜻",
+            "en": "When the bitter ends, the sweet comes — hard times pass and good days arrive"
+          },
+          "example": {
+            "ko": "추운 겨울을 참고 견딘 나무는 苦盡甘來로 봄꽃을 피운다.",
+            "en": "A tree that endures the cold winter finally blooms in spring."
+          }
+        },
+        "oneline": {
+          "title": {
+            "ko": "한 줄로 보는 세상",
+            "en": "World in One Line"
+          },
+          "items": [
+            {
+              "icon": "☀️",
+              "label": {
+                "ko": "날씨",
+                "en": "Weather"
+              },
+              "text": {
+                "ko": "오늘 대체로 맑음 3℃/-11℃(미세 보통·초미세 보통·오후 바람 강함)\n내일 맑음 -7℃/-14℃(강추위·미세 보통)",
+                "en": "Today mostly sunny 3°C/-11°C (PM10 fair · PM2.5 fair · windy afternoon)\nTomorrow sunny -7°C/-14°C (bitterly cold · PM10 fair)"
+              }
+            },
+            {
+              "icon": "🦌",
+              "label": {
+                "ko": "문화",
+                "en": "Culture"
+              },
+              "text": {
+                "ko": "전남 순천, 크리스마스 앞두고 횡단보도 건너는 사슴 영상 화제 · 누리꾼 \"루돌프 출근 중\"(12월 24일)",
+                "en": "A deer crossing the street in Suncheon, Korea goes viral before Christmas · “Rudolph on his way to work” (Dec 24)"
+              }
+            },
+            {
+              "icon": "🐟",
+              "label": {
+                "ko": "과학",
+                "en": "Science"
+              },
+              "text": {
+                "ko": "물고기 '폴립테루스' 5~8개월 걷게 했더니 관절 생길 자리에 변화(12월 25일 동아사이언스)",
+                "en": "Let fish walk on their fins for 5–8 months and joint-like changes appear (Donga Science, Dec 25)"
+              }
+            }
+          ]
+        },
+        "words": {
+          "title": {
+            "ko": "뉴스 속 오늘의 단어",
+            "en": "Words in the News"
+          },
+          "sub": {
+            "ko": "오늘 기사에서 골랐어요",
+            "en": "Picked from today's stories"
+          },
+          "items": [
+            {
+              "word": {
+                "ko": "부화",
+                "en": "hatching"
+              },
+              "hanja": "孵化",
+              "hanjaDetail": "孵(알을 깔 부) 化(될 화)",
+              "meaning": {
+                "ko": "알에서 새끼가 깨어남",
+                "en": "breaking out of an egg"
+              }
+            },
+            {
+              "word": {
+                "ko": "멸종",
+                "en": "extinction"
+              },
+              "hanja": "滅種",
+              "hanjaDetail": "滅(멸할 멸) 種(씨 종)",
+              "meaning": {
+                "ko": "어떤 생물의 종류가 완전히 없어짐",
+                "en": "when a kind of living thing disappears completely"
+              }
+            },
+            {
+              "word": {
+                "ko": "발명",
+                "en": "invention"
+              },
+              "hanja": "發明",
+              "hanjaDetail": "發(필 발) 明(밝을 명)",
+              "meaning": {
+                "ko": "새로운 물건이나 방법을 처음으로 생각해 냄",
+                "en": "thinking of a new thing or way for the first time"
+              }
+            },
+            {
+              "word": {
+                "ko": "갈증",
+                "en": "thirst"
+              },
+              "hanja": "渴症",
+              "hanjaDetail": "渴(목마를 갈) 症(증세 증)",
+              "meaning": {
+                "ko": "목이 말라 물이 마시고 싶은 느낌",
+                "en": "the feeling of a dry mouth and wanting to drink"
+              }
+            }
+          ]
+        }
+      },
+      "p2": {
+        "curiosity": {
+          "kicker": {
+            "ko": "우리 몸 · 뇌과학",
+            "en": "OUR BODY · BRAIN"
+          },
+          "place": {
+            "ko": "서울대학교",
+            "en": "SEOUL NATIONAL UNIVERSITY"
+          },
+          "headline": {
+            "ko": "물을 삼키자마자 왜 갈증이 가실까요?",
+            "en": "Why Does Thirst Go Away the Moment You Swallow?"
+          },
+          "emphasis": {
+            "ko": "갈증",
+            "en": "Thirst"
+          },
+          "deck": {
+            "ko": "서울대 연구팀, 150년 넘게 풀지 못한 '목넘김'의 비밀을 찾았어요",
+            "en": "A Seoul National University team solves a 150-year-old puzzle about swallowing"
+          },
+          "image": "curiosity.webp",
+          "alt": {
+            "ko": "물컵을 들고 물을 마시는 아이의 목구멍에서 뇌의 갈증 중추까지 반짝이는 신호가 이어지는 모습(상상 그림)",
+            "en": "A child drinks water while glowing signals travel from the throat up to the thirst centre in the brain (artist's view)"
+          },
+          "caption": {
+            "ko": "물을 삼킬 때 목구멍이 눌리고 근육이 움직이며 뇌에 '물이 들어왔다'는 신호를 보내요. 그림은 상상해 그린 거예요.",
+            "en": "When you swallow, your throat is pressed and muscles move, sending “water is coming” to the brain. This is an artist's view."
+          },
+          "body": [
+            {
+              "ko": "목이 바짝 마른 날 물을 몇 모금 마시면 불과 몇 초 만에 갈증이 누그러져요. 마신 물이 뱃속에서 흡수되어 몸의 수분이 회복되기 훨씬 전이에요. 서울대 화학부 김성연 교수팀은 이 빠른 갈증 해소가 어디서 시작되는지 찾아냈다고 밝혔어요.",
+              "en": "When you are very thirsty, a few sips of water make the thirst fade within seconds — long before the water is absorbed and your body is refilled. Professor Kim Sung-yon's team at Seoul National University has found where this fast thirst relief begins."
+            },
+            {
+              "ko": "비밀은 '목넘김', 곧 물을 삼킬 때 목구멍(인두)에 생기는 물리적 자극이었어요. 삼킬 때 인두 안쪽 벽이 눌리고 근육이 수축하는데, 이 힘을 느끼는 PIEZO2라는 분자가 그 신호를 뇌간과 전뇌의 갈증 중추로 전해요. 입안만 적시거나 물을 머금었다 뱉으면 갈증은 잘 줄지 않았어요.",
+              "en": "The secret was swallowing: the physical push in the throat, or pharynx, when you swallow. The inner wall is pressed and muscles squeeze, and a molecule called PIEZO2 turns that force into nerve signals that travel to the thirst centre in the brain. Wetting the mouth or holding water and spitting it out did not relieve thirst much."
+            },
+            {
+              "ko": "연구팀은 삼킴의 '박자'도 알아냈어요. 생쥐는 밥을 먹을 때(초당 약 0.3회)보다 물을 마실 때(초당 약 1.6회) 약 다섯 배 빠르게 삼켰고, 뇌는 이 간격을 읽어 '지금 물을 마시는 중'이라고 판단했어요. 사람 29명이 물을 네 모금 삼켰을 때도 15초 뒤 갈증이 더 크게 줄었어요. 결과는 국제학술지 '뉴런'에 실렸어요.",
+              "en": "The team also found a rhythm to swallowing. Mice swallow about five times faster when drinking water (about 1.6 times a second) than when eating (about 0.3 times a second), and the brain reads this timing to tell that water is coming in. Among 29 people, those who swallowed four sips of water felt more thirst relief 15 seconds later than those who only held water in their mouth. The study appeared in the journal Neuron."
+            }
+          ],
+          "q1": {
+            "label": {
+              "ko": "무슨 일이 일어나나요?",
+              "en": "What is happening?"
+            },
+            "text": {
+              "ko": "물을 몇 모금 삼키면 몸에 흡수되기 전에 갈증이 먼저 줄어요.",
+              "en": "A few swallows of water ease thirst before the water is absorbed."
+            }
+          },
+          "q2": {
+            "label": {
+              "ko": "왜 그럴까요?",
+              "en": "Why?"
+            },
+            "text": {
+              "ko": "목구멍의 눌림과 근육 움직임을 뇌가 '물이 들어온다'는 신호로 읽기 때문이에요.",
+              "en": "Because the brain reads the push and muscle movement in the throat as a sign that water is coming in."
+            }
+          },
+          "summary": {
+            "ko": "물을 삼킬 때 목구멍에서 생기는 자극이 뇌의 갈증 중추에 전해져, 몸에 흡수되기 전에 먼저 갈증을 줄여요.",
+            "en": "The push felt when you swallow sends a signal to the thirst centre in the brain, easing thirst before the water is absorbed."
+          },
+          "keywords": [
+            {
+              "en": "swallow",
+              "ko": "삼키다"
+            },
+            {
+              "en": "throat",
+              "ko": "목구멍"
+            },
+            {
+              "en": "thirst",
+              "ko": "갈증"
+            },
+            {
+              "en": "brain",
+              "ko": "뇌"
+            }
+          ],
+          "sources": {
+            "ko": "서울대학교(2026-12-18) · YTN 사이언스(2026-12-22) · Neuron(2026-12-17)",
+            "en": "Seoul National University (Dec 18, 2026) · YTN Science (Dec 22, 2026) · Neuron (Dec 17, 2026)"
+          }
+        },
+        "reflection": {
+          "title": {
+            "ko": "✍️ 오늘의 생각 기록",
+            "en": "✍️ Thought Note"
+          },
+          "prompt": {
+            "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+            "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+          }
+        },
+        "tracing": {
+          "title": {
+            "ko": "✏️ 오늘의 영단어 따라쓰기",
+            "en": "✏️ Word of the Day"
+          },
+          "word": {
+            "ko": "부화",
+            "en": "부화"
+          },
+          "hanja": "孵化",
+          "english": "hatch",
+          "meaning": {
+            "ko": "알에서 새끼가 깨어남",
+            "en": "to break out of an egg"
+          }
+        },
+        "puzzles": [
+          {
+            "type": "english_quiz",
+            "title": {
+              "ko": "🔤 쉬운 영어 퀴즈",
+              "en": "🔤 Easy English Quiz"
+            },
+            "intro": {
+              "ko": "오늘 기사를 읽었다면 답을 고를 수 있어요.",
+              "en": "If you read today's stories, you can pick the answer."
+            },
+            "items": [
+              {
+                "tag": {
+                  "ko": "영어 퀴즈",
+                  "en": "English quiz"
+                },
+                "q": {
+                  "ko": "빈칸에 알맞은 말은?  “The baby penguins ______ from eggs.”",
+                  "en": "Choose the right word: “The baby penguins ______ from eggs.”"
+                },
+                "choices": [
+                  {
+                    "ko": "walk (걷다)",
+                    "en": "walk"
+                  },
+                  {
+                    "ko": "hatch (알에서 깨어나다)",
+                    "en": "hatch"
+                  },
+                  {
+                    "ko": "cook (요리하다)",
+                    "en": "cook"
+                  },
+                  {
+                    "ko": "drive (운전하다)",
+                    "en": "drive"
+                  }
+                ],
+                "answer": 1,
+                "explain": {
+                  "ko": "hatch는 '알에서 깨어나다'라는 뜻이에요. 머라이어와 캐리는 11월 30일과 12월 3일에 알에서 깨어났어요.",
+                  "en": "“Hatch” means to break out of an egg. Mariah and Carey hatched on November 30 and December 3."
+                }
+              }
+            ]
+          },
+          {
+            "type": "wordsearch",
+            "title": {
+              "ko": "🔎 숨은글자찾기",
+              "en": "🔎 Word Search"
+            },
+            "rules": {
+              "ko": "기사에 나온 영어 단어 8개를 가로·세로·대각선에서 찾아 보세요. 글자를 차례로 누르면 초록색으로 바뀌어요.",
+              "en": "Find 8 English words from today's stories across, down or diagonally. Tap the letters in order and the word turns green."
+            },
+            "grid": [
+              "OPENGUIN",
+              "SUTHIRST",
+              "WKUGWKKI",
+              "ACHICKHG",
+              "LROBOTAE",
+              "LLDIEFTR",
+              "OAOPABCR",
+              "WINTERHK"
+            ],
+            "words": [
+              {
+                "word": "PENGUIN",
+                "clue": {
+                  "ko": "펭귄",
+                  "en": "penguin"
+                }
+              },
+              {
+                "word": "HATCH",
+                "clue": {
+                  "ko": "알에서 깨어나다",
+                  "en": "hatch"
+                }
+              },
+              {
+                "word": "ROBOT",
+                "clue": {
+                  "ko": "로봇",
+                  "en": "robot"
+                }
+              },
+              {
+                "word": "TIGER",
+                "clue": {
+                  "ko": "호랑이",
+                  "en": "tiger"
+                }
+              },
+              {
+                "word": "THIRST",
+                "clue": {
+                  "ko": "갈증",
+                  "en": "thirst"
+                }
+              },
+              {
+                "word": "SWALLOW",
+                "clue": {
+                  "ko": "삼키다",
+                  "en": "swallow"
+                }
+              },
+              {
+                "word": "CHICK",
+                "clue": {
+                  "ko": "새끼 새",
+                  "en": "chick"
+                }
+              },
+              {
+                "word": "WINTER",
+                "clue": {
+                  "ko": "겨울",
+                  "en": "winter"
+                }
+              }
+            ]
+          }
+        ],
+        "ox": {
+          "title": {
+            "ko": "⭕❌ OX 퀴즈",
+            "en": "⭕❌ OX Quiz"
+          },
+          "intro": {
+            "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+            "en": "If you read today's stories, you can answer them all. Tap O or X."
+          },
+          "items": [
+            {
+              "q": {
+                "ko": "하트퍼드셔 동물원에서 크리스마스를 앞두고 아프리카펭귄 새끼 두 마리가 태어났어요.",
+                "en": "Two African penguin chicks hatched at Hertfordshire Zoo just before Christmas."
+              },
+              "a": true,
+              "why": {
+                "ko": "11월 30일과 12월 3일에 알에서 깨어났고, 크리스마스 캐럴 가수의 이름을 따 '머라이어'와 '캐리'라고 이름을 붙였어요.",
+                "en": "They hatched on November 30 and December 3 and were named Mariah and Carey after the Christmas carol singer."
+              }
+            },
+            {
+              "q": {
+                "ko": "두 아기 펭귄의 이름은 산타클로스에서 따온 '산타'와 '클로스'예요.",
+                "en": "The two penguin chicks are named Santa and Claus."
+              },
+              "a": false,
+              "why": {
+                "ko": "크리스마스 캐럴로 유명한 가수 머라이어 캐리의 이름을 나눠 '머라이어'와 '캐리'라고 지었어요.",
+                "en": "Their names, Mariah and Carey, come from the singer Mariah Carey of Christmas carol fame."
+              }
+            },
+            {
+              "q": {
+                "ko": "아기호랑이 로봇 '토리'는 살아 있는 야생동물을 가두지 않는 '로봇동물원'의 첫 번째 동물이에요.",
+                "en": "Tori, the tiger cub robot, is the first animal of the Robot Zoo, which does not keep wild animals in cages."
+              },
+              "a": true,
+              "why": {
+                "ko": "그림 속 멸종위기 동물을 로봇으로 만들어 동물의 아름다움과 생명의 소중함을 알리려고 만들었어요.",
+                "en": "It was made to share the beauty of animals and the value of life by turning painted endangered animals into robots."
+              }
+            },
+            {
+              "q": {
+                "ko": "물을 마실 때 갈증이 빨리 가시는 것은 물이 뱃속에서 모두 흡수됐기 때문이에요.",
+                "en": "Thirst goes away fast when you drink because the water has already been absorbed in your stomach."
+              },
+              "a": false,
+              "why": {
+                "ko": "흡수되기 훨씬 전에 목구멍의 삼킴 자극이 뇌의 갈증 중추를 먼저 쉬게 해요.",
+                "en": "Long before the water is absorbed, the push of swallowing in the throat calms the thirst centre in the brain."
+              }
+            },
+            {
+              "q": {
+                "ko": "뽀로로 극장판 하늘도시 대모험은 2027년 1월 1일 개봉하고 전체관람가예요.",
+                "en": "“Pororo the Movie: Adventure in the Sky City” opens on January 1, 2027, and is open to every age."
+              },
+              "a": true,
+              "why": {
+                "ko": "78분짜리 SF 어드벤처로, 크리스마스인 12월 25일부터 27일까지 먼저 프리미어 상영회를 열어요.",
+                "en": "It is a 78-minute science-fiction adventure that holds Christmas premiere screenings from December 25 to 27."
+              }
+            }
+          ]
+        },
+        "thinking": {
+          "title": {
+            "ko": "💭 생각 주머니",
+            "en": "💭 Think & Talk"
+          },
+          "questions": [
+            {
+              "ko": "아기 펭귄 '머라이어'와 '캐리'처럼 친구에게 크리스마스에 어울리는 이름을 지어 준다면 어떤 이름을 주고 싶나요?",
+              "en": "If you could give a friend a Christmas name like Mariah and Carey, what name would you choose?"
+            },
+            {
+              "ko": "살아 있는 동물 대신 로봇으로 동물원을 만드는 것, 어떤 점이 좋고 어떤 점이 아쉬울까요?",
+              "en": "What is good and what could be missed about a zoo made of robots instead of live animals?"
+            },
+            {
+              "ko": "물을 삼킬 때 갈증이 먼저 가시는 까닭을 가족에게 한 문장으로 설명해 보세요.",
+              "en": "Explain to your family in one sentence why thirst eases when you swallow water."
+            }
+          ],
+          "body": {
+            "title": {
+              "ko": "🎭 몸으로 표현해요",
+              "en": "🎭 Act it out"
+            },
+            "text": {
+              "ko": "안전한 자리에서 물을 한 모금 삼키는 흉내를 내고, 목구멍이 꿀꺽 움직이는 곳을 손으로 짚어 보세요. 그다음 아기 펭귄처럼 뒤뚱뒤뚱 걷고, 파란 아기호랑이 로봇처럼 팔을 움직여 보세요!",
+              "en": "In a safe spot, pretend to swallow a sip of water and point to where your throat moves. Then waddle like a penguin chick and move your arms like the blue tiger cub robot!"
+            }
+          },
+          "speak": {
+            "title": {
+              "ko": "🎤 30초 뉴스 전하기",
+              "en": "🎤 30-second news"
+            },
+            "text": {
+              "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+              "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+            }
+          },
+          "message": {
+            "ko": "오늘의 한 마디: 작은 목넘김 하나도 뇌는 놓치지 않고 기억합니다.",
+            "en": "Word for today: the brain does not miss even one small swallow."
           }
         }
       }
