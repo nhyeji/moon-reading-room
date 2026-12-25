@@ -3331,20 +3331,16 @@
           },
           "body": [
             {
-              "ko": "영국 하트퍼드셔 동물원에서 크리스마스를 앞두고 멸종위기 아프리카펭귄 새끼 두 마리가 알에서 깨어났어요. 11월 30일과 12월 3일에 각각 부화한 두 새끼는 부모 펭귄 아키키와 템바의 보살핌을 받으며 쑥쑥 크고 있어요.",
+              "ko": "영국 하트퍼드셔 동물원에서 크리스마스를 앞두고 멸종위기 아프리카펭귄 새끼 두 마리가 알에서 깨어났어요. 11월 30일과 12월 3일에 태어난 두 새끼는 부모 펭귄 아키키와 템바의 보살핌을 받으며 쑥쑥 크고 있어요.",
               "en": "At Hertfordshire Zoo in England, two endangered African penguin chicks hatched from their eggs just before Christmas. The chicks, born on November 30 and December 3, are growing fast with the care of their parents, Akiki and Tempa."
             },
             {
-              "ko": "동물원은 12월 23일 두 새끼에게 '머라이어(Mariah)'와 '캐리(Carey)'라는 이름을 붙였어요. 크리스마스마다 빠지지 않고 들리는 캐럴 'All I Want for Christmas Is You'를 부른 가수 머라이어 캐리의 이름을 나눠 준 거예요.",
+              "ko": "동물원은 12월 23일 두 새끼에게 '머라이어(Mariah)'와 '캐리(Carey)'라는 이름을 붙였어요. 크리스마스마다 들리는 캐럴 'All I Want for Christmas Is You'를 부른 가수 머라이어 캐리에게서 따왔어요.",
               "en": "On December 23 the zoo named the chicks “Mariah” and “Carey,” after the singer Mariah Carey, whose Christmas song “All I Want for Christmas Is You” is heard every year."
             },
             {
-              "ko": "지금 몸무게는 각각 736g과 561g이에요. 아프리카펭귄 새끼는 자라는 동안 하루 최대 50g씩 늘어서, 새해 첫날이면 부화 때보다 최대 25배까지 무거워지고 2월에는 부모만큼 커질 거라고 동물원은 예상했어요.",
-              "en": "They weigh 736 g and 561 g now. African penguin chicks can gain up to 50 g a day, so the zoo expects them to be up to 25 times heavier by New Year's Day and as big as their parents by February."
-            },
-            {
-              "ko": "아프리카펭귄은 세계에서 가장 위험한 펭귄이에요. IUCN은 2024년 10월 멸종위기 등급을 야생 멸종 직전 단계인 '위급(CR)'으로 높였고, 2023년 기준 야생에는 약 1만 9800마리만 남아 있어요. 두 새끼는 이 동물원에서 올해 다섯 번째와 여섯 번째로 태어난 아기 펭귄이에요.",
-              "en": "African penguins are among the world's most threatened penguins. In October 2024 the IUCN raised their status to Critically Endangered, just one step from extinction in the wild, and only about 19,800 remain in the wild. The two chicks are the fifth and sixth to hatch at the zoo this year."
+              "ko": "지금 몸무게는 736g과 561g이고, 하루 최대 50g씩 늘어 새해 첫날이면 부화 때보다 최대 25배 무거워지고 2월에는 부모만큼 커질 거라고 동물원은 예상했어요. 아프리카펭귄은 IUCN이 2024년 10월 '위급(CR)'으로 올린 멸종위기종으로, 야생에 약 1만 9800마리만 남아 있어요.",
+              "en": "They weigh 736 g and 561 g now, and chicks can gain up to 50 g a day. The zoo expects them to be up to 25 times heavier by New Year's Day and as big as their parents by February. African penguins were raised to Critically Endangered (CR) by the IUCN in October 2024, with only about 19,800 left in the wild."
             }
           ],
           "q1": {
@@ -3520,15 +3516,15 @@
             },
             "body": [
               {
-                "ko": "겨울 방학 극장가에 뽀로로가 돌아와요. 「뽀로로 극장판 하늘도시 대모험」이 12월 25일부터 27일까지 사흘간 CGV, 롯데시네마, 메가박스에서 크리스마스 프리미어 상영회를 열어요. 관람객에게는 뽀로로 칭찬 스티커(A5)를 선착순으로 줘요.",
+                "ko": "겨울 방학 극장가에 뽀로로가 돌아와요. 「뽀로로 극장판 하늘도시 대모험」이 12월 25일부터 27일까지 CGV, 롯데시네마, 메가박스에서 크리스마스 프리미어 상영회를 열어요. 관람객에게는 뽀로로 칭찬 스티커(A5)를 줘요.",
                 "en": "Pororo is back in cinemas for the winter holidays. “Pororo the Movie: Adventure in the Sky City” holds Christmas premiere screenings from December 25 to 27 at CGV, Lotte Cinema and Megabox, with a free Pororo sticker for early visitors."
               },
               {
-                "ko": "이야기는 완벽한 인공지능(AI) 미래도시 '엘리시온'에서 시작돼요. 콘서트를 마치고 집으로 가던 뽀로로와 친구들은 사고로 하늘도시에 불시착하고, 에디의 발명품을 눈여겨본 시장 칼디아가 새 장치를 만들어 달라고 부탁해요.",
+                "ko": "이야기는 완벽한 인공지능(AI) 미래도시 '엘리시온'에서 시작돼요. 콘서트를 마치고 집으로 가던 뽀로로와 친구들은 사고로 하늘도시에 불시착하고, 에디의 발명품을 눈여겨본 시장 칼디아가 새 장치를 만들어 달라고 해요.",
                 "en": "The story begins in Elysion, a perfect AI future city. Pororo and his friends crash-land there on their way home from a concert, and the mayor, Caldía, asks them to build a new device after seeing Eddy's inventions."
               },
               {
-                "ko": "정체를 알 수 없는 천재 발명가 '폭시'가 나타나 도시를 위협하고, 친구들은 뽀로로를 기억하지 못하게 돼요. 영화는 2027년 1월 1일 전국 극장에서 개봉해요. 상영 시간은 78분이고 전체관람가예요.",
+                "ko": "정체를 알 수 없는 발명가 '폭시'가 도시를 위협하고, 친구들은 뽀로로를 기억하지 못하게 돼요. 2027년 1월 1일 개봉, 상영 시간은 78분이고 전체관람가예요.",
                 "en": "Then a mysterious genius inventor named Foxy threatens the city, and Pororo's friends start to forget him. The film opens nationwide on January 1, 2027. It runs 78 minutes and is open to every age."
               }
             ],
@@ -3608,7 +3604,7 @@
                 "en": "Weather"
               },
               "text": {
-                "ko": "오늘 대체로 맑음 3℃/-11℃(미세 보통·초미세 보통·오후 바람 강함)\n내일 맑음 -7℃/-14℃(강추위·미세 보통)",
+                "ko": "오늘 대체로 맑음 3℃/-11℃(미세·초미세 보통·오후 바람 강함)\n내일 맑음 -7℃/-14℃(강추위·미세 보통)",
                 "en": "Today mostly sunny 3°C/-11°C (PM10 fair · PM2.5 fair · windy afternoon)\nTomorrow sunny -7°C/-14°C (bitterly cold · PM10 fair)"
               }
             },
