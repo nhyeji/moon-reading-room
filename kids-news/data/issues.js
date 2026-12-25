@@ -3442,12 +3442,12 @@ window.KIDS_NEWS_DATA = {
         "en": "A blue tiger cub from a painting by artist Koh Sang-woo, who draws endangered animals in blue, has become a real robot. On December 23 Galaxy Corporation held a show at Galaxy Robot Park in Seoul and unveiled Tori, its first tiger cub robot."
        },
        {
-        "ko": "토리는 살아 있는 야생동물을 가두지 않고도 동물의 아름다움과 생명의 소중함을 느끼게 하자는 '로봇동물원'의 첫 번째 동물이에요. 호랑이가 한국을 상징하는 동물이라 첫 주자로 뽑혔고, 이날 무대에서는 토리와 소년 '우주'가 꿈속 푸른 숲을 여행하는 15분짜리 로봇 뮤지컬이 펼쳐졌어요.",
-        "en": "Tori is the first animal of the Robot Zoo, which aims to show the beauty of animals and the value of life without keeping wild animals in cages. The tiger was chosen first because it is a symbol of Korea. At the show, a 15-minute robot musical told the story of a boy named Uju travelling through a blue dream forest with Tori."
+        "ko": "토리는 살아 있는 야생동물을 가두지 않고도 동물의 아름다움을 느끼게 하자는 '로봇동물원'의 첫 번째 동물이에요. 호랑이가 한국을 상징하는 동물이라 첫 주자로 뽑혔고, 이날에는 토리와 소년 '우주'가 꿈속 푸른 숲을 여행하는 15분짜리 로봇 뮤지컬이 펼쳐졌어요.",
+        "en": "Tori is the first animal of the Robot Zoo, which aims to show the beauty of animals without keeping wild animals in cages. The tiger was chosen first because it is a symbol of Korea. At the show, a 15-minute robot musical told the story of a boy named Uju travelling through a blue dream forest with Tori."
        },
        {
-        "ko": "회사는 고 작가의 작품 5점으로 로봇 동물 5종을 차례로 만들 계획이에요. 두 번째인 아기원숭이는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 공개하고, 2월 중순부터는 40~50분짜리 정규 공연을 선보일 예정이에요.",
-        "en": "The company plans to build five robot animals based on five of Koh's paintings. The second, a baby monkey, will appear at CES 2027 in Las Vegas in January, and a longer 40–50 minute show will open in mid-February."
+        "ko": "회사는 고 작가의 작품 5점으로 로봇 동물 5종을 차례로 만들 계획이에요. 두 번째인 아기원숭이는 내년 1월 CES 2027에서 공개하고, 2월 중순부터는 40~50분짜리 정규 공연을 선보여요.",
+        "en": "The company plans to build five robot animals based on five of Koh's paintings. The second, a baby monkey, will appear at CES 2027 in January, and a longer 40–50 minute show will open in mid-February."
        }
       ],
       "q1": {
@@ -3517,11 +3517,11 @@ window.KIDS_NEWS_DATA = {
       },
       "body": [
        {
-        "ko": "겨울 방학 극장가에 뽀로로가 돌아와요. 「뽀로로 극장판 하늘도시 대모험」이 12월 25일부터 27일까지 CGV, 롯데시네마, 메가박스에서 크리스마스 프리미어 상영회를 열어요. 관람객에게는 뽀로로 칭찬 스티커(A5)를 줘요.",
-        "en": "Pororo is back in cinemas for the winter holidays. “Pororo the Movie: Adventure in the Sky City” holds Christmas premiere screenings from December 25 to 27 at CGV, Lotte Cinema and Megabox, with a free Pororo sticker for early visitors."
+        "ko": "겨울 방학 극장가에 뽀로로가 돌아와요. 「뽀로로 극장판 하늘도시 대모험」이 12월 25일부터 27일까지 CGV, 롯데시네마, 메가박스에서 크리스마스 프리미어 상영회를 열어요.",
+        "en": "Pororo is back in cinemas for the winter holidays. “Pororo the Movie: Adventure in the Sky City” holds Christmas premiere screenings from December 25 to 27 at CGV, Lotte Cinema and Megabox."
        },
        {
-        "ko": "이야기는 완벽한 인공지능(AI) 미래도시 '엘리시온'에서 시작돼요. 콘서트를 마치고 집으로 가던 뽀로로와 친구들은 사고로 하늘도시에 불시착하고, 에디의 발명품을 눈여겨본 시장 칼디아가 새 장치를 만들어 달라고 해요.",
+        "ko": "이야기는 완벽한 인공지능(AI) 미래도시 '엘리시온'에서 시작돼요. 콘서트를 마치고 집으로 가던 뽀로로와 친구들은 사고로 하늘도시에 불시착하고, 시장 칼디아가 에디의 발명품을 보고 새 장치를 부탁해요.",
         "en": "The story begins in Elysion, a perfect AI future city. Pororo and his friends crash-land there on their way home from a concert, and the mayor, Caldía, asks them to build a new device after seeing Eddy's inventions."
        },
        {
