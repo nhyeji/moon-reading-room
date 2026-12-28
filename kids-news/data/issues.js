@@ -4109,7 +4109,7 @@ window.KIDS_NEWS_DATA = {
        "en": "Each young explorer gets a mission sheet made to look like a newspaper and walks around the plaza. Children hunt for clues at the statue of Admiral Yi Sun-sin, King Sejong's science tools and the “Light of Thanks 23” in the Garden of Thanks, solve history quizzes and finish their own secret newspaper."
       },
       {
-       "ko": "마지막 미션 공간인 사헌부문터에서 낱말을 찾으면 프리덤홀에서 확인을 받고 '세종대왕', '훈민정음', '명량해전' 등 여덟 가지 클리커 가운데 하나를 받아요. 참가비는 무료로, 토요일 하루 여섯 번(오전 10·11시, 오후 1·2·3·4시) 여는 회차마다 50명씩 서울시 공공서비스예약에서 먼저 신청한 순서대로 모집해요.",
+       "ko": "마지막 미션 공간인 사헌부문터에서 낱말을 찾으면 프리덤홀에서 확인을 받고 '세종대왕', '훈민정음', '명량해전' 등 여덟 가지 클리커 가운데 하나를 받아요. 참가비는 무료이고, 토요일 하루 여섯 번 여는 회차마다 50명을 서울시 공공서비스예약에서 먼저 신청한 순서대로 받아요.",
        "en": "After finding a word at the last stop, the old Saheonbu office site, explorers show their answer at Freedom Hall and receive one of eight clickers marked with words like “King Sejong” or “Myeongnyang Battle.” It is free, and each of the six Saturday sessions (10 a.m., 11 a.m., 1, 2, 3 and 4 p.m.) takes 50 children who book first on Seoul's public service reservation site."
       }
      ],
@@ -4346,7 +4346,7 @@ window.KIDS_NEWS_DATA = {
       "en": "A new year begins all over again"
      },
      "example": {
-      "ko": "묵은해를 잘 마무리하고 一元復始의 새해를 힘차게 시작해요.",
+      "ko": "묵은해를 보내고 一元復始의 새해를 시작해요.",
       "en": "Let's finish this year well and start the new one with fresh energy."
      }
     },
@@ -4445,7 +4445,7 @@ window.KIDS_NEWS_DATA = {
        "hanja": "歲畫",
        "hanjaDetail": "歲(해 세) 畫(그림 화)",
        "meaning": {
-        "ko": "조선시대에 새해를 축하하려고 그린 그림",
+        "ko": "조선시대에 새해를 축하해 그린 그림",
         "en": "a Joseon painting wishing a happy new year"
        }
       }
@@ -4463,8 +4463,8 @@ window.KIDS_NEWS_DATA = {
       "en": "OUR HISTORY · JOSEON"
      },
      "headline": {
-      "ko": "묵은해 잡귀를 쫓고 새해를 맞은 조선의 그림 '문배'와 '세화'",
-      "en": "Joseon's New Year Pictures: Munbae on the Gate and Sehwa for the King"
+      "ko": "조선의 새해 그림, 문배와 세화",
+      "en": "Joseon's New Year Pictures: Munbae and Sehwa"
      },
      "emphasis": {
       "ko": "문배",
@@ -4485,16 +4485,16 @@ window.KIDS_NEWS_DATA = {
      },
      "body": [
       {
-       "ko": "음력으로 한 해의 마지막 날인 섣달그믐(제석)은 조선시대에도 가장 바쁜 날이었어요. 궁중에서는 악귀를 쫓는 '나례' 의식을 열고 대포를 쏘았어요. 민간에서도 마당에 불을 피우고 대나무를 태워 폭죽처럼 요란한 소리를 냈어요.",
-       "en": "The last night of the lunar year, Seotdalgeumeum, was a busy day in Joseon too. The palace held a ritual called narye to chase away evil spirits and fired cannons, while families lit bonfires and burned bamboo to crack like firecrackers."
+       "ko": "음력 한 해의 마지막 날 섣달그믐(제석)에는 궁중에서 잡귀를 쫓는 '나례'를 열고 대포를 쏘았어요. 민간에서도 불과 대나무를 태워 폭죽처럼 소리를 냈어요.",
+       "en": "On the last night of the lunar year, Seotdalgeumeum, the palace held a ritual called narye to chase away evil spirits and fired cannons. Families also burned bamboo to crack like firecrackers."
       },
       {
-       "ko": "새해 첫날 새벽에는 대문에 그림을 붙였어요. 이를 문배(門排)라고 하는데, 닭과 호랑이, 금빛 갑옷을 입은 장군을 그려 나쁜 기운이 집 안으로 들어오지 못하게 막았어요. 섣달그믐 저녁에 웃어른께 미리 절을 올리는 '묵은세배' 풍속도 있었어요.",
-       "en": "At dawn on New Year's Day, families pasted pictures on their gates. Called munbae, these drawings of roosters, tigers or armored generals were believed to keep bad luck out of the house. On the last evening, children also bowed to their elders early, a custom called muk-eun sebae."
+       "ko": "새해 첫날 새벽에는 대문에 닭·호랑이·금빛 갑옷 장군 그림 '문배'를 붙여 나쁜 기운을 막았어요. 섣달그믐에 웃어른께 미리 절하는 '묵은세배' 풍속도 있었어요.",
+       "en": "At dawn on New Year's Day, families pasted pictures of roosters, tigers or armored generals, called munbae, on their gates to keep bad luck out. On the last evening, children also bowed early to their elders, a custom called muk-eun sebae."
       },
       {
-       "ko": "궁궐에서는 도화서 화원들이 해마다 12월 20일 무렵 새해를 축하하는 그림 세화(歲畫)를 그려 임금에게 바쳤어요. 세화에는 장수 노인 수성, 선녀, 모란, 십장생, 닭과 호랑이처럼 좋은 뜻을 담은 그림이 들어갔어요. 임금은 세화를 신하들에게 나눠 주며 새해 인사를 전했고, 오늘날 연하장으로 이어졌다고 보기도 해요.",
-       "en": "In the palace, painters of the royal Dohwaseo office made New Year pictures called sehwa every year around December 20. They showed lucky subjects like a longevity star, fairies, peonies, cranes and tigers, and the king gave them to officials as a New Year greeting — a custom seen as an early kind of New Year card."
+       "ko": "궁중 도화서 화원들은 해마다 12월 20일 무렵 새해를 축하하는 그림 '세화'를 그려 임금에게 바쳤어요. 수성 노인, 선녀, 모란 등 좋은 뜻을 담았고, 임금은 신하들에게 나눠 주며 새해 인사를 전했어요.",
+       "en": "Painters of the royal Dohwaseo office made New Year pictures called sehwa every year around December 20. They showed lucky subjects like a longevity star, fairies and peonies, and the king gave them to officials as a New Year greeting."
       }
      ],
      "q1": {
@@ -4513,13 +4513,13 @@ window.KIDS_NEWS_DATA = {
        "en": "Who painted the sehwa?"
       },
       "text": {
-       "ko": "궁중 도화서 화원들이 해마다 12월에 그려 임금에게 바치고 신하들과 나눴어요.",
-       "en": "Royal painters of Dohwaseo made them each December for the king and his officials."
+       "ko": "궁중 도화서 화원들이 해마다 12월에 그려 임금에게 바쳤어요.",
+       "en": "Royal painters of Dohwaseo made them each December for the king."
       }
      },
      "summary": {
-      "ko": "조선 사람들은 섣달그믐에 불과 대나무를 태워 잡귀를 쫓고, 새해 새벽에는 문배와 세화를 붙이며 한 해의 행운을 빌었어요.",
-      "en": "In Joseon, families chased away bad luck with bonfires on the last night of the year and greeted the New Year with munbae and sehwa pictures."
+      "ko": "섣달그믐에 잡귀를 쫓고 새해 새벽에 문배·세화로 행운을 빌었어요.",
+      "en": "Joseon families chased away bad luck at year-end and greeted the New Year with munbae and sehwa pictures."
      },
      "keywords": [
       {
