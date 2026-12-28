@@ -127,8 +127,8 @@ window.KIDS_NEWS_DATA = {
     "en": "The Kids Daily · MOON's Reading Room"
    },
    "footerNote": {
-    "ko": "기사는 2026년 12월 25일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-    "en": "Stories are rewritten for children from reports published up to December 25, 2026."
+    "ko": "기사는 2026년 12월 28일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+    "en": "Stories are rewritten for children from reports published up to December 28, 2026."
    }
   }
  },
@@ -4048,6 +4048,855 @@ window.KIDS_NEWS_DATA = {
      "message": {
       "ko": "오늘의 한 마디: 작은 목넘김 하나도 뇌는 놓치지 않고 기억합니다.",
       "en": "Word for today: the brain does not miss even one small swallow."
+     }
+    }
+   }
+  },
+  {
+   "no": 6,
+   "date": "2026-12-28",
+   "weekday": {
+    "ko": "월요일",
+    "en": "Monday"
+   },
+   "dateLabel": {
+    "ko": "2026년 12월 28일 월요일",
+    "en": "Monday, December 28, 2026"
+   },
+   "edition": {
+    "ko": "월요일형 · 우리 고장·문화·한국사",
+    "en": "Monday edition · Seoul, culture & history"
+   },
+   "assets": "assets/issue-006/",
+   "p1": {
+    "lead": {
+     "kicker": {
+      "ko": "우리 고장 · 문화 · 한국사",
+      "en": "SEOUL · CULTURE · HISTORY"
+     },
+     "place": {
+      "ko": "서울 · 광화문광장",
+      "en": "GWANGHWAMUN PLAZA, SEOUL"
+     },
+     "headline": {
+      "ko": "광화문광장에서 숨은 역사를 찾아라! 신문 들고 떠나는 역사 탐험대",
+      "en": "Find Hidden History at Gwanghwamun Plaza with a Newspaper Mission"
+     },
+     "emphasis": {
+      "ko": "역사 탐험대",
+      "en": "Hidden History"
+     },
+     "deck": {
+      "ko": "서울시 '광화문 역사탐험대', 12월 26일 시작해 내년 2월 27일까지 매주 토요일",
+      "en": "Seoul's Gwanghwamun History Explorers runs every Saturday from December 26 to February 27, 2027"
+     },
+     "image": "top.webp",
+     "alt": {
+      "ko": "눈 내리는 광화문광장에서 미션지를 들고 세종대왕 동상과 이순신 장군 동상을 바라보는 어린이들(상상 그림)",
+      "en": "Children holding a mission sheet look at the King Sejong and Admiral Yi Sun-sin statues on a snowy Gwanghwamun Plaza (artist's view)"
+     },
+     "caption": {
+      "ko": "광화문광장에는 세종대왕 동상과 이순신 장군 동상이 마주 서 있어요. 상상해 그린 그림이에요.",
+      "en": "The King Sejong and Admiral Yi Sun-sin statues stand on Gwanghwamun Plaza. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "서울 종로구 광화문광장에서 어린이 역사 미션 게임 '광화문 역사탐험대'가 12월 26일 시작됐어요. 서울시는 내년 2월 27일까지 열 주 동안 매주 토요일 광화문광장 일대에서 이 프로그램을 운영해요.",
+       "en": "At Gwanghwamun Plaza in Jongno-gu, Seoul, a history mission game for children called “Gwanghwamun History Explorers” began on December 26. The city will run the program every Saturday through February 27, 2027 — ten weeks in all."
+      },
+      {
+       "ko": "탐험대원이 된 어린이는 신문처럼 꾸민 미션지를 받아 광장 곳곳을 걸어 다녀요. 이순신 장군 동상의 어록과 승전비, 세종대왕의 과학 기구, 감사의 정원에 있는 '감사의 빛 23' 등 안내판에서 단서를 찾아 역사 퀴즈를 풀고, 나만의 '비밀 신문'을 완성해요.",
+       "en": "Each young explorer gets a mission sheet made to look like a newspaper and walks around the plaza. Children hunt for clues at the statue of Admiral Yi Sun-sin, King Sejong's science tools and the “Light of Thanks 23” in the Garden of Thanks, solve history quizzes and finish their own secret newspaper."
+      },
+      {
+       "ko": "마지막 미션 공간인 사헌부문터에서 낱말을 찾으면 프리덤홀에서 확인을 받고 '세종대왕', '훈민정음', '명량해전' 등 여덟 가지 클리커 가운데 하나를 받아요. 참가비는 무료로, 토요일 하루 여섯 번(오전 10·11시, 오후 1·2·3·4시) 여는 회차마다 50명씩 서울시 공공서비스예약에서 먼저 신청한 순서대로 모집해요.",
+       "en": "After finding a word at the last stop, the old Saheonbu office site, explorers show their answer at Freedom Hall and receive one of eight clickers marked with words like “King Sejong” or “Myeongnyang Battle.” It is free, and each of the six Saturday sessions (10 a.m., 11 a.m., 1, 2, 3 and 4 p.m.) takes 50 children who book first on Seoul's public service reservation site."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happened?"
+      },
+      "text": {
+       "ko": "광화문광장에서 어린이 역사 미션 게임 '광화문 역사탐험대'가 매주 토요일 열려요.",
+       "en": "A children's history mission game opens every Saturday at Gwanghwamun Plaza."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "어떻게 참여하나요?",
+       "en": "How do I join?"
+      },
+      "text": {
+       "ko": "서울시 공공서비스예약에서 무료로 신청하고, 당일 프리덤홀 안내데스크에서 미션지를 받아요.",
+       "en": "Book free on Seoul's public service reservation site and pick up your mission sheet at the Freedom Hall desk."
+      }
+     },
+     "numbers": [
+      {
+       "value": "10주",
+       "label": {
+        "ko": "운영 기간",
+        "en": "weeks of operation"
+       }
+      },
+      {
+       "value": "6회",
+       "label": {
+        "ko": "토요일 하루 회차",
+        "en": "sessions each Saturday"
+       }
+      },
+      {
+       "value": "8종",
+       "label": {
+        "ko": "받을 수 있는 클리커",
+        "en": "clicker prizes"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "en": "history",
+       "ko": "역사"
+      },
+      {
+       "en": "mission",
+       "ko": "임무"
+      },
+      {
+       "en": "clue",
+       "ko": "단서"
+      },
+      {
+       "en": "explore",
+       "ko": "탐험하다"
+      }
+     ],
+     "sources": {
+      "ko": "서울시 보도자료(2026-12-17) · 얼리어답터뉴스(2026-12-18)",
+      "en": "Seoul Metropolitan Government (Dec 17, 2026) · eanews.kr (Dec 18, 2026)"
+     }
+    },
+    "shorts": [
+     {
+      "kicker": {
+       "ko": "야구 · KBO",
+       "en": "BASEBALL · KBO"
+      },
+      "headline": {
+       "ko": "프로야구 FA 계약 총액 '998억 원'…1,000억 원 시대 눈앞",
+       "en": "KBO Free Agents Sign for 99.8 Billion Won, a New Record"
+      },
+      "emphasis": {
+       "ko": "1,000억 원",
+       "en": "New Record"
+      },
+      "deck": {
+       "ko": "구자욱 308억·원태인 195억…계약한 15명 몸값 합계가 역대 최고 기록",
+       "en": "Koo Ja-wook's 30.8 billion won deal leads 15 signed free agents past the old record"
+      },
+      "image": "short1.webp",
+      "alt": {
+       "ko": "야구장 마운드에서 구단 관계자와 악수하며 계약을 마친 젊은 투수(상상 그림)",
+       "en": "A young pitcher shakes hands with a team official on the mound after signing a contract (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "이번 겨울 한국 프로야구(KBO) 자유계약선수(FA) 시장에서 계약을 마친 선수 15명의 몸값을 모두 더하니 998억 원이 됐어요. 12월 26일 기준으로 2022년에 세운 종전 최고 기록 989억 원을 넘어선 새 기록이에요.",
+        "en": "This winter in the Korean Baseball Organization (KBO), the 15 free agents who have signed deals are worth 99.8 billion won in total. As of December 26, that beats the old record of 98.9 billion won set in 2022."
+       },
+       {
+        "ko": "가장 큰 계약은 SSG 랜더스로 팀을 옮긴 구자욱 선수의 8년 308억 원이에요. 삼성 라이온즈에 남은 투수 원태인 선수는 4년 195억 원, KIA 타이거즈로 간 홍창기 선수는 4년 100억 원을 받았어요.",
+        "en": "The biggest deal belongs to outfielder Koo Ja-wook, who moved to SSG Landers for 30.8 billion won over eight years. Pitcher Won Tae-in stayed with Samsung for 19.5 billion won over four years, and Hong Chang-ki moved to KIA for 10 billion won over four years."
+       },
+       {
+        "ko": "FA 자격을 얻은 선수 22명 가운데 일곱 명은 아직 팀을 정하지 못했어요. FA 시장은 12월 31일 끝나는데, 남은 선수 가운데 누군가가 2억 원이 넘는 계약을 맺으면 KBO FA 역사상 처음으로 합계 1,000억 원을 넘어요.",
+        "en": "Seven of the 22 free agents have not found a team yet. The market closes on December 31, so if any of them signs for more than 200 million won, the total will pass 100 billion won for the first time in KBO history."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "KBO FA 선수 15명의 계약 총액이 998억 원으로 종전 최고 기록을 넘었어요.",
+        "en": "Fifteen KBO free agents have signed for 99.8 billion won in total, a new record."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 아직 1,000억 원이 아닌가요?",
+        "en": "Why not 100 billion yet?"
+       },
+       "text": {
+        "ko": "역대 최고 기록은 넘었지만 1,000억 원까지는 2억 원이 모자라요.",
+        "en": "The record is broken, but the total is still 200 million won short of 100 billion."
+       }
+      },
+      "keywords": [
+       {
+        "en": "free agent",
+        "ko": "자유계약선수"
+       },
+       {
+        "en": "contract",
+        "ko": "계약"
+       },
+       {
+        "en": "record",
+        "ko": "기록"
+       }
+      ],
+      "sources": {
+       "ko": "엑스포츠뉴스(2026-12-27) · 머니투데이(2026-12-26)",
+       "en": "Xports News (Dec 27, 2026) · Money Today (Dec 26, 2026)"
+      }
+     },
+     {
+      "kicker": {
+       "ko": "우리 고장 · 광진 · 겨울",
+       "en": "OUR TOWN · GWANGJIN · WINTER"
+      },
+      "headline": {
+       "ko": "뚝섬한강공원 눈썰매장 31일 개장! 서울광장 스케이트장도 활짝",
+       "en": "Ttukseom Sledding Hill Opens December 31, and Seoul Plaza Ice Rink Is Already Open"
+      },
+      "emphasis": {
+       "ko": "눈썰매장",
+       "en": "Sledding Hill"
+      },
+      "deck": {
+       "ko": "광진구 뚝섬한강공원 내년 2월 14일까지 6,000원 · 서울광장 스케이트장 2월 9일까지 1,000원",
+       "en": "Ttukseom Hangang Park sled hill (6,000 won) until Feb 14 · Seoul Plaza ice rink (1,000 won) until Feb 9"
+      },
+      "image": "short2.webp",
+      "alt": {
+       "ko": "눈 쌓인 한강공원 언덕에서 썰매를 타고 신나게 내려오는 아이들과 멀리 서울 도심 풍경(상상 그림)",
+       "en": "Children sledding down a snowy riverside hill with the Seoul skyline behind (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "광진구 뚝섬한강공원 눈썰매장이 12월 31일 문을 열어 내년 2월 14일까지 매일 오전 9시부터 오후 5시까지 운영돼요. 지하철 7호선 뚝섬유원지역 2번 출구에서 걸어서 5분 거리, 뚝섬한강공원 수영장 자리에 있어요.",
+        "en": "The sledding hill at Ttukseom Hangang Park in Gwangjin-gu opens on December 31 and runs every day from 9 a.m. to 5 p.m. through February 14. It is a five-minute walk from Exit 2 of Ttukseom Resort Station on Line 7, on the site of the park's swimming pool."
+       },
+       {
+        "ko": "이용 요금은 6,000원이고 36개월 미만 아이는 무료예요. 그날 한강버스를 탄 사람은 승차권을 보여 주면 절반인 3,000원에 들어갈 수 있어요. 낮 12시부터 1시까지는 슬로프를 정비하느라 잠시 멈춰요.",
+        "en": "Tickets cost 6,000 won, and children under 36 months enter free. Anyone who rode the Hangang Bus that day pays half, 3,000 won, when showing a ticket. The slope closes for a short break from noon to 1 p.m. for snow grooming."
+       },
+       {
+        "ko": "서울 도심에서는 서울광장 스케이트장이 12월 18일부터 내년 2월 9일까지 열려요. 한 시간에 1,000원이고 스케이트와 헬멧을 빌려 주며, 2020년생부터 탈 수 있어요. 금·토요일은 밤 12시 반까지, 12월 31일 밤에는 새벽 1시까지 연다.",
+        "en": "In central Seoul, the Seoul Plaza ice rink is open from December 18 to February 9. It costs 1,000 won an hour, skates and helmets are included, and children born in 2020 or earlier can skate. It stays open until 12:30 a.m. on Fridays and Saturdays and until 1 a.m. on New Year's Eve."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "광진구 뚝섬한강공원 눈썰매장과 서울광장 스케이트장이 겨울 내내 열려요.",
+        "en": "The Ttukseom sledding hill and the Seoul Plaza ice rink are open all winter."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "얼마예요?",
+        "en": "How much is it?"
+       },
+       "text": {
+        "ko": "뚝섬 눈썰매장은 6,000원, 서울광장 스케이트장은 한 시간 1,000원이에요.",
+        "en": "The sledding hill costs 6,000 won and the ice rink costs 1,000 won an hour."
+       }
+      },
+      "keywords": [
+       {
+        "en": "sled",
+        "ko": "썰매"
+       },
+       {
+        "en": "skate",
+        "ko": "스케이트"
+       },
+       {
+        "en": "ticket",
+        "ko": "표"
+       }
+      ],
+      "sources": {
+       "ko": "서울특별시 「신나는 서울의 겨울」(2026-12-28 확인)",
+       "en": "Seoul Metropolitan Government, “Exciting Seoul Winter” (checked Dec 28, 2026)"
+      }
+     }
+    ],
+    "idiom": {
+     "title": {
+      "ko": "오늘의 사자성어",
+      "en": "Idiom of the Day"
+     },
+     "word": "一元復始",
+     "reading": {
+      "ko": "일원복시 · 一(한 일) 元(으뜸 원) 復(돌아올 복) 始(비로소 시)",
+      "en": "il-won-bok-si · 一(one) 元(beginning) 復(return) 始(start)"
+     },
+     "meaning": {
+      "ko": "한 해가 저물고 새해가 다시 시작됨",
+      "en": "A new year begins all over again"
+     },
+     "example": {
+      "ko": "묵은해를 잘 마무리하고 一元復始의 새해를 힘차게 시작해요.",
+      "en": "Let's finish this year well and start the new one with fresh energy."
+     }
+    },
+    "oneline": {
+     "title": {
+      "ko": "한 줄로 보는 세상",
+      "en": "World in One Line"
+     },
+     "items": [
+      {
+       "icon": "🌨️",
+       "label": {
+        "ko": "날씨",
+        "en": "Weather"
+       },
+       "text": {
+        "ko": "오늘 오전 눈(74%) 뒤 맑음 2℃/-2℃ · 미세먼지 좋음\n내일 맑음 1℃/-6℃(강수확률 0%)",
+        "en": "Today snow in the morning (74%) then sunny 2°C/-2°C · dust good\nTomorrow sunny 1°C/-6°C (rain 0%)"
+       }
+      },
+      {
+       "icon": "🎭",
+       "label": {
+        "ko": "문화",
+        "en": "Culture"
+       },
+       "text": {
+        "ko": "세종문화회관 「호두까기인형」 12월 30일까지 · 국립극장 마당놀이 1월 24일까지",
+        "en": "The Nutcracker at Sejong Center until Dec 30 · Madangnori at National Theater until Jan 24"
+       }
+      },
+      {
+       "icon": "🎨",
+       "label": {
+        "ko": "한국사",
+        "en": "History"
+       },
+       "text": {
+        "ko": "조선 도화서는 해마다 12월 새해 그림 '세화'를 그려 임금과 신하들에게 나눠 줬어요",
+        "en": "Joseon's royal painters made New Year pictures called sehwa every December"
+       }
+      }
+     ]
+    },
+    "words": {
+     "title": {
+      "ko": "뉴스 속 오늘의 단어",
+      "en": "Words in the News"
+     },
+     "sub": {
+      "ko": "오늘 기사에서 골랐어요",
+      "en": "Picked from today's stories"
+     },
+     "items": [
+      {
+       "word": {
+        "ko": "탐험",
+        "en": "explore"
+       },
+       "hanja": "探險",
+       "hanjaDetail": "探(찾을 탐) 險(험할 험)",
+       "meaning": {
+        "ko": "위험을 무릅쓰고 새로운 곳을 찾아가 살펴봄",
+        "en": "to explore a new or dangerous place"
+       }
+      },
+      {
+       "word": {
+        "ko": "계약",
+        "en": "contract"
+       },
+       "hanja": "契約",
+       "hanjaDetail": "契(맺을 계) 約(맺을 약)",
+       "meaning": {
+        "ko": "서로 지킬 약속을 정해 문서로 남김",
+        "en": "an agreement written down between people"
+       }
+      },
+      {
+       "word": {
+        "ko": "개장",
+        "en": "opening"
+       },
+       "hanja": "開場",
+       "hanjaDetail": "開(열 개) 場(마당 장)",
+       "meaning": {
+        "ko": "문을 열고 사람들을 맞기 시작함",
+        "en": "opening a place to visitors"
+       }
+      },
+      {
+       "word": {
+        "ko": "세화",
+        "en": "New Year painting"
+       },
+       "hanja": "歲畫",
+       "hanjaDetail": "歲(해 세) 畫(그림 화)",
+       "meaning": {
+        "ko": "조선시대에 새해를 축하하려고 그린 그림",
+        "en": "a Joseon painting wishing a happy new year"
+       }
+      }
+     ]
+    }
+   },
+   "p2": {
+    "curiosity": {
+     "kicker": {
+      "ko": "한국사 · 연말 풍습",
+      "en": "KOREAN HISTORY · YEAR-END CUSTOMS"
+     },
+     "place": {
+      "ko": "우리 역사 · 조선",
+      "en": "OUR HISTORY · JOSEON"
+     },
+     "headline": {
+      "ko": "묵은해 잡귀를 쫓고 새해를 맞은 조선의 그림 '문배'와 '세화'",
+      "en": "Joseon's New Year Pictures: Munbae on the Gate and Sehwa for the King"
+     },
+     "emphasis": {
+      "ko": "문배",
+      "en": "Munbae"
+     },
+     "deck": {
+      "ko": "궁중 도화서는 해마다 12월 새해 그림을 그려 임금과 신하에게 나눠 줬어요",
+      "en": "Royal painters made New Year pictures every December for the king and his officials"
+     },
+     "image": "curiosity.webp",
+     "alt": {
+      "ko": "눈 내린 한옥 대문에 호랑이와 닭 그림을 붙이는 아버지와 아이, 옆에서 수성 노인과 학이 그려진 세화 족자를 펼쳐 보이는 조선 화원(상상 그림)",
+      "en": "A father and child paste a tiger and rooster picture on a hanok gate while a court painter unrolls a sehwa scroll with a longevity star and crane (artist's view)"
+     },
+     "caption": {
+      "ko": "조선 사람들은 새해 첫날 대문에 닭·호랑이·장군 그림을 붙였어요. 상상해 그린 그림이에요.",
+      "en": "In Joseon, families pasted pictures of tigers, roosters or generals on their gates for the New Year. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "음력으로 한 해의 마지막 날인 섣달그믐(제석)은 조선시대에도 가장 바쁜 날이었어요. 궁중에서는 악귀를 쫓는 '나례' 의식을 열고 대포를 쏘았어요. 민간에서도 마당에 불을 피우고 대나무를 태워 폭죽처럼 요란한 소리를 냈어요.",
+       "en": "The last night of the lunar year, Seotdalgeumeum, was a busy day in Joseon too. The palace held a ritual called narye to chase away evil spirits and fired cannons, while families lit bonfires and burned bamboo to crack like firecrackers."
+      },
+      {
+       "ko": "새해 첫날 새벽에는 대문에 그림을 붙였어요. 이를 문배(門排)라고 하는데, 닭과 호랑이, 금빛 갑옷을 입은 장군을 그려 나쁜 기운이 집 안으로 들어오지 못하게 막았어요. 섣달그믐 저녁에 웃어른께 미리 절을 올리는 '묵은세배' 풍속도 있었어요.",
+       "en": "At dawn on New Year's Day, families pasted pictures on their gates. Called munbae, these drawings of roosters, tigers or armored generals were believed to keep bad luck out of the house. On the last evening, children also bowed to their elders early, a custom called muk-eun sebae."
+      },
+      {
+       "ko": "궁궐에서는 도화서 화원들이 해마다 12월 20일 무렵 새해를 축하하는 그림 세화(歲畫)를 그려 임금에게 바쳤어요. 세화에는 장수 노인 수성, 선녀, 모란, 십장생, 닭과 호랑이처럼 좋은 뜻을 담은 그림이 들어갔어요. 임금은 세화를 신하들에게 나눠 주며 새해 인사를 전했고, 오늘날 연하장으로 이어졌다고 보기도 해요.",
+       "en": "In the palace, painters of the royal Dohwaseo office made New Year pictures called sehwa every year around December 20. They showed lucky subjects like a longevity star, fairies, peonies, cranes and tigers, and the king gave them to officials as a New Year greeting — a custom seen as an early kind of New Year card."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 풍습인가요?",
+       "en": "What was the custom?"
+      },
+      "text": {
+       "ko": "새해 첫날 대문에 닭·호랑이·장군 그림을 붙여 나쁜 기운을 막았어요.",
+       "en": "Families pasted pictures of roosters, tigers or generals on their gates to keep bad luck away."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "세화는 누가 그렸나요?",
+       "en": "Who painted the sehwa?"
+      },
+      "text": {
+       "ko": "궁중 도화서 화원들이 해마다 12월에 그려 임금에게 바치고 신하들과 나눴어요.",
+       "en": "Royal painters of Dohwaseo made them each December for the king and his officials."
+      }
+     },
+     "summary": {
+      "ko": "조선 사람들은 섣달그믐에 불과 대나무를 태워 잡귀를 쫓고, 새해 새벽에는 문배와 세화를 붙이며 한 해의 행운을 빌었어요.",
+      "en": "In Joseon, families chased away bad luck with bonfires on the last night of the year and greeted the New Year with munbae and sehwa pictures."
+     },
+     "keywords": [
+      {
+       "en": "custom",
+       "ko": "풍습"
+      },
+      {
+       "en": "gate",
+       "ko": "대문"
+      },
+      {
+       "en": "picture",
+       "ko": "그림"
+      },
+      {
+       "en": "luck",
+       "ko": "행운"
+      }
+     ],
+     "sources": {
+      "ko": "한국민속대백과사전 「문배·세화·섣달그믐」 · 한국민족문화대백과사전",
+      "en": "Encyclopedia of Korean Folk Culture · Encyclopedia of Korean Culture"
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    },
+    "tracing": {
+     "title": {
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
+      "en": "✏️ Word of the Day"
+     },
+     "word": {
+      "ko": "탐험",
+      "en": "탐험"
+     },
+     "hanja": "探險",
+     "english": "explore",
+     "meaning": {
+      "ko": "새로운 곳을 찾아가 살펴봄",
+      "en": "to travel around a new place to learn about it"
+     }
+    },
+    "puzzles": [
+     {
+      "type": "personality_quiz",
+      "title": {
+       "ko": "🧭 나는 어떤 광화문 탐험대원일까?",
+       "en": "🧭 What Kind of Gwanghwamun Explorer Are You?"
+      },
+      "intro": {
+       "ko": "세 가지 질문에서 마음이 가는 답을 골라 보세요. 나만의 탐험대원 타입이 나와요!",
+       "en": "Pick the answer that fits you best in three questions to find your explorer type!"
+      },
+      "items": [
+       {
+        "q": {
+         "ko": "1. 광화문광장에 도착했어요. 가장 먼저 가 보고 싶은 곳은?",
+         "en": "1. You arrive at Gwanghwamun Plaza. Where do you go first?"
+        },
+        "choices": [
+         {
+          "text": {
+           "ko": "세종대왕 동상 앞, 과학 기구부터 살펴보기",
+           "en": "King Sejong's statue to check the science tools"
+          },
+          "trait": "curious"
+         },
+         {
+          "text": {
+           "ko": "이순신 장군 동상 앞, 승전비 글 읽어 보기",
+           "en": "Admiral Yi's statue to read the victory stone"
+          },
+          "trait": "story"
+         },
+         {
+          "text": {
+           "ko": "미션지를 들고 광장을 가로질러 먼저 달려가기",
+           "en": "Run across the plaza with the mission sheet"
+          },
+          "trait": "action"
+         }
+        ]
+       },
+       {
+        "q": {
+         "ko": "2. 탐험 중 어려운 퀴즈를 만났을 때 나는?",
+         "en": "2. What do you do when a quiz is hard?"
+        },
+        "choices": [
+         {
+          "text": {
+           "ko": "안내판을 꼼꼼히 다시 읽고 단서를 찾아요",
+           "en": "Read the sign again and look for clues"
+          },
+          "trait": "curious"
+         },
+         {
+          "text": {
+           "ko": "친구와 머리를 맞대고 함께 풀어요",
+           "en": "Solve it together with a friend"
+          },
+          "trait": "action"
+         },
+         {
+          "text": {
+           "ko": "옛날 이야기를 떠올리며 차근차근 생각해요",
+           "en": "Think slowly, remembering old stories"
+          },
+          "trait": "story"
+         }
+        ]
+       },
+       {
+        "q": {
+         "ko": "3. 미션을 마치고 받고 싶은 클리커는?",
+         "en": "3. Which clicker would you like at the end?"
+        },
+        "choices": [
+         {
+          "text": {
+           "ko": "'훈민정음'처럼 글자와 과학이 새겨진 것",
+           "en": "One marked with words like “Hunminjeongeum”"
+          },
+          "trait": "curious"
+         },
+         {
+          "text": {
+           "ko": "'명량해전'처럼 멋진 역사 이야기가 새겨진 것",
+           "en": "One marked with “Myeongnyang Battle”"
+          },
+          "trait": "story"
+         },
+         {
+          "text": {
+           "ko": "친구와 함께 정한 우리 팀 이름이 새겨진 것",
+           "en": "One marked with our team's name"
+          },
+          "trait": "action"
+         }
+        ]
+       }
+      ],
+      "results": [
+       {
+        "trait": "curious",
+        "title": {
+         "ko": "🔍 꼼꼼한 탐구왕",
+         "en": "Sharp-Eyed Explorer"
+        },
+        "text": {
+         "ko": "안내판과 과학 기구를 구석구석 살펴보는 걸 좋아해요! 세종대왕 동상 앞에서 어떤 과학 기구가 숨어 있는지 찾아보세요.",
+         "en": "You love checking every clue! Look closely at the science tools around King Sejong's statue."
+        }
+       },
+       {
+        "trait": "story",
+        "title": {
+         "ko": "📖 역사 이야기 수집가",
+         "en": "History Story Collector"
+        },
+        "text": {
+         "ko": "옛날 이야기를 듣고 기억하는 걸 좋아해요! 탐험을 마치고 오늘 배운 역사 이야기를 가족에게 들려줘 보세요.",
+         "en": "You love old stories! Tell your family the history you learned today."
+        }
+       },
+       {
+        "trait": "action",
+        "title": {
+         "ko": "🏃 씩씩한 미션 달리기왕",
+         "en": "Fast Mission Runner"
+        },
+        "text": {
+         "ko": "몸을 움직이고 친구와 함께 도전하는 게 즐거워요! 광장 구석구석을 빠르게 누비며 미션을 완성해 보세요.",
+         "en": "You enjoy moving and doing challenges with friends! Run around the plaza and finish the mission."
+        }
+       }
+      ]
+     },
+     {
+      "type": "crossword",
+      "title": {
+       "ko": "🧩 가로세로 낱말퍼즐",
+       "en": "🧩 Mini Crossword"
+      },
+      "rules": {
+       "ko": "오늘 기사에 나온 한글 낱말 6개를 채워 보세요. 영자신문에서도 한글 낱말로 풀어요.",
+       "en": "Fill in 6 Korean words from today's stories. Use Hangul letters in both editions."
+      },
+      "rows": 5,
+      "cols": 5,
+      "entries": [
+       {
+        "no": 1,
+        "dir": "across",
+        "row": 0,
+        "col": 0,
+        "answer": "세종대왕",
+        "clue": {
+         "ko": "광화문광장에 큰 동상이 서 있는, 훈민정음을 만든 왕",
+         "en": "The king who made Hunminjeongeum, with a big statue on Gwanghwamun Plaza"
+        }
+       },
+       {
+        "no": 2,
+        "dir": "down",
+        "row": 0,
+        "col": 1,
+        "answer": "종로구",
+        "clue": {
+         "ko": "광화문광장이 있는 서울의 구",
+         "en": "The Seoul district where Gwanghwamun Plaza is"
+        }
+       },
+       {
+        "no": 3,
+        "dir": "down",
+        "row": 0,
+        "col": 2,
+        "answer": "대포",
+        "clue": {
+         "ko": "조선 궁중에서 섣달그믐에 잡귀를 쫓으려고 쏘던 것",
+         "en": "Cannon fired in the Joseon palace to scare away evil spirits at year-end"
+        }
+       },
+       {
+        "no": 4,
+        "dir": "across",
+        "row": 3,
+        "col": 0,
+        "answer": "세화",
+        "clue": {
+         "ko": "조선 도화서가 새해를 축하하려고 그린 그림",
+         "en": "New Year picture painted by Joseon's royal painters"
+        }
+       },
+       {
+        "no": 5,
+        "dir": "down",
+        "row": 3,
+        "col": 0,
+        "answer": "세배",
+        "clue": {
+         "ko": "설날 웃어른께 공손히 절을 올리는 인사",
+         "en": "A polite bow to elders on New Year's Day"
+        }
+       },
+       {
+        "no": 6,
+        "dir": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "문배",
+        "clue": {
+         "ko": "새해 첫날 대문에 붙이던 닭·호랑이 그림",
+         "en": "Tiger or rooster picture pasted on gates on New Year's Day"
+        }
+       }
+      ]
+     }
+    ],
+    "ox": {
+     "title": {
+      "ko": "⭕❌ OX 퀴즈",
+      "en": "⭕❌ OX Quiz"
+     },
+     "intro": {
+      "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+      "en": "If you read today's stories, you can answer them all. Tap O or X."
+     },
+     "items": [
+      {
+       "q": {
+        "ko": "광화문 역사탐험대는 내년 2월 27일까지 매주 토요일 열려요.",
+        "en": "Gwanghwamun History Explorers runs every Saturday until February 27, 2027."
+       },
+       "a": true,
+       "why": {
+        "ko": "12월 26일 시작해 열 주 동안 매주 토요일 광화문광장에서 운영해요.",
+        "en": "It began on December 26 and runs for ten Saturdays at Gwanghwamun Plaza."
+       }
+      },
+      {
+       "q": {
+        "ko": "광화문 역사탐험대에 참가하려면 3,000원을 내야 해요.",
+        "en": "You must pay 3,000 won to join Gwanghwamun History Explorers."
+       },
+       "a": false,
+       "why": {
+        "ko": "참가비는 무료예요. 서울시 공공서비스예약에서 회차마다 50명을 먼저 신청한 순서대로 받아요.",
+        "en": "It is free. Each session takes 50 children who book first on the city's reservation site."
+       }
+      },
+      {
+       "q": {
+        "ko": "KBO FA 선수 15명의 계약 총액 998억 원은 역대 가장 많은 금액이에요.",
+        "en": "The 99.8 billion won total for 15 KBO free agents is the most ever."
+       },
+       "a": true,
+       "why": {
+        "ko": "2022년의 989억 원을 넘어선 새 기록이에요. 2억 원만 더 모으면 1,000억 원이 돼요.",
+        "en": "It beats the 98.9 billion won record from 2022 and needs only 200 million won more to reach 100 billion."
+       }
+      },
+      {
+       "q": {
+        "ko": "뚝섬한강공원 눈썰매장은 36개월 미만 아기도 요금을 내야 해요.",
+        "en": "At the Ttukseom sledding hill, children under 36 months must pay."
+       },
+       "a": false,
+       "why": {
+        "ko": "36개월 미만 유아는 무료예요. 모든 연령 이용료는 6,000원이에요.",
+        "en": "Children under 36 months enter free. The ticket for everyone else is 6,000 won."
+       }
+      },
+      {
+       "q": {
+        "ko": "조선시대 궁중 도화서는 해마다 12월에 새해 그림 '세화'를 그려 임금에게 바쳤어요.",
+        "en": "Joseon's royal painters made New Year pictures called sehwa every December for the king."
+       },
+       "a": true,
+       "why": {
+        "ko": "도화서 화원들은 12월 20일 무렵 세화를 바쳤고, 임금은 신하들에게 나눠 줬어요.",
+        "en": "Painters presented sehwa around December 20, and the king shared them with officials."
+       }
+      }
+     ]
+    },
+    "thinking": {
+     "title": {
+      "ko": "💭 생각 주머니",
+      "en": "💭 Think & Talk"
+     },
+     "questions": [
+      {
+       "ko": "광화문광장에서 가장 먼저 찾아가 보고 싶은 역사 인물은 누구인가요?",
+       "en": "Which history figure's statue at Gwanghwamun Plaza would you visit first?"
+      },
+      {
+       "ko": "눈썰매장과 스케이트장에서 꼭 지켜야 할 안전 약속은 무엇일까요?",
+       "en": "What safety rules must we keep at a sledding hill or ice rink?"
+      },
+      {
+       "ko": "조선 사람들처럼 새해를 맞이하며 대문에 붙이고 싶은 그림은 무엇인가요?",
+       "en": "If you lived in Joseon, what picture would you paste on your gate for the New Year?"
+      }
+     ],
+     "body": {
+      "title": {
+       "ko": "🎭 몸으로 표현해요",
+       "en": "🎭 Act it out"
+      },
+      "text": {
+       "ko": "안전한 자리에서 이순신 장군 동상처럼 두 발을 모으고 바르게 서 보세요. 이어서 눈썰매를 타고 언덕을 미끄러져 내려가는 동작을 흉내 내 봐요!",
+       "en": "In a safe spot, stand tall and straight like Admiral Yi's statue. Then pretend to slide down a snowy hill on a sled!"
+      }
+     },
+     "speak": {
+      "title": {
+       "ko": "🎤 30초 뉴스 전하기",
+       "en": "🎤 30-second news"
+      },
+      "text": {
+       "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+       "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+      }
+     },
+     "message": {
+      "ko": "오늘의 한 마디: 묵은해를 잘 마무리하고 새해 첫걸음을 힘차게 내디뎌요.",
+      "en": "Word for today: finish this year well and take a brave first step into the new one."
      }
     }
    }
