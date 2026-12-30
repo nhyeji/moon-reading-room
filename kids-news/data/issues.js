@@ -5220,8 +5220,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Weather"
        },
        "text": {
-        "ko": "오늘 구름많음 4℃/-5℃(강수 0%) · 미세 좋음·초미세 보통\n내일 눈 3℃/-8℃(강수확률 53%) · 미세 보통·초미세 보통",
-        "en": "Today mostly cloudy 4°C/-5°C (rain 0%) · dust good, PM2.5 fair\nTomorrow snow 3°C/-8°C (rain 53%) · dust fair, PM2.5 fair"
+        "ko": "오늘 구름많음 4℃/-5℃ · 미세 좋음·초미세 보통\n내일 눈 3℃/-8℃(53%) · 미세 보통·초미세 보통",
+        "en": "Today mostly cloudy 4°C/-5°C · dust good, PM2.5 fair\nTomorrow snow 3°C/-8°C (53%) · dust fair, PM2.5 fair"
        }
       },
       {
@@ -5231,8 +5231,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Culture"
        },
        "text": {
-        "ko": "보신각 '제야의 종' 12월 31일 밤 11시 15분~자정 · 17명이 33번 타종, 주제 '모두의 빛'",
-        "en": "Bosingak New Year bell Dec 31, 11:15 p.m. to midnight · 17 people ring it 33 times, theme 'Light for All'"
+        "ko": "보신각 '제야의 종' 31일 밤 11시 15분 · 17명이 33번 타종",
+        "en": "Bosingak New Year bell Dec 31, 11:15 p.m. · 17 people ring it 33 times"
        }
       },
       {
@@ -5242,8 +5242,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Science"
        },
        "text": {
-        "ko": "사분의자리 유성우 1월 4일 새벽이 관측 최적 · 달이 뜨기 전 오전 4시 48분까지, 시간당 최대 80개",
-        "en": "Quadrantid meteor shower best on Jan 4 dawn · before moonrise at 4:48 a.m., up to 80 an hour"
+        "ko": "사분의자리 유성우 1월 4일 새벽 최적 · 달 뜨기 전 4시 48분까지, 시간당 80개",
+        "en": "Quadrantid meteor shower best on Jan 4 dawn · before 4:48 a.m. moonrise, 80 an hour"
        }
       }
      ]
@@ -5266,8 +5266,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "分光器",
        "hanjaDetail": "分(나눌 분) 光(빛 광) 器(그릇 기)",
        "meaning": {
-        "ko": "빛을 색깔별로 나눠 성분을 알아내는 기계",
-        "en": "a tool that splits light into colours to learn what something is made of"
+        "ko": "빛을 색깔별로 나눠 읽는 기계",
+        "en": "a tool that reads light by splitting its colours"
        }
       },
       {
@@ -5278,8 +5278,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "化石",
        "hanjaDetail": "化(될 화) 石(돌 석)",
        "meaning": {
-        "ko": "아주 오래전 생물의 몸이나 흔적이 돌처럼 굳은 것",
-        "en": "the remains or trace of an ancient living thing turned to stone"
+        "ko": "오래전 생물의 흔적이 돌이 된 것",
+        "en": "the remains of an ancient living thing turned to stone"
        }
       },
       {
@@ -5290,8 +5290,8 @@ window.KIDS_NEWS_DATA = {
        "hanja": "深海",
        "hanjaDetail": "深(깊을 심) 海(바다 해)",
        "meaning": {
-        "ko": "빛이 거의 닿지 않는 아주 깊은 바다",
-        "en": "the very deep part of the sea where little sunlight reaches"
+        "ko": "빛이 거의 없는 아주 깊은 바다",
+        "en": "the very deep sea where little sunlight reaches"
        }
       },
       {
