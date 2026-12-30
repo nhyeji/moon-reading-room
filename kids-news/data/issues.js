@@ -127,8 +127,8 @@ window.KIDS_NEWS_DATA = {
     "en": "The Kids Daily · MOON's Reading Room"
    },
    "footerNote": {
-    "ko": "기사는 2026년 12월 28일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-    "en": "Stories are rewritten for children from reports published up to December 28, 2026."
+    "ko": "기사는 2026년 12월 30일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+    "en": "Stories are rewritten for children from reports published up to December 30, 2026."
    }
   }
  },
@@ -4897,6 +4897,789 @@ window.KIDS_NEWS_DATA = {
      "message": {
       "ko": "오늘의 한 마디: 묵은해를 잘 마무리하고 새해 첫걸음을 힘차게 내디뎌요.",
       "en": "Word for today: finish this year well and take a brave first step into the new one."
+     }
+    }
+   }
+  },
+  {
+   "no": 7,
+   "date": "2026-12-30",
+   "weekday": {
+    "ko": "수요일",
+    "en": "Wednesday"
+   },
+   "dateLabel": {
+    "ko": "2026년 12월 30일 수요일",
+    "en": "Wednesday, December 30, 2026"
+   },
+   "edition": {
+    "ko": "수요일형 · 말랑 과학·자연",
+    "en": "Wednesday edition · soft science and nature"
+   },
+   "assets": "assets/issue-007/",
+   "p1": {
+    "lead": {
+     "kicker": {
+      "ko": "우주 · 천문",
+      "en": "SPACE · ASTRONOMY"
+     },
+     "place": {
+      "ko": "미국 하와이 마우나케아산",
+      "en": "MAUNA KEA, HAWAII"
+     },
+     "headline": {
+      "ko": "1,400광년 떨어진 외계행성, 공기 속을 읽었어요",
+      "en": "Astronomers Read the Air of a Planet 1,400 Light-Years Away"
+     },
+     "emphasis": {
+      "ko": "1,400광년",
+      "en": "1,400 Light-Years"
+     },
+     "deck": {
+      "ko": "국산 분광기 'IGRINS-2'로 외계행성의 대기를 분석해 15년 논쟁을 풀었어요",
+      "en": "Korea's own spectrograph IGRINS-2 studies an exoplanet's air and solves a 15-year debate"
+     },
+     "image": "top.webp",
+     "alt": {
+      "ko": "우주에서 붉고 주황색 줄무늬가 있는 큰 외계행성이 밝은 별 옆에 있고, 별빛이 행성 공기를 지나 무지개빛으로 갈라져 하와이 산꼭대기 천문대와 아이들 쪽으로 비치는 모습(상상 그림)",
+      "en": "A huge orange-and-red striped planet sits next to a bright star in space, while starlight passes through its air and spreads into a rainbow toward a telescope dome on a snowy Hawaiian mountain and two children (artist's view)"
+     },
+     "caption": {
+      "ko": "별빛이 행성의 공기를 지나며 무지개처럼 나뉘면 공기 속 물질을 알 수 있어요. 상상해 그린 그림이에요.",
+      "en": "When starlight passes through a planet's air and splits like a rainbow, we can learn what is in the air. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "지구에서 약 1,400광년 떨어진 곳에 'WASP-12 b'라는 외계행성이 있어요. 한국천문연구원 연구팀이 우리 기술로 만든 적외선 분광기 'IGRINS-2'로 이 행성 낮면의 공기(대기)를 살펴, 산소가 탄소보다 많다는 것을 밝혔어요. 12월 29일 발표했고, 결과는 국제학술지 '천체물리학저널 레터스'에 실렸어요.",
+       "en": "About 1,400 light-years from Earth, there is a planet called WASP-12 b. Using IGRINS-2, a spectrograph made in Korea, a team at the Korea Astronomy and Space Science Institute (KASI) looked at the daytime air of this planet. They showed that it has more oxygen than carbon. The team announced the result on December 29, and the study was published in the Astrophysical Journal Letters."
+      },
+      {
+       "ko": "WASP-12 b는 지구보다 훨씬 큰 '초고온 목성형' 행성이에요. 별에 아주 가까이 있어 낮면이 엄청나게 뜨거워요. 대기 속 탄소와 산소의 비율은 행성이 어디서 태어나 어떻게 자랐는지 알려 주는 열쇠예요. 연구팀은 산소 원자 100개당 탄소 원자가 약 72개로, 탄소보다 산소가 더 많다는 것을 확인했어요. 2011년 '탄소가 더 많다'는 연구가 나온 뒤 15년 동안 엇갈렸던 논쟁을 끝낸 거예요.",
+       "en": "WASP-12 b is an 'ultra-hot Jupiter' — a giant planet much bigger than Earth that orbits very close to its star. So its day side is extremely hot. The balance of carbon and oxygen in a planet's air is a clue to where the planet was born and how it grew. The team found about 72 carbon atoms for every 100 oxygen atoms, so oxygen is richer. This ends 15 years of debate that began with a 2011 study saying the planet might have more carbon."
+      },
+      {
+       "ko": "연구팀은 또 다른 초고온 외계행성 'WASP-33 b'도 살펴봤어요. 낮면의 뜨거운 기체가 밤면으로 가며 식으면 '광물 구름'이 만들어질 수 있는데, 이 행성에서는 티타늄이 줄어든 흔적을 찾지 못했어요. IGRINS-2는 하와이 마우나케아산의 제미니 8.1m 망원경에 달려 있어요. 천문연은 이 기술을 앞으로 우주망원경에 실어 더 작고 시원한 외계행성의 공기까지 살펴볼 계획이에요.",
+       "en": "The team also looked at another ultra-hot planet, WASP-33 b. Hot gas can move from the day side to the cooler night side and form 'mineral clouds.' But the team did not find signs that titanium had rained down in this planet. IGRINS-2 sits on the 8.1-metre Gemini telescope on Mauna Kea in Hawaii. KASI hopes to put this kind of instrument on a future space telescope to study smaller, cooler exoplanets too."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happened?"
+      },
+      "text": {
+       "ko": "한국천문연구원이 국산 분광기로 외계행성 WASP-12 b 낮면 대기에 산소가 탄소보다 많다는 것을 밝혔어요.",
+       "en": "KASI used Korea's own spectrograph to find that the daytime air of exoplanet WASP-12 b has more oxygen than carbon."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 대단한가요?",
+       "en": "Why is it special?"
+      },
+      "text": {
+       "ko": "우리 기술로 만든 분광기가 15년 동안 풀지 못한 논쟁을 풀었기 때문이에요.",
+       "en": "A home-made spectrograph settled a 15-year debate about the planet's air."
+      }
+     },
+     "numbers": [
+      {
+       "value": "1,400광년",
+       "label": {
+        "ko": "지구에서 WASP-12 b까지",
+        "en": "from Earth to WASP-12 b"
+       }
+      },
+      {
+       "value": "72개",
+       "label": {
+        "ko": "산소 원자 100개당 탄소 원자",
+        "en": "carbon atoms per 100 oxygen atoms"
+       }
+      },
+      {
+       "value": "8.1m",
+       "label": {
+        "ko": "제미니 망원경 거울 지름",
+        "en": "width of the Gemini mirror"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "en": "planet",
+       "ko": "행성"
+      },
+      {
+       "en": "telescope",
+       "ko": "망원경"
+      },
+      {
+       "en": "spectrograph",
+       "ko": "분광기"
+      },
+      {
+       "en": "atmosphere",
+       "ko": "대기"
+      }
+     ],
+     "sources": {
+      "ko": "한국천문연구원(2026-12-29) · 동아사이언스(2026-12-29) · ZDNet 코리아(2026-12-29)",
+      "en": "KASI (Dec 29, 2026) · Donga Science (Dec 29, 2026) · ZDNet Korea (Dec 29, 2026)"
+     }
+    },
+    "shorts": [
+     {
+      "kicker": {
+       "ko": "공룡 · 화석",
+       "en": "DINOSAUR · FOSSIL"
+      },
+      "headline": {
+       "ko": "1억 6600만 년 전 육식공룡 세 마리, 한곳에서 나왔어요",
+       "en": "Three Predator Dinosaurs from 166 Million Years Ago Found Together"
+      },
+      "emphasis": {
+       "ko": "세 마리",
+       "en": "Three Together"
+      },
+      "deck": {
+       "ko": "중국 윈양의 공룡 화석벽에서 새 육식공룡 '장저우사우루스 화카이' 발견, 어린 개체부터 어른까지",
+       "en": "New predator Jiangzhousaurus huacaii found in Yunyang, China — a young one, a teen and an adult side by side"
+      },
+      "image": "short1.webp",
+      "alt": {
+       "ko": "붉은 절벽과 강이 있는 쥐라기 풍경에서 큰 어른 공룡과 중간 크기 청소년 공룡, 작은 새끼 공룡 세 마리가 나란히 서 있고, 두 아이가 수첩에 스케치하는 모습(상상 그림)",
+       "en": "In a Jurassic riverside with red cliffs, a large adult, a medium teen and a small young predator dinosaur stand together while two children sketch them (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "중국 충칭시 윈양의 공룡 화석벽에서 약 1억 6600만 년 전 중기 쥐라기에 살았던 육식공룡 화석 세 마리가 발견됐어요. 연구팀은 이 공룡을 새로운 속과 종인 '장저우사우루스 화카이'로 이름 붙였어요. 연구 결과는 국제학술지 '커뮤니케이션스 바이올로지'에 실렸어요.",
+        "en": "In Yunyang, Chongqing, China, scientists found fossils of three meat-eating dinosaurs that lived about 166 million years ago, in the Middle Jurassic. The team named the new genus and species Jiangzhousaurus huacaii. The study was published in the journal Communications Biology."
+       },
+       {
+        "ko": "화카이는 두 다리로 걸으며 몸길이 약 7.5m나 되는 큰 육식공룡이에요. 뒷다리 뼈가 튼튼해 빨리 달릴 수 있었고, 양손에는 날카로운 발톱이 세 개씩 있어 먹이를 붙잡는 데 썼을 것으로 보여요. '장저우'는 충칭의 옛 이름 '장저우(江州)', '화카이(華彩)'는 화석의 붉고 흰 빛깔에서 따왔어요.",
+        "en": "Huacai walked on two legs and was about 7.5 metres long — one of the big hunters of its time. Its hind legs were strong, so it could run fast. Each hand had three sharp claws that may have helped it grab prey. The name 'Jiangzhou' comes from an old name for Chongqing, and 'huacai' means bright colours, like the red and white colours of the fossil bones."
+       },
+       {
+        "ko": "가장 놀라운 점은 세 화석이 모두 같은 종이면서 어린 개체, 준성체(청소년), 성체로 나이가 달랐다는 거예요. 세 마리는 서로 가까이 묻혀 있었고 뼈가 떨어진 정도도 비슷해 거의 같은 때 죽었을 가능성이 있어요. 큰 육식공룡이 무리를 지어 살았을 수 있다는 중요한 단서예요. 윈양에서는 여섯 번째, 충칭에서는 15번째로 이름 붙은 신종 공룡이에요.",
+        "en": "The most amazing part: all three fossils are the same species, but at different ages — a young one, a subadult and an adult. They lay close together, and their bones had separated in a similar way, so they may have died at about the same time. This is a clue that big predators may have lived in groups. It is the 6th new dinosaur named in Yunyang and the 15th in Chongqing."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "중국 윈양에서 새로운 육식공룡 장저우사우루스 화카이 화석 세 마리가 발견됐어요.",
+        "en": "In Yunyang, China, fossils of a new predator dinosaur, Jiangzhousaurus huacaii, were found — three of them."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 화제인가요?",
+        "en": "Why is it big news?"
+       },
+       "text": {
+        "ko": "어린 개체부터 성체까지 세 마리가 한곳에서 나와 무리 생활 가능성을 보여 주기 때문이에요.",
+        "en": "Because a young one, a teen and an adult were found together, hinting that these hunters may have lived in groups."
+       }
+      },
+      "keywords": [
+       {
+        "en": "dinosaur",
+        "ko": "공룡"
+       },
+       {
+        "en": "fossil",
+        "ko": "화석"
+       },
+       {
+        "en": "claw",
+        "ko": "발톱"
+       },
+       {
+        "en": "predator",
+        "ko": "포식자"
+       }
+      ],
+      "sources": {
+       "ko": "충칭시 규획자원국·화룡망(2026-12-24) · RNews1(2026-12-28) · Communications Biology",
+       "en": "Chongqing Bureau of Planning and Natural Resources (Dec 24, 2026) · RNews1 (Dec 28, 2026) · Communications Biology"
+      }
+     },
+     {
+      "kicker": {
+       "ko": "바다 · 신종",
+       "en": "OCEAN · NEW SPECIES"
+      },
+      "headline": {
+       "ko": "인도양 깊은 바다에서 은빛 '거울 물고기' 발견",
+       "en": "A Silver 'Mirror Fish' Found Deep in the Arabian Sea"
+      },
+      "emphasis": {
+       "ko": "거울 물고기",
+       "en": "Mirror Fish"
+      },
+      "deck": {
+       "ko": "수심 200~400m에서 사는 인디언 거울 도리, 새 종으로 이름을 얻었어요",
+       "en": "The Indian mirror dory lives 200 to 400 metres down and is now named a new species"
+      },
+      "image": "short2.webp",
+      "alt": {
+       "ko": "어두운 푸른 깊은 바다에서 물빛이 비치는 가운데, 크고 은빛 나는 눈과 반짝이는 은빛 몸을 가진 납작한 물고기가 헤엄치고 위쪽에 배와 그물 그림자가 보이는 모습(상상 그림)",
+       "en": "In the dim blue deep sea, a flat fish with large silvery eyes and a shining silver body swims while the shadow of a boat and a net hangs above (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "인도 남서쪽 아라비아해 깊은 바다에서 새로운 물고기 종이 발견됐어요. 이름은 '인디언 거울 도리'(Zenopsis prokofievi)예요. 인도 동물학조사국(ZSI)과 중앙해양수산연구소(CMFRI) 연구팀이 찾아냈고, 연구 결과는 인도 동물학조사국 학술지에 실려 12월 28일 소개됐어요.",
+        "en": "Researchers in India have found a new species of fish in the deep sea off the country's south-west coast. It is called the Indian mirror dory (Zenopsis prokofievi). The team came from the Zoological Survey of India and the ICAR-Central Marine Fisheries Research Institute. The study is in the Records of the Zoological Survey of India and was reported on December 28."
+       },
+       {
+        "ko": "연구팀은 2024년 12월과 2026년 3월 인도 케랄라주 콜람의 항구에 어선이 잡아 올린 세 마리를 조사했어요. 이 물고기들은 수심 200~400m의 어두운 바다에서 올라온 것이었어요. 몸길이는 22~27cm이고, 납작한 몸에 비늘이 없으며 은빛으로 반짝여요. 눈도 크고 은빛이에요.",
+        "en": "The team studied three fish brought up by deep-sea fishing boats at Sakthikulangara harbour in Kollam, Kerala, in December 2024 and March 2026. They were caught 200 to 400 metres deep. The fish are about 22 to 27 cm long. Their bodies are flat like a pancake and have no scales. Their skin shines silver, and their big eyes are silvery too."
+       },
+       {
+        "ko": "연구팀은 몸의 생김새와 DNA를 함께 비교해 이 물고기가 대서양의 친척과 다른 새 종이라는 것을 밝혔어요. DNA 염기서열은 알려진 친척들과 3.5~6.7% 달랐어요. 예전에 스리랑카 바다에서 보였던 물고기도 같은 새 종이었어요. 깊은 바다에는 아직 이름이 붙지 않은 생물이 아주 많다는 것을 보여 줘요.",
+        "en": "By comparing body shape and DNA, the team showed the fish is different from its Atlantic cousins. Its DNA barcode differs by 3.5 to 6.7 percent from known relatives. Fish seen in Sri Lankan waters before also belong to this new species. The find shows there are still many living things in the deep sea without a name."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "인도 연구팀이 깊은 바다에서 새 물고기 '인디언 거울 도리'를 찾아냈어요.",
+        "en": "Researchers in India found a new deep-sea fish, the Indian mirror dory."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 새 종인가요?",
+        "en": "Why is it a new species?"
+       },
+       "text": {
+        "ko": "몸의 생김새와 DNA가 다른 친척과 달라 새로운 종으로 이름을 받았어요.",
+        "en": "Its body shape and DNA are different from its relatives, so it received its own new species name."
+       }
+      },
+      "keywords": [
+       {
+        "en": "deep sea",
+        "ko": "심해"
+       },
+       {
+        "en": "silver",
+        "ko": "은빛"
+       },
+       {
+        "en": "species",
+        "ko": "종"
+       },
+       {
+        "en": "discover",
+        "ko": "발견하다"
+       }
+      ],
+      "sources": {
+       "ko": "Research Matters(2026-12-28) · 인도 동물학조사국(ZSI) Records of the Zoological Survey of India",
+       "en": "Research Matters (Dec 28, 2026) · Zoological Survey of India · Records of the Zoological Survey of India"
+      }
+     }
+    ],
+    "idiom": {
+     "title": {
+      "ko": "오늘의 사자성어",
+      "en": "Idiom of the Day"
+     },
+     "word": "格物致知",
+     "reading": {
+      "ko": "격물치지 · 格(이를 격) 物(물건 물) 致(이를 치) 知(알 지)",
+      "en": "gyeok-mul-chi-ji · 格(reach) 物(thing) 致(achieve) 知(knowledge)"
+     },
+     "meaning": {
+      "ko": "사물의 이치를 깊이 파고들어 지식을 얻음",
+      "en": "Studying how things work deeply until you gain knowledge"
+     },
+     "example": {
+      "ko": "천문학자들은 格物致知의 마음으로 1,400광년 밖 행성의 공기까지 살펴봤다.",
+      "en": "With a spirit of geok-mul-chi-ji, astronomers studied the air of a planet 1,400 light-years away."
+     }
+    },
+    "oneline": {
+     "title": {
+      "ko": "한 줄로 보는 세상",
+      "en": "World in One Line"
+     },
+     "items": [
+      {
+       "icon": "🌨️",
+       "label": {
+        "ko": "날씨",
+        "en": "Weather"
+       },
+       "text": {
+        "ko": "오늘 구름많음 4℃/-5℃(강수 0%) · 미세 좋음·초미세 보통\n내일 눈 3℃/-8℃(강수확률 53%) · 미세 보통·초미세 보통",
+        "en": "Today mostly cloudy 4°C/-5°C (rain 0%) · dust good, PM2.5 fair\nTomorrow snow 3°C/-8°C (rain 53%) · dust fair, PM2.5 fair"
+       }
+      },
+      {
+       "icon": "🔔",
+       "label": {
+        "ko": "문화",
+        "en": "Culture"
+       },
+       "text": {
+        "ko": "보신각 '제야의 종' 12월 31일 밤 11시 15분~자정 · 17명이 33번 타종, 주제 '모두의 빛'",
+        "en": "Bosingak New Year bell Dec 31, 11:15 p.m. to midnight · 17 people ring it 33 times, theme 'Light for All'"
+       }
+      },
+      {
+       "icon": "☄️",
+       "label": {
+        "ko": "과학",
+        "en": "Science"
+       },
+       "text": {
+        "ko": "사분의자리 유성우 1월 4일 새벽이 관측 최적 · 달이 뜨기 전 오전 4시 48분까지, 시간당 최대 80개",
+        "en": "Quadrantid meteor shower best on Jan 4 dawn · before moonrise at 4:48 a.m., up to 80 an hour"
+       }
+      }
+     ]
+    },
+    "words": {
+     "title": {
+      "ko": "뉴스 속 오늘의 단어",
+      "en": "Words in the News"
+     },
+     "sub": {
+      "ko": "오늘 기사에서 골랐어요",
+      "en": "Picked from today's stories"
+     },
+     "items": [
+      {
+       "word": {
+        "ko": "분광기",
+        "en": "spectrograph"
+       },
+       "hanja": "分光器",
+       "hanjaDetail": "分(나눌 분) 光(빛 광) 器(그릇 기)",
+       "meaning": {
+        "ko": "빛을 색깔별로 나눠 성분을 알아내는 기계",
+        "en": "a tool that splits light into colours to learn what something is made of"
+       }
+      },
+      {
+       "word": {
+        "ko": "화석",
+        "en": "fossil"
+       },
+       "hanja": "化石",
+       "hanjaDetail": "化(될 화) 石(돌 석)",
+       "meaning": {
+        "ko": "아주 오래전 생물의 몸이나 흔적이 돌처럼 굳은 것",
+        "en": "the remains or trace of an ancient living thing turned to stone"
+       }
+      },
+      {
+       "word": {
+        "ko": "심해",
+        "en": "deep sea"
+       },
+       "hanja": "深海",
+       "hanjaDetail": "深(깊을 심) 海(바다 해)",
+       "meaning": {
+        "ko": "빛이 거의 닿지 않는 아주 깊은 바다",
+        "en": "the very deep part of the sea where little sunlight reaches"
+       }
+      },
+      {
+       "word": {
+        "ko": "회전",
+        "en": "spin"
+       },
+       "hanja": "回轉",
+       "hanjaDetail": "回(돌아올 회) 轉(구를 전)",
+       "meaning": {
+        "ko": "빙글빙글 돌아감",
+        "en": "turning around quickly in circles"
+       }
+      }
+     ]
+    }
+   },
+   "p2": {
+    "curiosity": {
+     "kicker": {
+      "ko": "야구 · 생활과학",
+      "en": "BASEBALL · EVERYDAY SCIENCE"
+     },
+     "place": {
+      "ko": "미국 항공우주국(NASA)",
+      "en": "NASA, USA"
+     },
+     "headline": {
+      "ko": "커브볼은 왜 타자 앞에서 휘어질까?",
+      "en": "Why Does a Curveball Bend at the Plate?"
+     },
+     "emphasis": {
+      "ko": "회전",
+      "en": "Spin"
+     },
+     "deck": {
+      "ko": "공에 회전이 걸리면 양쪽 공기 빠르기가 달라져요 — '마그누스 효과'",
+      "en": "When a baseball spins, air moves at different speeds on each side — the Magnus effect"
+     },
+     "image": "curiosity.webp",
+     "alt": {
+      "ko": "하얗고 붉은 실밥이 있는 야구공이 허공에서 빙글빙글 돌며 흰 공기 흐름이 공을 감싸 아래로 휘어지고, 야구 모자를 쓴 아이가 방망이를 들고 신기하게 바라보는 모습(상상 그림)",
+      "en": "A white baseball with red seams spins in the air, white air-flow lines wrap around it and bend downward, while a child in a cap holding a bat watches with wonder (artist's view)"
+     },
+     "caption": {
+      "ko": "공이 회전하면 한쪽 공기는 빨라지고 다른 쪽 공기는 느려져요. 상상해 그린 그림이에요.",
+      "en": "When the ball spins, air speeds up on one side and slows down on the other. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "12월 28일 프로야구 NC 다이노스가 미국 메이저리그에서 뛴 우완 투수 제이크 우드포드를 90만 달러에 영입했어요. 그는 시속 153km까지 나오는 투심 패스트볼을 비롯해 커터, 스플리터, 스위퍼, 커브 등 다양한 공을 던져요. 12월 29일 기준으로 프로야구 10개 구단 외국인 선수 30명 가운데 28명이 계약을 마쳤어요. 그런데 같은 둥근 공이 왜 어떤 것은 똑바로 가고, 어떤 것은 뚝 떨어지거나 옆으로 휘어질까요? 비밀은 바로 '회전'에 있어요.",
+       "en": "On December 28, the NC Dinos signed Jake Woodford, a right-handed pitcher from Major League Baseball, for $900,000. He can throw a two-seam fastball at up to 153 kph, and also a cutter, splitter, sweeper and curve. By December 29, 28 of the 30 foreign players in Korea's pro baseball had signed. But why does one round ball fly straight while another drops or bends to the side? The secret is spin."
+      },
+      {
+       "ko": "투수가 손가락으로 실밥을 감아 돌리며 던지면 공이 1초에 여러 번 빙글빙글 돌아요. 회전하는 공은 표면 가까이의 공기를 자기와 함께 끌고 돌아요. 공기와 같은 방향으로 도는 쪽은 공기가 더 빠르게 지나가고, 반대 방향으로 도는 쪽은 공기가 느려져요. 공기는 빨리 지나가는 쪽의 압력이 낮아요. 그래서 압력이 높은 쪽이 공을 압력이 낮은 쪽으로 밀어요. 이 힘 때문에 공이 휘고, 이것을 '마그누스 효과'라고 해요.",
+       "en": "When a pitcher grips the seams and turns the ball as it leaves the hand, the ball spins many times a second. A spinning ball pulls the air near its surface around with it. On the side turning the same way as the air, the air goes faster. On the side turning against the air, the air slows down. Where air moves faster, its pressure gets lower. So the higher pressure pushes the ball toward the lower pressure. This force bends the ball, and we call it the Magnus effect."
+      },
+      {
+       "ko": "커브볼은 공의 윗부분이 공기와 반대 방향으로 돌아요. 그래서 위쪽 공기는 느려져 압력이 커지고, 아래쪽 공기는 빨라져 압력이 작아져요. 압력이 높은 위쪽이 공을 아래로 밀어, 공이 타자 앞에서 툭 떨어져요. 야구공에는 빨간 실밥이 108개 있어 손가락이 공을 잘 돌릴 수 있게 도와줘요. 마운드에서 홈까지 18.44m를 날아오는 동안 타자는 0.4초쯤 만에 회전을 보고 공을 골라야 해요. 작은 회전 하나가 승부를 바꾸는 거예요.",
+       "en": "For a curveball, the top of the ball turns against the air. The air over the top slows down and its pressure gets higher, while the air under the ball speeds up and its pressure gets lower. The higher pressure on top pushes the ball down, so it drops suddenly near the plate. A baseball has 108 red stitches, which help the fingers grip and spin it. From the mound to home plate is 18.44 metres, and a batter has only about 0.4 seconds to see the spin and decide. One little spin can change the game."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happens?"
+      },
+      "text": {
+       "ko": "야구공에 회전이 걸리면 양쪽 공기 빠르기가 달라져 압력 차이가 생기고, 공이 그 힘에 밀려 휘어요.",
+       "en": "When a baseball spins, air moves at different speeds on each side, so a pressure difference forms and bends the ball."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 휘나요?",
+       "en": "Why does it bend?"
+      },
+      "text": {
+       "ko": "공기가 빠른 쪽은 압력이 낮고 느린 쪽은 압력이 높아, 공이 높은 쪽에서 낮은 쪽으로 밀리기 때문이에요.",
+       "en": "Because fast-moving air has lower pressure and slow air has higher pressure, the ball is pushed from high to low pressure."
+      }
+     },
+     "summary": {
+      "ko": "야구공에 회전이 걸리면 양쪽을 지나는 공기의 빠르기가 달라져 압력 차이가 생기고, 그 힘 때문에 공이 휘어요.",
+      "en": "When a baseball spins, air moves faster on one side than the other, making a pressure difference that bends the ball."
+     },
+     "keywords": [
+      {
+       "en": "spin",
+       "ko": "회전"
+      },
+      {
+       "en": "curveball",
+       "ko": "커브볼"
+      },
+      {
+       "en": "pressure",
+       "ko": "압력"
+      },
+      {
+       "en": "pitch",
+       "ko": "투구"
+      }
+     ],
+     "sources": {
+      "ko": "NASA Glenn Research Center · KISTI 과학향기 · 서울신문(2026-12-30) · 뉴스엔(2026-12-29)",
+      "en": "NASA Glenn Research Center · KISTI Science Scent · Seoul Shinmun (Dec 30, 2026) · Newsen (Dec 29, 2026)"
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    },
+    "tracing": {
+     "title": {
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
+      "en": "✏️ Word of the Day"
+     },
+     "word": {
+      "ko": "변화구",
+      "en": "변화구"
+     },
+     "hanja": "變化球",
+     "english": "curve",
+     "meaning": {
+      "ko": "타자 앞에서 공중으로 휘어지는 공",
+      "en": "a pitch that bends in the air"
+     }
+    },
+    "puzzles": [
+     {
+      "type": "sudoku4",
+      "title": {
+       "ko": "4×4 미니 스도쿠",
+       "en": "4×4 Mini Sudoku"
+      },
+      "rules": {
+       "ko": "1부터 4까지를 한 번씩만 넣어요. 가로줄, 세로줄, 굵은 2×2 칸 안에서 숫자가 겹치면 안 돼요.",
+       "en": "Put 1 to 4 once in every row, every column and every thick 2×2 box."
+      },
+      "givens": [
+       [
+        0,
+        0,
+        3,
+        0
+       ],
+       [
+        0,
+        0,
+        1,
+        4
+       ],
+       [
+        0,
+        4,
+        2,
+        0
+       ],
+       [
+        0,
+        0,
+        0,
+        3
+       ]
+      ],
+      "solution": [
+       [
+        4,
+        1,
+        3,
+        2
+       ],
+       [
+        2,
+        3,
+        1,
+        4
+       ],
+       [
+        3,
+        4,
+        2,
+        1
+       ],
+       [
+        1,
+        2,
+        4,
+        3
+       ]
+      ]
+     },
+     {
+      "type": "thinking_quiz",
+      "title": {
+       "ko": "🧠 사고력 수학 · 영재원 과학",
+       "en": "🧠 Thinking Math · Gifted Science"
+      },
+      "intro": {
+       "ko": "답을 고른 뒤 풀이를 열어 확인해 보세요.",
+       "en": "Pick an answer, then open the explanation."
+      },
+      "items": [
+       {
+        "tag": {
+         "ko": "사고력 수학",
+         "en": "Thinking math"
+        },
+        "q": {
+         "ko": "WASP-12 b의 낮면 대기에는 산소 원자 100개당 탄소 원자가 약 72개 있어요. 산소 원자가 300개 있다면 탄소 원자는 약 몇 개 있을까요?",
+         "en": "In the daytime air of WASP-12 b there are about 72 carbon atoms for every 100 oxygen atoms. If there are 300 oxygen atoms, about how many carbon atoms are there?"
+        },
+        "choices": [
+         {
+          "ko": "72개",
+          "en": "72"
+         },
+         {
+          "ko": "144개",
+          "en": "144"
+         },
+         {
+          "ko": "216개",
+          "en": "216"
+         },
+         {
+          "ko": "300개",
+          "en": "300"
+         }
+        ],
+        "answer": 2,
+        "explain": {
+         "ko": "산소 100개에 탄소 72개이므로 탄소는 산소의 0.72배예요. 300×0.72=216개가 있어요.",
+         "en": "There are 72 carbon atoms per 100 oxygen atoms, so carbon is 0.72 times oxygen. 300 × 0.72 = 216."
+        }
+       },
+       {
+        "tag": {
+         "ko": "영재원 과학",
+         "en": "Gifted science"
+        },
+        "q": {
+         "ko": "커브볼은 공이 회전하면서 휘어요. 공의 위쪽은 공기 흐름과 반대 방향으로 돌아 공기가 느려지고, 아래쪽은 공기와 같은 방향으로 돌아 공기가 빨라져요. 커브볼이 아래로 떨어지는 까닭은 무엇일까요?",
+         "en": "A curveball bends because it spins. The top of the ball turns against the airflow so the air slows down, and the bottom turns with the airflow so the air speeds up. Why does a curveball drop downward?"
+        },
+        "choices": [
+         {
+          "ko": "빠른 공기 쪽 압력이 높아서 아래쪽이 공을 위로 밀어요",
+          "en": "The pressure is higher on the fast-air side, so the bottom pushes the ball up"
+         },
+         {
+          "ko": "느린 공기 쪽 압력이 높아서 위쪽이 공을 아래로 밀어요",
+          "en": "The pressure is higher on the slow-air side, so the top pushes the ball down"
+         },
+         {
+          "ko": "중력이 공을 옆으로 잡아당겨요",
+          "en": "Gravity pulls the ball sideways"
+         },
+         {
+          "ko": "공의 실밥이 공기를 모두 막아요",
+          "en": "The seams block all the air"
+         }
+        ],
+        "answer": 1,
+        "explain": {
+         "ko": "공기는 빠르게 지나가는 쪽의 압력이 낮아요. 위쪽 공기가 느려져 압력이 커지고 아래쪽 압력이 작아지면, 공은 압력이 높은 위쪽에서 낮은 아래쪽으로 밀려 휘어요. 이것이 '마그누스 효과'예요.",
+         "en": "Air that moves faster has lower pressure. When the air on top slows down, the pressure on top gets higher than on the bottom, so the ball is pushed from high pressure to low pressure and bends. This is the Magnus effect."
+        }
+       }
+      ]
+     }
+    ],
+    "ox": {
+     "title": {
+      "ko": "⭕❌ OX 퀴즈",
+      "en": "⭕❌ OX Quiz"
+     },
+     "intro": {
+      "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+      "en": "If you read today's stories, you can answer them all. Tap O or X."
+     },
+     "items": [
+      {
+       "q": {
+        "ko": "한국천문연구원은 국산 적외선 분광기 'IGRINS-2'로 WASP-12 b 낮면 대기에 산소가 탄소보다 많다는 것을 밝혔어요.",
+        "en": "KASI used Korea's own infrared spectrograph IGRINS-2 to find that the daytime air of WASP-12 b has more oxygen than carbon."
+       },
+       "a": true,
+       "why": {
+        "ko": "산소 원자 100개당 탄소 원자가 약 72개로 산소가 더 많았어요.",
+        "en": "There were about 72 carbon atoms for every 100 oxygen atoms, so oxygen was richer."
+       }
+      },
+      {
+       "q": {
+        "ko": "WASP-12 b 낮면 대기에는 산소 원자 100개당 탄소 원자가 약 720개 있어요.",
+        "en": "In the daytime air of WASP-12 b, there are about 720 carbon atoms for every 100 oxygen atoms."
+       },
+       "a": false,
+       "why": {
+        "ko": "약 72개예요. 탄소보다 산소가 1.4배쯤 더 많아요.",
+        "en": "It is about 72. Oxygen is about 1.4 times richer than carbon."
+       }
+      },
+      {
+       "q": {
+        "ko": "장저우사우루스 화카이는 어린 개체, 준성체, 성체 세 마리의 화석이 한곳에서 발견됐어요.",
+        "en": "Jiangzhousaurus huacaii fossils were found as three animals together: a young one, a subadult and an adult."
+       },
+       "a": true,
+       "why": {
+        "ko": "세 마리가 서로 가까이 묻혀 있었고 거의 같은 때 죽었을 가능성이 있어요.",
+        "en": "The three lay close together and may have died at about the same time."
+       }
+      },
+      {
+       "q": {
+        "ko": "인디언 거울 도리는 수심 200~400m의 어두운 바다에 사는 은빛 물고기예요.",
+        "en": "The Indian mirror dory is a silver fish that lives in dark water 200 to 400 metres deep."
+       },
+       "a": true,
+       "why": {
+        "ko": "인도 남서쪽 아라비아해에서 잡힌 세 마리를 조사해 새 종으로 이름 붙였어요.",
+        "en": "Three fish caught in the Arabian Sea off south-west India were studied and named a new species."
+       }
+      },
+      {
+       "q": {
+        "ko": "커브볼이 휘어지는 것은 지구의 중력이 공을 옆으로 잡아당기기 때문이에요.",
+        "en": "A curveball bends because Earth's gravity pulls the ball sideways."
+       },
+       "a": false,
+       "why": {
+        "ko": "공의 회전 때문에 양쪽 공기 빠르기와 압력이 달라져서(마그누스 효과) 휘어요.",
+        "en": "It bends because the spin makes air speed and pressure different on each side — the Magnus effect."
+       }
+      }
+     ]
+    },
+    "thinking": {
+     "title": {
+      "ko": "💭 생각 주머니",
+      "en": "💭 Think & Talk"
+     },
+     "questions": [
+      {
+       "ko": "외계행성의 공기는 눈으로 볼 수 없어요. 빛을 이용하면 어떤 기체가 있는지 알 수 있다는 게 신기하지 않나요? 나만의 '보이지 않는 것을 알아내는 도구'를 만든다면 무엇을 알고 싶나요?",
+       "en": "We cannot see a planet's air, but light can tell us what gas is in it. If you could invent a tool to find out invisible things, what would you want to know?"
+      },
+      {
+       "ko": "세 마리 공룡이 함께 살았다면, 무리 안에서 어른 공룡과 어린 공룡은 각각 어떤 일을 했을까요?",
+       "en": "If the three dinosaurs lived together in a group, what jobs might the adult and the young ones have done?"
+      },
+      {
+       "ko": "커브볼 말고도 보이지 않는 공기의 힘으로 움직이는 것은 또 무엇이 있을까요?",
+       "en": "Besides a curveball, what else moves because of the invisible power of air?"
+      }
+     ],
+     "body": {
+      "title": {
+       "ko": "🎭 몸으로 표현해요",
+       "en": "🎭 Act it out"
+      },
+      "text": {
+       "ko": "안전한 자리에서 두 손을 모아 야구공처럼 빙글빙글 돌려 보세요. 그다음 내 몸이 공이 되어, 위쪽이 무거워져 아래로 휘어지는 커브볼처럼 팔을 크게 돌며 몸을 옆으로 기울여 보세요!",
+       "en": "In a safe spot, spin your hands together like a baseball. Then become the ball yourself: tilt and curve your arms downward like a curveball dropping near the plate!"
+      }
+     },
+     "speak": {
+      "title": {
+       "ko": "🎤 30초 뉴스 전하기",
+       "en": "🎤 30-second news"
+      },
+      "text": {
+       "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+       "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+      }
+     },
+     "message": {
+      "ko": "오늘의 한 마디: 작은 회전 하나가 공의 길을 바꿉니다.",
+      "en": "Word for today: one small spin can change the path of the ball."
      }
     }
    }
