@@ -5057,11 +5057,11 @@ window.KIDS_NEWS_DATA = {
         "en": "In Yunyang, Chongqing, China, scientists found fossils of three meat-eating dinosaurs that lived about 166 million years ago, in the Middle Jurassic. The team named the new genus and species Jiangzhousaurus huacaii. The study was published in the journal Communications Biology."
        },
        {
-        "ko": "화카이는 두 다리로 걸으며 몸길이 약 7.5m나 되는 큰 육식공룡이에요. 뒷다리 뼈가 튼튼해 빨리 달릴 수 있었고, 양손에는 날카로운 발톱이 세 개씩 있었어요. '장저우'는 충칭의 옛 이름, '화카이(華彩)'는 화석의 붉고 흰 빛깔에서 따왔어요.",
+        "ko": "화카이는 두 다리로 걸으며 몸길이 약 7.5m나 되는 큰 육식공룡이에요. 뒷다리 뼈가 튼튼해 빨리 달릴 수 있었고, 양손에는 날카로운 발톱이 세 개씩 있었어요. '화카이'는 화석의 붉고 흰 빛깔에서 따온 이름이에요.",
         "en": "Huacai walked on two legs and was about 7.5 metres long — one of the big hunters of its time. Its hind legs were strong, so it could run fast. Each hand had three sharp claws that may have helped it grab prey. The name 'Jiangzhou' comes from an old name for Chongqing, and 'huacai' means bright colours, like the red and white colours of the fossil bones."
        },
        {
-        "ko": "놀라운 점은 세 화석이 모두 같은 종이지만 어린 개체, 준성체(청소년), 성체로 나이가 달랐다는 거예요. 세 마리는 가까이 묻혀 있었고 뼈가 떨어진 정도도 비슷해 거의 같은 때 죽었을 가능성이 있어요. 큰 육식공룡이 무리를 지어 살았을 수 있다는 단서예요.",
+        "ko": "놀라운 점은 세 화석이 모두 같은 종이지만 어린 개체, 준성체(청소년), 성체로 나이가 달랐다는 거예요. 세 마리는 가까이 묻혀 있었고 거의 같은 때 죽었을 가능성이 있어요. 큰 육식공룡이 무리를 지어 살았을 수 있다는 단서예요.",
         "en": "The most amazing part: all three fossils are the same species, but at different ages — a young one, a subadult and an adult. They lay close together, and their bones had separated in a similar way, so they may have died at about the same time. This is a clue that big predators may have lived in groups."
        }
       ],
@@ -5071,8 +5071,8 @@ window.KIDS_NEWS_DATA = {
         "en": "What happened?"
        },
        "text": {
-        "ko": "중국 윈양에서 새로운 육식공룡 장저우사우루스 화카이 화석 세 마리가 발견됐어요.",
-        "en": "In Yunyang, China, fossils of a new predator dinosaur, Jiangzhousaurus huacaii, were found — three of them."
+        "ko": "중국 윈양에서 새 육식공룡 '화카이' 화석 세 마리가 발견됐어요.",
+        "en": "In Yunyang, China, fossils of a new predator, Huacai, were found — three of them."
        }
       },
       "q2": {
@@ -5081,8 +5081,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Why is it big news?"
        },
        "text": {
-        "ko": "어린 개체부터 성체까지 세 마리가 한곳에서 나와 무리 생활 가능성을 보여 주기 때문이에요.",
-        "en": "Because a young one, a teen and an adult were found together, hinting that these hunters may have lived in groups."
+        "ko": "어린 개체부터 성체까지 세 마리가 함께 나와 무리 생활의 단서가 됐어요.",
+        "en": "A young one, a teen and an adult were found together, a clue to group life."
        }
       },
       "keywords": [
@@ -5140,7 +5140,7 @@ window.KIDS_NEWS_DATA = {
         "en": "The team studied three fish brought up by fishing boats at Sakthikulangara harbour in Kollam, Kerala, in December 2024 and March 2026. They came from dark water 200 to 400 metres deep. The fish are about 22 to 27 cm long. Their bodies are flat and have no scales, and their skin shines silver."
        },
        {
-        "ko": "연구팀은 몸의 생김새와 DNA를 비교해 이 물고기가 대서양의 친척과 다른 새 종이라는 것을 밝혔어요. DNA 염기서열은 알려진 친척들과 3.5~6.7% 달랐어요. 깊은 바다에는 아직 이름이 없는 생물이 아주 많다는 것을 보여 줘요.",
+        "ko": "연구팀은 생김새와 DNA를 비교해 이 물고기가 대서양 친척과 다른 새 종임을 밝혔어요. DNA 염기서열은 알려진 친척들과 3.5~6.7% 달랐어요. 깊은 바다에는 아직 이름이 없는 생물이 아주 많다는 것을 보여 줘요.",
         "en": "By comparing body shape and DNA, the team showed the fish is different from its Atlantic cousins. Its DNA barcode differs by 3.5 to 6.7 percent from known relatives. The find shows there are still many living things in the deep sea without a name."
        }
       ],
@@ -5150,8 +5150,8 @@ window.KIDS_NEWS_DATA = {
         "en": "What happened?"
        },
        "text": {
-        "ko": "인도 연구팀이 깊은 바다에서 새 물고기 '인디언 거울 도리'를 찾아냈어요.",
-        "en": "Researchers in India found a new deep-sea fish, the Indian mirror dory."
+        "ko": "인도 연구팀이 깊은 바다에서 새 물고기 '거울 도리'를 찾아냈어요.",
+        "en": "Researchers in India found a new deep-sea fish, the mirror dory."
        }
       },
       "q2": {
@@ -5160,8 +5160,8 @@ window.KIDS_NEWS_DATA = {
         "en": "Why is it a new species?"
        },
        "text": {
-        "ko": "몸의 생김새와 DNA가 다른 친척과 달라 새로운 종으로 이름을 받았어요.",
-        "en": "Its body shape and DNA are different from its relatives, so it received its own new species name."
+        "ko": "생김새와 DNA가 다른 친척과 달라 새 종으로 이름을 받았어요.",
+        "en": "Its body and DNA differ from its relatives, so it got a new species name."
        }
       },
       "keywords": [
