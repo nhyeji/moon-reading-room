@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01 18:18",
- "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2027-01-01 18:10~18:16 조회)",
+ "updatedAt": "2027-01-02 06:48",
+ "source": "광진구립도서관(gwangjinlib.seoul.kr) 로그인 세션에서 직접 확인한 값 (계정 1·2 모두 연동, 2027-01-02 06:42~06:46 조회)",
  "note": "로그인이 필요한 대출·예약 정보는 확인된 시각(verifiedAt)과 함께 표시합니다. 확인되지 않은 값은 비워 둡니다.",
  "libraries": [
   {
@@ -10,7 +10,7 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 1",
    "connected": true,
-   "verifiedAt": "2027-01-01 18:15",
+   "verifiedAt": "2027-01-02 06:43",
    "notice": "대출가능회원 · 대출 3권(반납 2027-01-06·2027-01-07) · 상호대차 대출불가(2027-01-04까지)",
    "noticeLevel": "warn",
    "loans": [
@@ -74,16 +74,16 @@
    "site": "gwangjinlib.seoul.kr",
    "login": "회원 2",
    "connected": true,
-   "verifiedAt": "2027-01-01 18:16",
-   "notice": "대출가능회원 · 대출 5권(반납 2027-01-01)",
-   "noticeLevel": "ok",
+   "verifiedAt": "2027-01-02 06:46",
+   "notice": "대출정지회원(연체중) · 대출 5권(반납기한 2027-01-01 경과)",
+   "noticeLevel": "warn",
    "loans": [
     {
      "title": "이야기 귀신이 와르릉와르릉 . 1 , 딱 하나만 들려주오",
      "library": "중곡도서관",
      "loanedAt": "2026-12-11",
      "dueAt": "2027-01-01",
-     "status": "상호대차 반납연기",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -91,7 +91,7 @@
      "library": "중곡도서관",
      "loanedAt": "2026-12-11",
      "dueAt": "2027-01-01",
-     "status": "상호대차 반납연기",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -99,7 +99,7 @@
      "library": "중곡도서관",
      "loanedAt": "2026-12-11",
      "dueAt": "2027-01-01",
-     "status": "상호대차 반납연기",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -107,7 +107,7 @@
      "library": "군자동도서관",
      "loanedAt": "2026-12-11",
      "dueAt": "2027-01-01",
-     "status": "상호대차 반납연기",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     },
     {
@@ -115,7 +115,7 @@
      "library": "중곡도서관",
      "loanedAt": "2026-12-11",
      "dueAt": "2027-01-01",
-     "status": "상호대차 반납연기",
+     "status": "연체중",
      "pickup": "구의역 스마트도서관"
     }
    ],
