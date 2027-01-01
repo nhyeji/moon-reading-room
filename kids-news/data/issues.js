@@ -127,8 +127,8 @@ window.KIDS_NEWS_DATA = {
     "en": "The Kids Daily · MOON's Reading Room"
    },
    "footerNote": {
-    "ko": "기사는 2026년 12월 30일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
-    "en": "Stories are rewritten for children from reports published up to December 30, 2026."
+    "ko": "기사는 2027년 1월 1일까지 보도된 내용을 어린이 눈높이로 다시 썼습니다.",
+    "en": "Stories are rewritten for children from reports published up to January 1, 2027."
    }
   }
  },
@@ -5680,6 +5680,780 @@ window.KIDS_NEWS_DATA = {
      "message": {
       "ko": "오늘의 한 마디: 작은 회전 하나가 공의 길을 바꿉니다.",
       "en": "Word for today: one small spin can change the path of the ball."
+     }
+    }
+   }
+  },
+  {
+   "no": 8,
+   "date": "2027-01-01",
+   "weekday": {
+    "ko": "금요일",
+    "en": "Friday"
+   },
+   "dateLabel": {
+    "ko": "2027년 1월 1일 금요일",
+    "en": "Friday, January 1, 2027"
+   },
+   "edition": {
+    "ko": "금요일형 · 동물·발명·몸",
+    "en": "Friday edition · animals, invention, body"
+   },
+   "assets": "assets/issue-008/",
+   "p1": {
+    "lead": {
+     "kicker": {
+      "ko": "동물 · 새해",
+      "en": "ANIMALS · NEW YEAR"
+     },
+     "place": {
+      "ko": "경기도 용인 에버랜드",
+      "en": "EVERLAND, YONGIN, KOREA"
+     },
+     "headline": {
+      "ko": "새해 선물처럼 찾아온 아기 흑비양 '태양이'",
+      "en": "A New Year Gift: Baby Blacknose Sheep 'Taeyang'"
+     },
+     "emphasis": {
+      "ko": "아기 흑비양",
+      "en": "Baby Blacknose Sheep"
+     },
+     "deck": {
+      "ko": "2027년 양의 해를 앞두고 에버랜드에서 태어난 까만 얼굴의 아기 양 — 작은 뿔도 쑥쑥",
+      "en": "Born at Everland just before the Year of the Sheep, this black-faced lamb already has tiny horns"
+     },
+     "image": "top.webp",
+     "alt": {
+      "ko": "눈이 살짝 쌓인 에버랜드 방사장에서 까만 얼굴과 하얀 곱슬털을 가진 아기 흑비양이 신나게 뛰놀고, 옆에 엄마 양과 나무 울타리 너머로 웃으며 바라보는 두 아이가 있는 모습(상상 그림)",
+      "en": "On a snowy ranch at Everland, a baby blacknose sheep with a black face and curly white wool hops with joy beside its mother, while two children smile over a wooden fence (artist's view)"
+     },
+     "caption": {
+      "ko": "까만 얼굴과 하얀 곱슬털이 흑비양의 매력이에요. 상상해 그린 그림이에요.",
+      "en": "A black face and curly white wool are the blacknose sheep's charm. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "2027년 정미년, 붉은 양의 해가 밝았어요. 경기도 용인 에버랜드에는 지난해 11월 7일 태어난 수컷 아기 흑비양 '태양이'가 살고 있어요. 아빠 '구름'과 엄마 '별' 사이에서 태어난 태양이는 에버랜드 SNS 이름 짓기 행사로 이름을 받았어요.",
+       "en": "The new year 2027 is the Year of the Sheep. At Everland in Yongin, Korea, there is a baby boy blacknose sheep named Taeyang. He was born on November 7 last year to father Gureum and mother Byeol. He got his name from an Everland social media naming contest."
+      },
+      {
+       "ko": "흑비양은 스위스 발레 지역이 고향인 양 품종으로 정식 이름은 '발레 블랙노즈'예요. 코부터 눈 주변까지 이어지는 까만 얼굴과 귀, 온몸을 감싼 곱슬곱슬한 하얀 털이 살아 움직이는 봉제인형 같아 '세상에서 가장 귀여운 양'이라고 불려요.",
+       "en": "The blacknose sheep comes from Valais, Switzerland, and its full name is Valais Blacknose. It has a black face from its nose around its eyes, black ears and curly white wool all over its body. It looks like a living stuffed toy, so people call it “the cutest sheep in the world.”"
+      },
+      {
+       "ko": "태양이는 예정일보다 1~2주 일찍 태어나 근력이 약해서 사육사들이 마사지해 주며 돌봤어요. 지금은 잔디밭에서 달려와 사육사에게 머리를 '콩' 박는 개구쟁이가 됐고, 8cm쯤 되는 작은 뿔도 돋았어요. 새해 첫날 사육사들은 한복을 차려입고 태양이 가족과 인사를 나눴답니다.",
+       "en": "Taeyang was born one or two weeks early, so he was weak and the keepers gave him massages. Now he runs over the grass and bumps his head into the keepers like a playful kid. He has grown small horns about 8 cm long. On New Year's Day, keepers in traditional hanbok greeted the new year with Taeyang's family."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happened?"
+      },
+      "text": {
+       "ko": "에버랜드에서 지난해 11월 태어난 아기 흑비양 '태양이'가 새해 양의 해를 맞아 관람객을 만나고 있어요.",
+       "en": "A baby blacknose sheep named Taeyang, born at Everland last November, is meeting visitors for the Year of the Sheep."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 특별한가요?",
+       "en": "Why is it special?"
+      },
+      "text": {
+       "ko": "까만 얼굴에 하얀 곱슬털, 봉제인형 같은 외모로 '세상에서 가장 귀여운 양'이라 불리며 2027년 양의 해를 앞두고 새 스타가 됐어요.",
+       "en": "His black face, curly white wool and toy-like look made him “the cutest sheep in the world” and a new star for 2027."
+      }
+     },
+     "numbers": [
+      {
+       "value": {
+        "ko": "11월 7일",
+        "en": "Nov 7"
+       },
+       "label": {
+        "ko": "태양이가 태어난 날(2026년)",
+        "en": "the day Taeyang was born (2026)"
+       }
+      },
+      {
+       "value": {
+        "ko": "8cm",
+        "en": "8 cm"
+       },
+       "label": {
+        "ko": "요즘 자란 작은 뿔",
+        "en": "tiny horns grown so far"
+       }
+      },
+      {
+       "value": {
+        "ko": "2027년",
+        "en": "2027"
+       },
+       "label": {
+        "ko": "정미년, 붉은 양의 해",
+        "en": "the red sheep year, Jeongminyeon"
+       }
+      }
+     ],
+     "keywords": [
+      {
+       "en": "sheep",
+       "ko": "양"
+      },
+      {
+       "en": "wool",
+       "ko": "양털"
+      },
+      {
+       "en": "horn",
+       "ko": "뿔"
+      },
+      {
+       "en": "New Year",
+       "ko": "새해"
+      }
+     ],
+     "sources": {
+      "ko": "매일경제(2026-12-31) · 삼성물산 뉴스룸(2026-12-02) · 비즈워치(2027-01-01) · 뉴스1(2026-12-23)",
+      "en": "Maeil Business Newspaper (Dec 31, 2026) · Samsung C&T Newsroom (Dec 2, 2026) · Bizwatch (Jan 1, 2027) · News1 (Dec 23, 2026)"
+     }
+    },
+    "shorts": [
+     {
+      "kicker": {
+       "ko": "로봇 · 우주",
+       "en": "ROBOT · SPACE"
+      },
+      "headline": {
+       "ko": "두 바퀴 로버 '스카랩', 블루오리진 타고 달로 간다",
+       "en": "Two-Wheeled Rover SCARAB Will Ride Blue Origin's Lander to the Moon"
+      },
+      "emphasis": {
+       "ko": "스카랩",
+       "en": "SCARAB"
+      },
+      "deck": {
+       "ko": "무인탐사연구소, 블루오리진과 계약 — 2027년 하반기 달 남극에 내려 주행·촬영 도전",
+       "en": "Korea's UEL signs with Blue Origin — in late 2027 it will land at the Moon's south pole to drive and take photos"
+      },
+      "image": "short1.webp",
+      "alt": {
+       "ko": "검은 별이 가득한 달 남극의 회색 땅 위에서 태양광 패널과 카메라를 단 두 바퀴 로버가 바퀴 자국을 남기며 달리고, 뒤에 착륙선이 서 있고 위로 푸른 지구가 떠 있는 모습(상상 그림)",
+       "en": "On the grey ground of the Moon's south pole under a black starry sky, a two-wheeled rover with a solar panel and camera drives leaving wheel tracks, a lander stands behind it and a blue Earth glows above (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "국내 스타트업 무인탐사연구소가 달 탐사 로버 '스카랩'을 미국 우주기업 블루오리진의 달 착륙선에 실어 보내는 계약을 맺었어요. 12월 31일 알려진 계약에 따라 스카랩은 2027년 하반기 발사되는 착륙선 '블루문 마크 1'에 실려 달로 가요.",
+        "en": "A Korean space startup called Unmanned Exploration Laboratory (UEL) has signed a deal with the US space company Blue Origin to send its Moon rover SCARAB on a lunar lander. The news came on December 31. SCARAB will ride on the lander Blue Moon Mark 1 (MK1), which is planned to launch in the second half of 2027."
+       },
+       {
+        "ko": "스카랩은 무게 2kg, 두 바퀴로 달리는 로버예요. 달리는 동안에도 태양광 패널로 배터리를 충전해 7일 동안 일할 수 있어요. 바퀴를 고정하거나 몸을 기울여 카메라 각도를 바꿀 수 있어 같은 화면을 찍는 이동 거리를 65%나 줄였어요.",
+        "en": "SCARAB weighs only 2 kg and runs on two wheels. It can charge its battery with solar panels while it drives or takes pictures, so it can work for seven days. Its wheels can lock and its body can tilt to point the camera. With this trick, it needs 65% less distance to take the same picture."
+       },
+       {
+        "ko": "블루문 마크 1은 얼음이 있을 것으로 기대되는 달 남극에 내려요. 스카랩은 착륙선에서 분리되어 달 표면을 달려 보고 착륙선 겉모습을 촬영해요. 국내에서 만든 로버가 달 표면을 달리는 것은 처음이라, 2028년 발사될 다음 로버의 첫걸음이에요.",
+        "en": "Blue Moon MK1 will land at the Moon's south pole, where scientists think there may be ice. After landing, SCARAB will roll off the lander, test its driving and take photos of MK1. A rover made in Korea has never driven on the Moon before. This is a first step before a bigger rover in 2028 and a 20 kg rover in 2029."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "무인탐사연구소가 2kg 두 바퀴 로버 '스카랩'을 블루오리진 달 착륙선에 태워 보내는 계약을 맺었어요.",
+        "en": "UEL signed a deal to send its 2 kg, two-wheeled rover SCARAB to the Moon on Blue Origin's lander."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 대단한가요?",
+        "en": "Why is it special?"
+       },
+       "text": {
+        "ko": "국내에서 만든 로버가 처음으로 달 표면을 달려 보고 착륙선을 촬영하게 되기 때문이에요.",
+        "en": "It will be the first rover made in Korea to drive on the Moon and photograph a lander."
+       }
+      },
+      "keywords": [
+       {
+        "en": "rover",
+        "ko": "탐사 로버"
+       },
+       {
+        "en": "lander",
+        "ko": "착륙선"
+       },
+       {
+        "en": "solar panel",
+        "ko": "태양광 패널"
+       },
+       {
+        "en": "launch",
+        "ko": "발사"
+       }
+      ],
+      "sources": {
+       "ko": "연합뉴스(2026-12-31) · 동아사이언스(2026-12-31) · YTN 사이언스(2026-12-31)",
+       "en": "Yonhap News (Dec 31, 2026) · Donga Science (Dec 31, 2026) · YTN Science (Dec 31, 2026)"
+      }
+     },
+     {
+      "kicker": {
+       "ko": "야구 · 스포츠",
+       "en": "BASEBALL · SPORTS"
+      },
+      "headline": {
+       "ko": "시속 164km 강속구 투수 마타, 삼성 라이온즈 입단",
+       "en": "164 kph Fireballer Mata Joins the Samsung Lions"
+      },
+      "emphasis": {
+       "ko": "164km",
+       "en": "164 kph"
+      },
+      "deck": {
+       "ko": "베네수엘라 출신 오른손 투수 브라이언 마타, 최대 90만 달러 계약 — 2027시즌 첫 한국 무대 15명",
+       "en": "Venezuelan right-hander Brian Mata signs for up to $900,000 — 15 newcomers will play in Korea in 2027"
+      },
+      "image": "short2.webp",
+      "alt": {
+       "ko": "눈이 살짝 쌓인 야구장 마운드에서 파란 유니폼을 입은 투수가 공을 힘껏 던지자 흰 공이 주황색 불꽃과 속도선을 그리며 날아가고, 타석의 타자가 놀란 눈으로 바라보는 모습(상상 그림)",
+       "en": "On a lightly snow-covered baseball mound, a pitcher in a blue-and-white uniform throws hard and the white ball flies with orange flames and speed lines while a young batter watches in surprise (artist's view)"
+      },
+      "body": [
+       {
+        "ko": "프로야구 삼성 라이온즈가 베네수엘라 출신 오른손 투수 브라이언 마타(27)를 영입했어요. 계약금 10만 달러, 연봉 65만 달러, 인센티브 15만 달러로 최대 총액 90만 달러(약 12억 원)예요. 12월 18일 발표했어요.",
+        "en": "The Samsung Lions, a Korean professional baseball team, have signed Brian Mata, a 27-year-old right-handed pitcher from Venezuela. He agreed to a $100,000 signing bonus, a $650,000 salary and up to $150,000 in bonuses, for a total of up to $900,000 (about 1.2 billion won). The team announced it on December 18."
+       },
+       {
+        "ko": "키 190cm, 몸무게 101kg인 마타는 직구 최고 시속이 164km에 이르는 '강속구 투수'예요. 지난 시즌 일본 프로야구 요미우리에서 1군 7경기에 나서 2승 1패, 평균자책점 2.65를 기록했어요. 미국 보스턴 마이너리그에서도 150경기를 뛰었어요.",
+        "en": "Mata is 190 cm tall and weighs 101 kg. His fastball has reached a speed of 164 kph, so he is called a “fireballer.” Last season, with the Yomiuri Giants in Japan's top league, he pitched in 7 games and went 2 wins and 1 loss with a 2.65 ERA. He also played 150 games in the Boston Red Sox minor leagues."
+       },
+       {
+        "ko": "12월 31일 기준으로 프로야구 10개 구단 가운데 9개 구단이 외국인 선수 구성을 마쳤어요. 2027시즌 뛸 외국인 선수 40명 중 38명이 정해졌고, 처음 한국 무대를 밟는 선수는 15명이에요.",
+        "en": "As of December 31, 9 of the 10 KBO teams have finished building their foreign player lineups for 2027. Of 40 foreign players, 38 have been decided, and 15 of them will play in Korea for the first time."
+       }
+      ],
+      "q1": {
+       "label": {
+        "ko": "무슨 일인가요?",
+        "en": "What happened?"
+       },
+       "text": {
+        "ko": "삼성 라이온즈가 최고 시속 164km 강속구를 던지는 베네수엘라 출신 투수 브라이언 마타를 영입했어요.",
+        "en": "The Samsung Lions signed Brian Mata, a pitcher from Venezuela whose fastball reaches 164 kph."
+       }
+      },
+      "q2": {
+       "label": {
+        "ko": "왜 주목받나요?",
+        "en": "Why is he in the news?"
+       },
+       "text": {
+        "ko": "164km의 빠른 공으로 삼성이 2027시즌 2연패에 도전하는 마운드를 이끌 투수이기 때문이에요.",
+        "en": "His 164 kph fastball will lead the mound as Samsung tries to win the Korean Series two years in a row in 2027."
+       }
+      },
+      "keywords": [
+       {
+        "en": "fastball",
+        "ko": "강속구"
+       },
+       {
+        "en": "pitcher",
+        "ko": "투수"
+       },
+       {
+        "en": "contract",
+        "ko": "계약"
+       },
+       {
+        "en": "speed",
+        "ko": "속도"
+       }
+      ],
+      "sources": {
+       "ko": "삼성 라이온즈(2026-12-18) · 중앙일보(2026-12-18) · 뉴시스(2026-12-31)",
+       "en": "Samsung Lions (Dec 18, 2026) · JoongAng Ilbo (Dec 18, 2026) · Newsis (Dec 31, 2026)"
+      }
+     }
+    ],
+    "idiom": {
+     "title": {
+      "ko": "오늘의 사자성어",
+      "en": "Idiom of the Day"
+     },
+     "word": "亡羊補牢",
+     "reading": {
+      "ko": "망양보뢰 · 亡(잃을 망) 羊(양 양) 補(기울 보) 牢(우리 뢰)",
+      "en": "mang-yang-bo-rae · 亡(lose) 羊(sheep) 補(mend) 牢(fold)"
+     },
+     "meaning": {
+      "ko": "양을 잃은 뒤에 우리를 고친다 — 잘못을 한 뒤에도 빨리 고치면 늦지 않다는 뜻",
+      "en": "Mend the sheepfold after losing a sheep — it is never too late to fix a mistake"
+     },
+     "example": {
+      "ko": "2027년 양의 해에는 亡羊補牢의 마음으로 지난달의 실수를 고쳐 보자.",
+      "en": "In the Year of the Sheep, let's fix last month's mistakes with the spirit of mang-yang-bo-rae."
+     }
+    },
+    "oneline": {
+     "title": {
+      "ko": "한 줄로 보는 세상",
+      "en": "World in One Line"
+     },
+     "items": [
+      {
+       "icon": "☀️",
+       "label": {
+        "ko": "날씨",
+        "en": "Weather"
+       },
+       "text": {
+        "ko": "오늘 맑음 -6℃/-13℃ · 미세·초미세 좋음(아침 -10℃)\n내일 대체로 맑음 -4℃/-10℃ · 미세·초미세 좋음",
+        "en": "Today sunny -6°C/-13°C · dust good, PM2.5 good (morning -10°C)\nTomorrow mostly sunny -4°C/-10°C · dust good, PM2.5 good"
+       }
+      },
+      {
+       "icon": "🎬",
+       "label": {
+        "ko": "문화",
+        "en": "Culture"
+       },
+       "text": {
+        "ko": "뽀로로 극장판 '하늘도시 대모험' 오늘(1월 1일) 개봉 · 브레드이발소 첫 극장판은 21일",
+        "en": "Pororo Movie: Sky City Adventure opens today (Jan 1) · Bread Barbershop's first movie opens Jan 21"
+       }
+      },
+      {
+       "icon": "🐑",
+       "label": {
+        "ko": "과학",
+        "en": "Science"
+       },
+       "text": {
+        "ko": "영국 스완지대 실험 — 양 떼가 드론을 먹이 신호로 배워 8번 중 7번 따라갔어요(12월 30일)",
+        "en": "Swansea University study — sheep learned that a drone meant food and followed it 7 of 8 times (Dec 30)"
+       }
+      }
+     ]
+    },
+    "words": {
+     "title": {
+      "ko": "뉴스 속 오늘의 단어",
+      "en": "Words in the News"
+     },
+     "sub": {
+      "ko": "오늘 기사에서 골랐어요",
+      "en": "Picked from today's stories"
+     },
+     "items": [
+      {
+       "word": {
+        "ko": "착륙",
+        "en": "landing"
+       },
+       "hanja": "着陸",
+       "hanjaDetail": "着(붙을 착) 陸(뭍 륙)",
+       "meaning": {
+        "ko": "하늘을 날던 것이 땅에 내려앉음",
+        "en": "coming down to the ground from the air"
+       }
+      },
+      {
+       "word": {
+        "ko": "남극",
+        "en": "south pole"
+       },
+       "hanja": "南極",
+       "hanjaDetail": "南(남녘 남) 極(극 극)",
+       "meaning": {
+        "ko": "지구나 달의 가장 남쪽 끝",
+        "en": "the farthest south point of Earth or the Moon"
+       }
+      },
+      {
+       "word": {
+        "ko": "근육",
+        "en": "muscle"
+       },
+       "hanja": "筋肉",
+       "hanjaDetail": "筋(힘줄 근) 肉(고기 육)",
+       "meaning": {
+        "ko": "몸을 움직이게 하는 힘줄 같은 살",
+        "en": "tissue that lets your body move"
+       }
+      },
+      {
+       "word": {
+        "ko": "체온",
+        "en": "body temperature"
+       },
+       "hanja": "體溫",
+       "hanjaDetail": "體(몸 체) 溫(따뜻할 온)",
+       "meaning": {
+        "ko": "우리 몸의 따뜻한 정도",
+        "en": "how warm our body is"
+       }
+      }
+     ]
+    }
+   },
+   "p2": {
+    "curiosity": {
+     "kicker": {
+      "ko": "우리 몸 · 생활과학",
+      "en": "OUR BODY · EVERYDAY SCIENCE"
+     },
+     "place": {
+      "ko": "뇌 속 시상하부(체온 조절 중추)",
+      "en": "HYPOTHALAMUS, YOUR BRAIN"
+     },
+     "headline": {
+      "ko": "추울 때 왜 몸이 부들부들 떨릴까요?",
+      "en": "Why Do We Shiver When It Is Cold?"
+     },
+     "emphasis": {
+      "ko": "부들부들",
+      "en": "Shiver"
+     },
+     "deck": {
+      "ko": "체온을 지키려고 근육이 저절로 빠르게 오르내리며 열을 만들어요 — 36.5℃ 사수 작전",
+      "en": "To keep your body at about 36.5°C, your muscles tighten and relax on their own to make heat"
+     },
+     "image": "curiosity.webp",
+     "alt": {
+      "ko": "눈 내리는 공원에서 두 손으로 몸을 감싸고 부들부들 떠는 아이의 팔과 가슴 속 근육이 따뜻한 주황빛으로 빛나고, 머리 위로 체온계를 든 뇌가 떠 있는 모습(상상 그림)",
+      "en": "In a snowy park, a child hugs their arms and shivers while the muscles in their arm and chest glow warm orange like little heaters, and a brain holding a thermometer floats above (artist's view)"
+     },
+     "caption": {
+      "ko": "근육이 빠르게 오르내리며 열을 내요. 상상해 그린 그림이에요.",
+      "en": "Muscles tighten and relax quickly to make heat. This is an artist's view."
+     },
+     "body": [
+      {
+       "ko": "야구 투수는 마운드에 오르기 전 팔과 어깨를 크게 돌리며 몸을 데워요. 근육이 따뜻해야 힘 있고 빠른 공을 던질 수 있기 때문이에요. 반대로 오늘 아침 서울처럼 기온이 -10℃까지 내려가는 추운 날에는 우리 몸이 저절로 부들부들 떨려요. 이 떨림도 근육과 깊은 관련이 있어요.",
+       "en": "Before a baseball pitcher walks to the mound, they turn their arms and shoulders to warm up. Warm muscles can throw a strong, fast ball. On a freezing day like today in Seoul, when the morning is -10°C, our body shakes by itself. This shivering is also all about muscles."
+      },
+      {
+       "ko": "우리 몸은 약 36.5℃의 체온을 지키도록 만들어졌어요. 뇌 속 시상하부가 '체온 조절기' 역할을 해요. 피부가 추위를 느끼면 시상하부는 먼저 피부 가까이의 혈관을 좁혀 열이 빠져나가는 것을 줄여요. 그래서 손끝과 발끝이 차가워지지요. 그래도 체온이 내려가면 근육을 저절로 아주 빠르게 오르내리게 해요. 이것이 떨림이에요.",
+       "en": "Our body is built to keep a temperature of about 36.5°C. A small part of the brain called the hypothalamus works as the body's thermostat. When your skin feels cold, the hypothalamus first narrows the blood vessels near your skin so less heat escapes. That is why your fingers and toes get cold. If your temperature still drops, it makes your muscles tighten and relax very quickly, again and again. That is shivering."
+      },
+      {
+       "ko": "근육이 힘을 쓸 때 쓰는 에너지의 약 80%는 열로 바뀌어요. 떨림은 몸통 근육에서 먼저 시작해 팔다리로 퍼지고, 가만히 있을 때보다 최대 5배 많은 열을 만들 수 있어요. 질병관리청도 '몸 떨림은 기초대사량을 5배까지 높여 체온을 지킨다'고 설명해요. 추울 때는 따뜻한 옷을 입고 몸을 움직여 떨림을 도와주세요.",
+       "en": "When a muscle works, about 80% of the energy it uses turns into heat. Shivering starts in the big muscles of the body and spreads to the arms and legs. It can make up to 5 times more heat than resting. Korea's health agency says shivering can raise your body's basic energy use up to 5 times to keep you warm. On cold days, wear warm clothes and move your body to help it out."
+      }
+     ],
+     "q1": {
+      "label": {
+       "ko": "무슨 일인가요?",
+       "en": "What happens?"
+      },
+      "text": {
+       "ko": "피부가 추위를 느끼면 뇌의 시상하부가 근육을 저절로 빠르게 오르내리게 해 열을 만들어요.",
+       "en": "When your skin feels cold, the hypothalamus in your brain makes your muscles tighten and relax quickly to make heat."
+      }
+     },
+     "q2": {
+      "label": {
+       "ko": "왜 떨리나요?",
+       "en": "Why do we shiver?"
+      },
+      "text": {
+       "ko": "근육이 수축하며 쓰는 에너지의 약 80%가 열이 되어 체온을 지켜 주기 때문이에요.",
+       "en": "Because about 80% of the energy a muscle uses when it tightens turns into heat that protects your body temperature."
+      }
+     },
+     "summary": {
+      "ko": "추우면 뇌가 근육을 저절로 떨게 해 열을 만들고, 그 열로 36.5℃의 체온을 지켜요.",
+      "en": "When it is cold, your brain makes your muscles shiver to make heat, and that heat keeps your body at about 36.5°C."
+     },
+     "keywords": [
+      {
+       "en": "shiver",
+       "ko": "떨다"
+      },
+      {
+       "en": "muscle",
+       "ko": "근육"
+      },
+      {
+       "en": "heat",
+       "ko": "열"
+      },
+      {
+       "en": "temperature",
+       "ko": "체온"
+      }
+     ],
+     "sources": {
+      "ko": "질병관리청 국가건강정보포털(저체온증) · 질병관리청 한파 건강수칙(2025-12) · USARIEM 한랭 손상 교범 · 생리학 리뷰(PMC, 2017)",
+      "en": "KDCA National Health Information Portal · KDCA Cold Wave Health Guide (Dec 2025) · USARIEM Cold Injury Manual · Physiology review (PMC, 2017)"
+     }
+    },
+    "reflection": {
+     "title": {
+      "ko": "✍️ 오늘의 생각 기록",
+      "en": "✍️ Thought Note"
+     },
+     "prompt": {
+      "ko": "오늘 신문에서 가장 기억에 남는 기사를 골라, 왜 인상 깊었는지 내 생각과 느낀 점을 써 보세요.",
+      "en": "Pick the article that stayed with you most today and write your thoughts and feelings."
+     }
+    },
+    "tracing": {
+     "title": {
+      "ko": "✏️ 오늘의 영단어 따라쓰기",
+      "en": "✏️ Word of the Day"
+     },
+     "word": {
+      "ko": "떨림",
+      "en": "떨림"
+     },
+     "english": "shiver",
+     "meaning": {
+      "ko": "추울 때 몸이 부들부들 떨리는 것",
+      "en": "to shake quickly because of cold"
+     }
+    },
+    "puzzles": [
+     {
+      "type": "english_quiz",
+      "title": {
+       "ko": "🔤 쉬운 영어 퀴즈",
+       "en": "🔤 Easy English Quiz"
+      },
+      "intro": {
+       "ko": "오늘 기사를 읽었다면 답을 고를 수 있어요.",
+       "en": "If you read today's stories, you can pick the answer."
+      },
+      "items": [
+       {
+        "tag": {
+         "ko": "영어 퀴즈",
+         "en": "English quiz"
+        },
+        "q": {
+         "ko": "빈칸에 알맞은 말은?  “When you are cold, your muscles ______ to make heat.”",
+         "en": "Choose the right word: “When you are cold, your muscles ______ to make heat.”"
+        },
+        "choices": [
+         {
+          "ko": "shiver (떨다)",
+          "en": "shiver"
+         },
+         {
+          "ko": "sleep (자다)",
+          "en": "sleep"
+         },
+         {
+          "ko": "laugh (웃다)",
+          "en": "laugh"
+         },
+         {
+          "ko": "cook (요리하다)",
+          "en": "cook"
+         }
+        ],
+        "answer": 0,
+        "explain": {
+         "ko": "shiver는 '부들부들 떨다'라는 뜻이에요. 추울 때 근육이 저절로 떨리며 열을 만들어요.",
+         "en": "“Shiver” means to shake quickly. When you are cold, your muscles shiver on their own to make heat."
+        }
+       }
+      ]
+     },
+     {
+      "type": "wordsearch",
+      "title": {
+       "ko": "🔎 숨은글자찾기",
+       "en": "🔎 Word Search"
+      },
+      "rules": {
+       "ko": "기사에 나온 영어 단어 8개를 가로·세로·대각선에서 찾아 보세요. 글자를 차례로 누르면 초록색으로 바뀌어요.",
+       "en": "Find 8 English words from today's stories across, down or diagonally. Tap the letters in order and the word turns green."
+      },
+      "grid": [
+       "ITCEMNRM",
+       "LNSOGEAU",
+       "NOOHVESS",
+       "RNOIEIWC",
+       "OEHWHELL",
+       "HSSEERPE",
+       "FASTBALL",
+       "CREVORGO"
+      ],
+      "words": [
+       {
+        "word": "SHEEP",
+        "clue": {
+         "ko": "양",
+         "en": "sheep"
+        }
+       },
+       {
+        "word": "WOOL",
+        "clue": {
+         "ko": "양털",
+         "en": "wool"
+        }
+       },
+       {
+        "word": "HORN",
+        "clue": {
+         "ko": "뿔",
+         "en": "horn"
+        }
+       },
+       {
+        "word": "ROVER",
+        "clue": {
+         "ko": "탐사 로버",
+         "en": "rover"
+        }
+       },
+       {
+        "word": "MOON",
+        "clue": {
+         "ko": "달",
+         "en": "Moon"
+        }
+       },
+       {
+        "word": "FASTBALL",
+        "clue": {
+         "ko": "강속구",
+         "en": "fastball"
+        }
+       },
+       {
+        "word": "MUSCLE",
+        "clue": {
+         "ko": "근육",
+         "en": "muscle"
+        }
+       },
+       {
+        "word": "SHIVER",
+        "clue": {
+         "ko": "떨다",
+         "en": "shiver"
+        }
+       }
+      ]
+     }
+    ],
+    "ox": {
+     "title": {
+      "ko": "⭕❌ OX 퀴즈",
+      "en": "⭕❌ OX Quiz"
+     },
+     "intro": {
+      "ko": "오늘 기사를 읽었다면 모두 풀 수 있어요. O나 X를 눌러 보세요.",
+      "en": "If you read today's stories, you can answer them all. Tap O or X."
+     },
+     "items": [
+      {
+       "q": {
+        "ko": "아기 흑비양 '태양이'는 2026년 11월 에버랜드에서 태어났어요.",
+        "en": "Baby blacknose sheep Taeyang was born at Everland in November 2026."
+       },
+       "a": true,
+       "why": {
+        "ko": "태양이는 지난해 11월 7일 엄마 '별'과 아빠 '구름' 사이에서 태어났어요.",
+        "en": "Taeyang was born on November 7 last year to mother Byeol and father Gureum."
+       }
+      },
+      {
+       "q": {
+        "ko": "흑비양은 얼굴이 하얗고 털이 까매요.",
+        "en": "A blacknose sheep has a white face and black wool."
+       },
+       "a": false,
+       "why": {
+        "ko": "반대예요. 코부터 눈 주변까지 얼굴과 귀는 까맣고, 온몸의 곱슬털은 하얘요.",
+        "en": "It is the other way around. Its face and ears are black, and its curly wool is white."
+       }
+      },
+      {
+       "q": {
+        "ko": "로버 '스카랩'은 무게 2kg에 두 바퀴로 달리며, 블루오리진 달 착륙선을 타고 달 남극에 가요.",
+        "en": "Rover SCARAB weighs 2 kg, runs on two wheels and will ride Blue Origin's lander to the Moon's south pole."
+       },
+       "a": true,
+       "why": {
+        "ko": "2027년 하반기 블루문 마크 1에 실려 달 남극으로 가요.",
+        "en": "It will ride on Blue Moon MK1 to the lunar south pole in the second half of 2027."
+       }
+      },
+      {
+       "q": {
+        "ko": "투수 마타의 직구는 최고 시속 164km로, 시속 100km보다 느려요.",
+        "en": "Pitcher Mata's fastball reaches 164 kph, so it is slower than 100 kph."
+       },
+       "a": false,
+       "why": {
+        "ko": "164km는 100km보다 훨씬 빨라요. 마타는 빠른 공을 던지는 투수예요.",
+        "en": "164 kph is much faster than 100 kph. Mata is a pitcher with a very fast ball."
+       }
+      },
+      {
+       "q": {
+        "ko": "추울 때 몸이 떨리는 것은 근육이 저절로 빠르게 오르내리며 열을 만들기 때문이에요.",
+        "en": "We shiver in the cold because our muscles tighten and relax quickly on their own to make heat."
+       },
+       "a": true,
+       "why": {
+        "ko": "근육이 쓰는 에너지의 약 80%가 열이 되어 체온을 지켜요.",
+        "en": "About 80% of the energy a muscle uses becomes heat that protects our body temperature."
+       }
+      }
+     ]
+    },
+    "thinking": {
+     "title": {
+      "ko": "💭 생각 주머니",
+      "en": "💭 Think & Talk"
+     },
+     "questions": [
+      {
+       "ko": "2027년은 양의 해예요. 나에게 새해를 대표하는 동물을 하나 고른다면 어떤 동물이고, 왜 그 동물인가요?",
+       "en": "2027 is the Year of the Sheep. If you could pick one animal to stand for your new year, which animal would it be and why?"
+      },
+      {
+       "ko": "무게 2kg짜리 로버가 달에서 7일 동안 무엇을 찍고 싶을지 상상해 보세요.",
+       "en": "Imagine a 2 kg rover on the Moon for seven days. What would you want it to take pictures of?"
+      },
+      {
+       "ko": "추울 때 몸을 따뜻하게 지키는 방법을 하나 찾아 가족에게 알려 주세요.",
+       "en": "Find one way to keep your body warm on cold days and tell your family about it."
+      }
+     ],
+     "body": {
+      "title": {
+       "ko": "🎭 몸으로 표현해요",
+       "en": "🎭 Act it out"
+      },
+      "text": {
+       "ko": "안전한 자리에서 추운 척 두 팔로 몸을 감싸고 부들부들 떨어 보세요. 그다음 양처럼 종종종 뛰며 몸을 데워요. 떨림에서 운동까지, 근육이 열을 만드는 과정이에요!",
+       "en": "In a safe spot, hug your arms and shiver as if you were cold. Then hop like a sheep to warm up. From shivering to exercise, your muscles are making heat!"
+      }
+     },
+     "speak": {
+      "title": {
+       "ko": "🎤 30초 뉴스 전하기",
+       "en": "🎤 30-second news"
+      },
+      "text": {
+       "ko": "오늘 기사 중 하나를 골라 가족에게 30초 동안 뉴스처럼 전해 보세요.",
+       "en": "Pick one story and tell your family about it like a news reader, for 30 seconds."
+      }
+     },
+     "message": {
+      "ko": "오늘의 한 마디: 작은 떨림 하나가 겨울을 이겨 내는 난로가 됩니다.",
+      "en": "Word for today: one little shiver becomes a heater that beats the winter."
      }
     }
    }
