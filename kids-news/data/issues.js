@@ -5737,11 +5737,11 @@ window.KIDS_NEWS_DATA = {
        "en": "The new year 2027 is the Year of the Sheep. At Everland in Yongin, Korea, there is a baby boy blacknose sheep named Taeyang. He was born on November 7 last year to father Gureum and mother Byeol. He got his name from an Everland social media naming contest."
       },
       {
-       "ko": "흑비양은 스위스 발레 지역이 고향인 양 품종으로 정식 이름은 '발레 블랙노즈'예요. 코부터 눈 주변까지 이어지는 까만 얼굴과 귀, 온몸을 감싼 곱슬곱슬한 하얀 털이 살아 움직이는 봉제인형 같아 '세상에서 가장 귀여운 양'이라고 불려요.",
+       "ko": "흑비양은 스위스 발레가 고향인 양 품종으로 정식 이름은 '발레 블랙노즈'예요. 코부터 눈 주변까지 이어지는 까만 얼굴과 귀, 온몸의 곱슬곱슬한 하얀 털이 봉제인형 같아 '세상에서 가장 귀여운 양'이라 불려요.",
        "en": "The blacknose sheep comes from Valais, Switzerland, and its full name is Valais Blacknose. It has a black face from its nose around its eyes, black ears and curly white wool all over its body. It looks like a living stuffed toy, so people call it “the cutest sheep in the world.”"
       },
       {
-       "ko": "태양이는 예정일보다 1~2주 일찍 태어나 근력이 약해서 사육사들이 마사지해 주며 돌봤어요. 지금은 잔디밭에서 달려와 사육사에게 머리를 '콩' 박는 개구쟁이가 됐고, 8cm쯤 되는 작은 뿔도 돋았어요. 새해 첫날 사육사들은 한복을 차려입고 태양이 가족과 인사를 나눴답니다.",
+       "ko": "태양이는 예정일보다 1~2주 일찍 태어나 근력이 약해 사육사들이 마사지해 주며 돌봤어요. 지금은 달려와 사육사에게 머리를 '콩' 박는 개구쟁이로 자랐고, 8cm쯤 되는 작은 뿔도 돋았어요. 새해 첫날 사육사들은 한복을 차려입고 태양이 가족과 인사를 나눴어요.",
        "en": "Taeyang was born one or two weeks early, so he was weak and the keepers gave him massages. Now he runs over the grass and bumps his head into the keepers like a playful kid. He has grown small horns about 8 cm long. On New Year's Day, keepers in traditional hanbok greeted the new year with Taeyang's family."
       }
      ],
@@ -5845,15 +5845,15 @@ window.KIDS_NEWS_DATA = {
       },
       "body": [
        {
-        "ko": "국내 스타트업 무인탐사연구소가 달 탐사 로버 '스카랩'을 미국 우주기업 블루오리진의 달 착륙선에 실어 보내는 계약을 맺었어요. 12월 31일 알려진 계약에 따라 스카랩은 2027년 하반기 발사되는 착륙선 '블루문 마크 1'에 실려 달로 가요.",
+        "ko": "국내 스타트업 무인탐사연구소가 달 로버 '스카랩'을 블루오리진의 달 착륙선에 실어 보내는 계약을 맺었어요. 12월 31일 알려진 계약에 따라 스카랩은 2027년 하반기 발사되는 '블루문 마크 1'에 실려 달로 가요.",
         "en": "A Korean space startup called Unmanned Exploration Laboratory (UEL) has signed a deal with the US space company Blue Origin to send its Moon rover SCARAB on a lunar lander. The news came on December 31. SCARAB will ride on the lander Blue Moon Mark 1 (MK1), which is planned to launch in the second half of 2027."
        },
        {
-        "ko": "스카랩은 무게 2kg, 두 바퀴로 달리는 로버예요. 달리는 동안에도 태양광 패널로 배터리를 충전해 7일 동안 일할 수 있어요. 바퀴를 고정하거나 몸을 기울여 카메라 각도를 바꿀 수 있어 같은 화면을 찍는 이동 거리를 65%나 줄였어요.",
+        "ko": "스카랩은 무게 2kg, 두 바퀴 로버예요. 달리는 동안에도 태양광 패널로 배터리를 충전해 7일을 일할 수 있어요. 바퀴를 고정하거나 몸을 기울여 카메라 각도를 바꿔 같은 화면을 찍는 이동 거리를 65% 줄였어요.",
         "en": "SCARAB weighs only 2 kg and runs on two wheels. It can charge its battery with solar panels while it drives or takes pictures, so it can work for seven days. Its wheels can lock and its body can tilt to point the camera. With this trick, it needs 65% less distance to take the same picture."
        },
        {
-        "ko": "블루문 마크 1은 얼음이 있을 것으로 기대되는 달 남극에 내려요. 스카랩은 착륙선에서 분리되어 달 표면을 달려 보고 착륙선 겉모습을 촬영해요. 국내에서 만든 로버가 달 표면을 달리는 것은 처음이라, 2028년 발사될 다음 로버의 첫걸음이에요.",
+        "ko": "블루문 마크 1은 얼음이 있을 것으로 기대되는 달 남극에 내려요. 스카랩은 착륙선에서 분리되어 달 표면을 달려 보고 착륙선을 촬영해요. 국내에서 만든 로버가 달 표면을 달리는 것은 처음이라 2028년 다음 로버의 첫걸음이에요.",
         "en": "Blue Moon MK1 will land at the Moon's south pole, where scientists think there may be ice. After landing, SCARAB will roll off the lander, test its driving and take photos of MK1. A rover made in Korea has never driven on the Moon before. This is a first step before a bigger rover in 2028 and a 20 kg rover in 2029."
        }
       ],
@@ -5914,7 +5914,7 @@ window.KIDS_NEWS_DATA = {
        "en": "164 kph"
       },
       "deck": {
-       "ko": "베네수엘라 출신 오른손 투수 브라이언 마타, 최대 90만 달러 계약 — 2027시즌 첫 한국 무대 15명",
+       "ko": "베네수엘라 출신 오른손 투수 브라이언 마타, 최대 90만 달러 계약",
        "en": "Venezuelan right-hander Brian Mata signs for up to $900,000 — 15 newcomers will play in Korea in 2027"
       },
       "image": "short2.webp",
@@ -5924,15 +5924,15 @@ window.KIDS_NEWS_DATA = {
       },
       "body": [
        {
-        "ko": "프로야구 삼성 라이온즈가 베네수엘라 출신 오른손 투수 브라이언 마타(27)를 영입했어요. 계약금 10만 달러, 연봉 65만 달러, 인센티브 15만 달러로 최대 총액 90만 달러(약 12억 원)예요. 12월 18일 발표했어요.",
+        "ko": "프로야구 삼성 라이온즈가 베네수엘라 출신 오른손 투수 브라이언 마타(27)를 영입했어요. 계약금 10만, 연봉 65만, 인센티브 15만 달러로 최대 90만 달러(약 12억 원)예요. 12월 18일 발표했어요.",
         "en": "The Samsung Lions, a Korean professional baseball team, have signed Brian Mata, a 27-year-old right-handed pitcher from Venezuela. He agreed to a $100,000 signing bonus, a $650,000 salary and up to $150,000 in bonuses, for a total of up to $900,000 (about 1.2 billion won). The team announced it on December 18."
        },
        {
-        "ko": "키 190cm, 몸무게 101kg인 마타는 직구 최고 시속이 164km에 이르는 '강속구 투수'예요. 지난 시즌 일본 프로야구 요미우리에서 1군 7경기에 나서 2승 1패, 평균자책점 2.65를 기록했어요. 미국 보스턴 마이너리그에서도 150경기를 뛰었어요.",
+        "ko": "키 190cm, 몸무게 101kg인 마타는 직구 최고 시속 164km의 '강속구 투수'예요. 지난 시즌 일본 요미우리에서 1군 7경기 2승 1패, 평균자책점 2.65를 기록했어요. 미국 보스턴 마이너리그에서도 150경기를 뛰었어요.",
         "en": "Mata is 190 cm tall and weighs 101 kg. His fastball has reached a speed of 164 kph, so he is called a “fireballer.” Last season, with the Yomiuri Giants in Japan's top league, he pitched in 7 games and went 2 wins and 1 loss with a 2.65 ERA. He also played 150 games in the Boston Red Sox minor leagues."
        },
        {
-        "ko": "12월 31일 기준으로 프로야구 10개 구단 가운데 9개 구단이 외국인 선수 구성을 마쳤어요. 2027시즌 뛸 외국인 선수 40명 중 38명이 정해졌고, 처음 한국 무대를 밟는 선수는 15명이에요.",
+        "ko": "12월 31일 기준 10개 구단 중 9개 구단이 외국인 선수 구성을 마쳤어요. 2027시즌 뛸 외국인 선수 40명 중 38명이 정해졌고, 처음 한국 무대를 밟는 선수는 15명이에요.",
         "en": "As of December 31, 9 of the 10 KBO teams have finished building their foreign player lineups for 2027. Of 40 foreign players, 38 have been decided, and 15 of them will play in Korea for the first time."
        }
       ],
